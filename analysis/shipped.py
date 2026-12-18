@@ -103,5 +103,5 @@ def run(cases: list[Case], rules: Rules, rules_label: str, out_dir: Path):
                 "better_band", "worse_band", "tied_band", "sign_p", "sessions_better",
                 "sessions_worse", "sessions_tied", "session_sign_p", "mean_abs_diff_ms",
                 "ci_low_ms", "ci_high_ms"], comp_rows)
-    (out_dir / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (out_dir / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     return pred

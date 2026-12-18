@@ -224,8 +224,8 @@ def main() -> None:
                 "worse", "tied", "better_band", "worse_band", "tied_band", "sign_p",
                 "sessions_better", "sessions_worse", "sessions_tied", "session_sign_p",
                 "mean_abs_diff_ms", "ci_low_ms", "ci_high_ms"], cmp_rows)
-    (OUT / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    (OUT / "folds.md").write_text("\n".join(fold_md) + "\n", encoding="utf-8")
+    (OUT / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
+    (OUT / "folds.md").write_text("\n".join(fold_md) + "\n", encoding="utf-8", newline="\n")
     print(f"cases={len(cases)} folds={len(folds)} late_sizes={dict(late_sizes)} "
           f"-> {OUT.relative_to(ROOT).as_posix()}")
 

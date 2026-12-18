@@ -162,7 +162,7 @@ def main() -> None:
     cases, excluded = complete_paired_set()
     pred = shipped.run(cases, ORIGINAL, "original", OUT)
     (OUT / "r1_partial.md").write_text(analysis_a(cases, pred) + diagnostic_check1(cases, pred),
-                                       encoding="utf-8")
+                                       encoding="utf-8", newline="\n")
     print(f"cases={len(cases)} sessions={len({c.session for c in cases})} excluded={len(excluded)} -> {OUT.relative_to(ROOT)}")
 
 

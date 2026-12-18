@@ -144,7 +144,7 @@ def main() -> None:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["section", "scope", "metric", "n", "value"])
         w.writerows(rows)
-    (OUT / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (OUT / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     print(f"pre-checks={len(pre)} late_batches={len(late)} -> {OUT.relative_to(ROOT).as_posix()}")
 
 
