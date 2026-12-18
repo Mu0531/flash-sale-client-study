@@ -44,3 +44,29 @@ The 12-account means and counts themselves cannot be recomputed: original analys
 record, only partially reproducible from the surviving logs (6 of 12). Values of the
 record that belong to sessions missing from the surviving logs (a -8 ms drift of one
 account; send errors of 0.40 to 0.70 ms) are not reproducible.
+
+## Diagnostic for Check 1 (not pre-registered)
+
+Added after Check 1 failed, by decision of the author; it does not change the result of
+Check 1. Three definitions of the FULL(5) drift of S38, computed from data/
+(`actual_offset_ms`, `clock_correction_ms`, FULL(5) plan). Values in ms.
+
+| account | record | (1) actual - plan, pre-registered | (2) (1) without the clock correction | (3) (2) - 0.5 |
+|---|---|---|---|---|
+| A0 | -0.2 | 0.6 | 0.3 | -0.2 |
+| A1 | 7.9 | 9.7 | 7.9 | 7.4 |
+| A2 | -2.4 | -1.2 | -1.9 | -2.4 |
+
+Residuals, definition minus record (A0 / A1 / A2): (1) +0.8 / +1.8 / +1.2; (2) +0.5 / 0.0 / +0.5; (3) 0.0 / -0.5 / 0.0.
+
+- The record's values equal definition (3) for A0 and A2: a decomposition of the landing
+  time that leaves out the clock correction and counts the 0.5 ms send compensation as drift.
+- For A1, (3) is 0.5 ms below the record. In the record itself, the components it lists for
+  A1 add up to 0.5 ms more than the landing time it states (original record; not
+  reproducible from data/).
+- Definition (1) is the client's own offset definition (server receive timestamp minus local
+  send time); the clock correction is needed because the two times are logged on different
+  axes (data/SCHEMA.md). Under (1), S38 A1 has FULL(5) and LASTN(3, 15) drifts of 9.7 and 9.8 ms,
+  the maximum pair reported by the record's back-test; under (2) the pair would be 7.9 and 8.0 ms.
+- Check 1 therefore stays "does not agree" under the pre-registered definition; the
+  disagreement is explained by a different drift definition in that part of the record.

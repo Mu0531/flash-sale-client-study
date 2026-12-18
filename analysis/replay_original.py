@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "analysis")]
 
 import shipped  # noqa: E402
+from dataset import load_outcomes  # noqa: E402
 from estimators import ORIGINAL  # noqa: E402
-from replay import FIT_SESSIONS, compare, complete_paired_set, ms, pval  # noqa: E402
+from replay import FIT_SESSIONS, compare, complete_paired_set, ms, pval, to_tenths  # noqa: E402
 
 OUT = ROOT / "results" / "original"
 
@@ -111,10 +112,57 @@ def analysis_a(cases, pred) -> str:
     return "\n".join(lines) + "\n"
 
 
+def diagnostic_check1(cases, pred) -> str:
+    """Not pre-registered: added after Check 1 failed, by decision of the author."""
+    outcomes = load_outcomes()
+    lines = ["", "## Diagnostic for Check 1 (not pre-registered)", "",
+             "Added after Check 1 failed, by decision of the author; it does not change the result of",
+             "Check 1. Three definitions of the FULL(5) drift of S38, computed from data/",
+             "(`actual_offset_ms`, `clock_correction_ms`, FULL(5) plan). Values in ms.", "",
+             "| account | record | (1) actual - plan, pre-registered | (2) (1) without the clock correction "
+             "| (3) (2) - 0.5 |", "|---|---|---|---|---|"]
+    resid = {1: [], 2: [], 3: []}
+    pair_2 = {}
+    for i, c in enumerate(cases):
+        if c.session != "S38":
+            continue
+        corr = to_tenths(outcomes[(c.session, c.account)].clock_correction)
+        d1 = pred["full5"][i].drift
+        d2, d3 = d1 - corr, d1 - corr - 5
+        rec = RECORD_S38_FULL5[c.account]
+        for k, v in ((1, d1), (2, d2), (3, d3)):
+            resid[k].append(v - rec)
+        pair_2[c.account] = (d2, pred["last3"][i].drift - corr)
+        lines.append(f"| {c.account} | {ms(rec)} | {ms(d1)} | {ms(d2)} | {ms(d3)} |")
+    sign = lambda v: ("+" if v > 0 else "") + ms(v)
+    lines += ["", "Residuals, definition minus record (A0 / A1 / A2): " + "; ".join(
+        f"({k}) {' / '.join(sign(v) for v in resid[k])}" for k in (1, 2, 3)) + ".", "",
+        "- The record's values equal definition (3) for A0 and A2: a decomposition of the landing",
+        "  time that leaves out the clock correction and counts the 0.5 ms send compensation as drift.",
+        "- For A1, (3) is 0.5 ms below the record. In the record itself, the components it lists for",
+        "  A1 add up to 0.5 ms more than the landing time it states (original record; not",
+        "  reproducible from data/).",
+        "- Definition (1) is the client's own offset definition (server receive timestamp minus local",
+        "  send time); the clock correction is needed because the two times are logged on different",
+        "  axes (data/SCHEMA.md). Under (1), S38 A1 has FULL(5) and LASTN(3, 15) drifts of "
+        f"{ms(pred_pair(cases, pred, 'S38', 'A1')[0])} and {ms(pred_pair(cases, pred, 'S38', 'A1')[1])} ms,",
+        "  the maximum pair reported by the record's back-test; under (2) the pair would be "
+        f"{ms(pair_2['A1'][0])} and {ms(pair_2['A1'][1])} ms.",
+        "- Check 1 therefore stays \"does not agree\" under the pre-registered definition; the",
+        "  disagreement is explained by a different drift definition in that part of the record."]
+    return "\n".join(lines) + "\n"
+
+
+def pred_pair(cases, pred, session, account):
+    i = next(j for j, c in enumerate(cases) if (c.session, c.account) == (session, account))
+    return pred["full5"][i].drift, pred["last3"][i].drift
+
+
 def main() -> None:
     cases, excluded = complete_paired_set()
     pred = shipped.run(cases, ORIGINAL, "original", OUT)
-    (OUT / "r1_partial.md").write_text(analysis_a(cases, pred), encoding="utf-8")
+    (OUT / "r1_partial.md").write_text(analysis_a(cases, pred) + diagnostic_check1(cases, pred),
+                                       encoding="utf-8")
     print(f"cases={len(cases)} sessions={len({c.session for c in cases})} excluded={len(excluded)} -> {OUT.relative_to(ROOT)}")
 
 
