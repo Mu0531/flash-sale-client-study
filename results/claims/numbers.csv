@@ -1,0 +1,20 @@
+section,scope,metric,n,value
+admission,S35,"passed, decision cost < 150 ms",45,0
+admission,S35,"passed, decision cost 150-1000 ms",6,0
+admission,S35,"passed, decision cost > 1000 ms",7,1
+admission,S35,"passed, all",58,1
+admission,S35,"median decision cost, send 0-1 s",6,1462.95
+admission,S35,"median decision cost, send 1-3 s",6,218.85
+admission,S35,"median decision cost, send 3-6 s",8,63.20
+admission,S35,"median decision cost, send 6-15 s",14,81.85
+admission,S35,"median decision cost, send 15-60 s",24,74.30
+admission,other sessions,"passed, decision cost < 150 ms",447,417
+admission,other sessions,"passed, decision cost 150-1000 ms",186,172
+admission,other sessions,"passed, decision cost > 1000 ms",10,9
+admission,other sessions,"passed, all",643,598
+late batches,all,batches with 5 probes (value = sessions),147,39
+late batches,all,spread median,147,8.8
+late batches,all,spread p90,147,21.4
+late batches,all,spread max,147,104.4
+late batches,all,"first minus median of rest, signed median",147,2.20
+late batches,all,"first minus median of rest, batches above 20 ms",147,6
