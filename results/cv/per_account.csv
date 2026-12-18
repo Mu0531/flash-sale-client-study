@@ -1,0 +1,1891 @@
+rules,session,account,fire_kind,actual_offset_ms,method,config,plan_ms,late_applied,drift_ms
+original,S01,A1,direct,118.5,EARLY,EARLY,120.2,0,-1.7
+original,S01,A1,direct,118.5,FULL,FULL(8),119.7,1,-1.2
+original,S01,A1,direct,118.5,LASTN,"LASTN(5, inf)",119.7,1,-1.2
+original,S01,A1,direct,118.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",119.7,1,-1.2
+original,S01,A1,direct,118.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",119.7,1,-1.2
+original,S01,A1,direct,118.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",119.7,1,-1.2
+original,S01,A1,direct,118.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",119.7,1,-1.2
+original,S02,A0,direct,476.2,EARLY,EARLY,472.7,0,3.5
+original,S02,A0,direct,476.2,FULL,FULL(8),471.7,1,4.5
+original,S02,A0,direct,476.2,LASTN,"LASTN(5, inf)",471.7,1,4.5
+original,S02,A0,direct,476.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",471.7,1,4.5
+original,S02,A0,direct,476.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",471.7,1,4.5
+original,S02,A0,direct,476.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",471.7,1,4.5
+original,S02,A0,direct,476.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",471.7,1,4.5
+original,S02,A1,direct,475.0,EARLY,EARLY,470.7,0,4.3
+original,S02,A1,direct,475.0,FULL,FULL(8),472.7,1,2.3
+original,S02,A1,direct,475.0,LASTN,"LASTN(5, inf)",472.7,1,2.3
+original,S02,A1,direct,475.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",472.7,1,2.3
+original,S02,A1,direct,475.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",472.7,1,2.3
+original,S02,A1,direct,475.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",472.7,1,2.3
+original,S02,A1,direct,475.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",472.7,1,2.3
+original,S02,A2,direct,475.5,EARLY,EARLY,471.8,0,3.7
+original,S02,A2,direct,475.5,FULL,FULL(8),472.6,1,2.9
+original,S02,A2,direct,475.5,LASTN,"LASTN(5, inf)",472.6,1,2.9
+original,S02,A2,direct,475.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",472.6,1,2.9
+original,S02,A2,direct,475.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",472.6,1,2.9
+original,S02,A2,direct,475.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",472.6,1,2.9
+original,S02,A2,direct,475.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",472.6,1,2.9
+original,S03,A0,direct,143.3,EARLY,EARLY,143.2,0,0.1
+original,S03,A0,direct,143.3,FULL,FULL(8),141.2,1,2.1
+original,S03,A0,direct,143.3,LASTN,"LASTN(5, inf)",141.2,1,2.1
+original,S03,A0,direct,143.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",141.2,1,2.1
+original,S03,A0,direct,143.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",141.2,1,2.1
+original,S03,A0,direct,143.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",141.2,1,2.1
+original,S03,A0,direct,143.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",141.2,1,2.1
+original,S03,A1,direct,144.5,EARLY,EARLY,146.3,0,-1.8
+original,S03,A1,direct,144.5,FULL,FULL(8),141.9,1,2.6
+original,S03,A1,direct,144.5,LASTN,"LASTN(5, inf)",141.9,1,2.6
+original,S03,A1,direct,144.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",141.9,1,2.6
+original,S03,A1,direct,144.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",141.9,1,2.6
+original,S03,A1,direct,144.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",141.9,1,2.6
+original,S03,A1,direct,144.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",141.9,1,2.6
+original,S03,A2,direct,143.6,EARLY,EARLY,143.6,0,0.0
+original,S03,A2,direct,143.6,FULL,FULL(8),142.7,1,0.9
+original,S03,A2,direct,143.6,LASTN,"LASTN(5, inf)",142.7,1,0.9
+original,S03,A2,direct,143.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",142.7,1,0.9
+original,S03,A2,direct,143.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",142.7,1,0.9
+original,S03,A2,direct,143.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",142.7,1,0.9
+original,S03,A2,direct,143.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",142.7,1,0.9
+original,S04,A0,direct,214.5,EARLY,EARLY,216.9,0,-2.4
+original,S04,A0,direct,214.5,FULL,FULL(8),220.0,1,-5.5
+original,S04,A0,direct,214.5,LASTN,"LASTN(5, inf)",220.0,1,-5.5
+original,S04,A0,direct,214.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",220.0,1,-5.5
+original,S04,A0,direct,214.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",220.0,1,-5.5
+original,S04,A0,direct,214.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",220.0,1,-5.5
+original,S04,A0,direct,214.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",220.0,1,-5.5
+original,S04,A1,direct,212.7,EARLY,EARLY,218.6,0,-5.9
+original,S04,A1,direct,212.7,FULL,FULL(8),218.2,1,-5.5
+original,S04,A1,direct,212.7,LASTN,"LASTN(5, inf)",218.2,1,-5.5
+original,S04,A1,direct,212.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",218.2,1,-5.5
+original,S04,A1,direct,212.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",218.2,1,-5.5
+original,S04,A1,direct,212.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",218.2,1,-5.5
+original,S04,A1,direct,212.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",218.2,1,-5.5
+original,S04,A2,direct,218.9,EARLY,EARLY,217.1,0,1.8
+original,S04,A2,direct,218.9,FULL,FULL(8),215.5,1,3.4
+original,S04,A2,direct,218.9,LASTN,"LASTN(5, inf)",218.1,1,0.8
+original,S04,A2,direct,218.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",218.1,1,0.8
+original,S04,A2,direct,218.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",218.1,1,0.8
+original,S04,A2,direct,218.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",218.1,1,0.8
+original,S04,A2,direct,218.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",218.1,1,0.8
+original,S05,A0,direct,326.2,EARLY,EARLY,329.2,0,-3.0
+original,S05,A0,direct,326.2,FULL,FULL(8),331.0,1,-4.8
+original,S05,A0,direct,326.2,LASTN,"LASTN(5, inf)",331.0,1,-4.8
+original,S05,A0,direct,326.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",331.0,1,-4.8
+original,S05,A0,direct,326.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",331.0,1,-4.8
+original,S05,A0,direct,326.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",331.0,1,-4.8
+original,S05,A0,direct,326.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",331.0,1,-4.8
+original,S05,A1,direct,325.5,EARLY,EARLY,327.4,0,-1.9
+original,S05,A1,direct,325.5,FULL,FULL(8),327.1,1,-1.6
+original,S05,A1,direct,325.5,LASTN,"LASTN(5, inf)",328.1,1,-2.6
+original,S05,A1,direct,325.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",328.1,1,-2.6
+original,S05,A1,direct,325.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",328.1,1,-2.6
+original,S05,A1,direct,325.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",328.1,1,-2.6
+original,S05,A1,direct,325.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",328.1,1,-2.6
+original,S06,A0,direct,314.6,EARLY,EARLY,310.3,0,4.3
+original,S06,A0,direct,314.6,FULL,FULL(8),310.3,0,4.3
+original,S06,A0,direct,314.6,LASTN,"LASTN(5, inf)",310.1,1,4.5
+original,S06,A0,direct,314.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.1,1,4.5
+original,S06,A0,direct,314.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.1,1,4.5
+original,S06,A0,direct,314.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.1,1,4.5
+original,S06,A0,direct,314.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.1,1,4.5
+original,S06,A1,direct,317.5,EARLY,EARLY,309.8,0,7.7
+original,S06,A1,direct,317.5,FULL,FULL(8),308.7,1,8.8
+original,S06,A1,direct,317.5,LASTN,"LASTN(5, inf)",308.7,1,8.8
+original,S06,A1,direct,317.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",308.7,1,8.8
+original,S06,A1,direct,317.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",308.7,1,8.8
+original,S06,A1,direct,317.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",308.7,1,8.8
+original,S06,A1,direct,317.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",308.7,1,8.8
+original,S06,A2,direct,312.2,EARLY,EARLY,306.6,0,5.6
+original,S06,A2,direct,312.2,FULL,FULL(8),310.0,1,2.2
+original,S06,A2,direct,312.2,LASTN,"LASTN(5, inf)",310.0,1,2.2
+original,S06,A2,direct,312.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.0,1,2.2
+original,S06,A2,direct,312.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.0,1,2.2
+original,S06,A2,direct,312.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.0,1,2.2
+original,S06,A2,direct,312.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.0,1,2.2
+original,S06,A3,direct,312.1,EARLY,EARLY,305.7,0,6.4
+original,S06,A3,direct,312.1,FULL,FULL(8),307.6,1,4.5
+original,S06,A3,direct,312.1,LASTN,"LASTN(5, inf)",307.6,1,4.5
+original,S06,A3,direct,312.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",307.6,1,4.5
+original,S06,A3,direct,312.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",307.6,1,4.5
+original,S06,A3,direct,312.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",307.6,1,4.5
+original,S06,A3,direct,312.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",307.6,1,4.5
+original,S06,A4,direct,318.4,EARLY,EARLY,309.2,0,9.2
+original,S06,A4,direct,318.4,FULL,FULL(8),310.6,1,7.8
+original,S06,A4,direct,318.4,LASTN,"LASTN(5, inf)",310.6,1,7.8
+original,S06,A4,direct,318.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.6,1,7.8
+original,S06,A4,direct,318.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.6,1,7.8
+original,S06,A4,direct,318.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.6,1,7.8
+original,S06,A4,direct,318.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.6,1,7.8
+original,S06,A5,direct,310.5,EARLY,EARLY,303.8,0,6.7
+original,S06,A5,direct,310.5,FULL,FULL(8),309.6,1,0.9
+original,S06,A5,direct,310.5,LASTN,"LASTN(5, inf)",310.1,1,0.4
+original,S06,A5,direct,310.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.1,1,0.4
+original,S06,A5,direct,310.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.1,1,0.4
+original,S06,A5,direct,310.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.1,1,0.4
+original,S06,A5,direct,310.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.1,1,0.4
+original,S06,A6,direct,337.0,EARLY,EARLY,305.7,0,31.3
+original,S06,A6,direct,337.0,FULL,FULL(8),307.7,1,29.3
+original,S06,A6,direct,337.0,LASTN,"LASTN(5, inf)",307.7,1,29.3
+original,S06,A6,direct,337.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",307.7,1,29.3
+original,S06,A6,direct,337.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",307.7,1,29.3
+original,S06,A6,direct,337.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",307.7,1,29.3
+original,S06,A6,direct,337.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",307.7,1,29.3
+original,S06,A7,direct,-323.6,EARLY,EARLY,-318.6,0,-5.0
+original,S06,A7,direct,-323.6,FULL,FULL(8),-319.5,1,-4.1
+original,S06,A7,direct,-323.6,LASTN,"LASTN(5, inf)",-319.5,1,-4.1
+original,S06,A7,direct,-323.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-319.5,1,-4.1
+original,S06,A7,direct,-323.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-319.5,1,-4.1
+original,S06,A7,direct,-323.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-319.5,1,-4.1
+original,S06,A7,direct,-323.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-319.5,1,-4.1
+original,S06,A8,direct,-327.4,EARLY,EARLY,-321.4,0,-6.0
+original,S06,A8,direct,-327.4,FULL,FULL(8),-324.4,1,-3.0
+original,S06,A8,direct,-327.4,LASTN,"LASTN(5, inf)",-324.4,1,-3.0
+original,S06,A8,direct,-327.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-324.4,1,-3.0
+original,S06,A8,direct,-327.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-324.4,1,-3.0
+original,S06,A8,direct,-327.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-324.4,1,-3.0
+original,S06,A8,direct,-327.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-324.4,1,-3.0
+original,S06,A9,direct,-326.7,EARLY,EARLY,-317.7,0,-9.0
+original,S06,A9,direct,-326.7,FULL,FULL(8),-317.6,1,-9.1
+original,S06,A9,direct,-326.7,LASTN,"LASTN(5, inf)",-317.6,1,-9.1
+original,S06,A9,direct,-326.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-317.6,1,-9.1
+original,S06,A9,direct,-326.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-317.6,1,-9.1
+original,S06,A9,direct,-326.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-317.6,1,-9.1
+original,S06,A9,direct,-326.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-317.6,1,-9.1
+original,S06,A10,direct,-313.9,EARLY,EARLY,-317.8,0,3.9
+original,S06,A10,direct,-313.9,FULL,FULL(8),-314.3,1,0.4
+original,S06,A10,direct,-313.9,LASTN,"LASTN(5, inf)",-314.3,1,0.4
+original,S06,A10,direct,-313.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-314.3,1,0.4
+original,S06,A10,direct,-313.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-314.3,1,0.4
+original,S06,A10,direct,-313.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-314.3,1,0.4
+original,S06,A10,direct,-313.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-314.3,1,0.4
+original,S06,A11,direct,-320.4,EARLY,EARLY,-314.6,0,-5.8
+original,S06,A11,direct,-320.4,FULL,FULL(8),-322.4,1,2.0
+original,S06,A11,direct,-320.4,LASTN,"LASTN(5, inf)",-322.4,1,2.0
+original,S06,A11,direct,-320.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-322.4,1,2.0
+original,S06,A11,direct,-320.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-322.4,1,2.0
+original,S06,A11,direct,-320.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-322.4,1,2.0
+original,S06,A11,direct,-320.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-322.4,1,2.0
+original,S06,A12,direct,-323.4,EARLY,EARLY,-318.7,0,-4.7
+original,S06,A12,direct,-323.4,FULL,FULL(8),-318.1,1,-5.3
+original,S06,A12,direct,-323.4,LASTN,"LASTN(5, inf)",-318.1,1,-5.3
+original,S06,A12,direct,-323.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-318.1,1,-5.3
+original,S06,A12,direct,-323.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-318.1,1,-5.3
+original,S06,A12,direct,-323.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-318.1,1,-5.3
+original,S06,A12,direct,-323.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-318.1,1,-5.3
+original,S06,A13,direct,-318.2,EARLY,EARLY,-317.2,0,-1.0
+original,S06,A13,direct,-318.2,FULL,FULL(8),-320.4,1,2.2
+original,S06,A13,direct,-318.2,LASTN,"LASTN(5, inf)",-320.4,1,2.2
+original,S06,A13,direct,-318.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-320.4,1,2.2
+original,S06,A13,direct,-318.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-320.4,1,2.2
+original,S06,A13,direct,-318.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-320.4,1,2.2
+original,S06,A13,direct,-318.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-320.4,1,2.2
+original,S07,A0,direct,-362.2,EARLY,EARLY,-361.1,0,-1.1
+original,S07,A0,direct,-362.2,FULL,FULL(8),-359.3,1,-2.9
+original,S07,A0,direct,-362.2,LASTN,"LASTN(5, inf)",-359.3,1,-2.9
+original,S07,A0,direct,-362.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-359.3,1,-2.9
+original,S07,A0,direct,-362.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-359.3,1,-2.9
+original,S07,A0,direct,-362.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-359.3,1,-2.9
+original,S07,A0,direct,-362.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-359.3,1,-2.9
+original,S07,A1,direct,-368.6,EARLY,EARLY,-361.0,0,-7.6
+original,S07,A1,direct,-368.6,FULL,FULL(8),-360.6,1,-8.0
+original,S07,A1,direct,-368.6,LASTN,"LASTN(5, inf)",-360.6,1,-8.0
+original,S07,A1,direct,-368.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-360.6,1,-8.0
+original,S07,A1,direct,-368.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-360.6,1,-8.0
+original,S07,A1,direct,-368.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-360.6,1,-8.0
+original,S07,A1,direct,-368.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-360.6,1,-8.0
+original,S08,A0,direct,-133.1,EARLY,EARLY,-133.8,0,0.7
+original,S08,A0,direct,-133.1,FULL,FULL(8),-131.7,1,-1.4
+original,S08,A0,direct,-133.1,LASTN,"LASTN(5, inf)",-131.7,1,-1.4
+original,S08,A0,direct,-133.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-131.7,1,-1.4
+original,S08,A0,direct,-133.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-131.7,1,-1.4
+original,S08,A0,direct,-133.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-131.7,1,-1.4
+original,S08,A0,direct,-133.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-131.7,1,-1.4
+original,S08,A1,direct,-135.8,EARLY,EARLY,-133.7,0,-2.1
+original,S08,A1,direct,-135.8,FULL,FULL(8),-135.4,1,-0.4
+original,S08,A1,direct,-135.8,LASTN,"LASTN(5, inf)",-135.4,1,-0.4
+original,S08,A1,direct,-135.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-135.4,1,-0.4
+original,S08,A1,direct,-135.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-135.4,1,-0.4
+original,S08,A1,direct,-135.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-135.4,1,-0.4
+original,S08,A1,direct,-135.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-135.4,1,-0.4
+original,S08,A2,direct,-133.2,EARLY,EARLY,-133.1,0,-0.1
+original,S08,A2,direct,-133.2,FULL,FULL(8),-132.0,1,-1.2
+original,S08,A2,direct,-133.2,LASTN,"LASTN(5, inf)",-132.0,1,-1.2
+original,S08,A2,direct,-133.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-132.0,1,-1.2
+original,S08,A2,direct,-133.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-132.0,1,-1.2
+original,S08,A2,direct,-133.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-132.0,1,-1.2
+original,S08,A2,direct,-133.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-132.0,1,-1.2
+original,S08,A3,direct,-475.2,EARLY,EARLY,-473.8,0,-1.4
+original,S08,A3,direct,-475.2,FULL,FULL(8),-476.2,1,1.0
+original,S08,A3,direct,-475.2,LASTN,"LASTN(5, inf)",-476.2,1,1.0
+original,S08,A3,direct,-475.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-476.2,1,1.0
+original,S08,A3,direct,-475.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-476.2,1,1.0
+original,S08,A3,direct,-475.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-476.2,1,1.0
+original,S08,A3,direct,-475.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-476.2,1,1.0
+original,S08,A4,direct,-473.0,EARLY,EARLY,-473.4,0,0.4
+original,S08,A4,direct,-473.0,FULL,FULL(8),-473.9,1,0.9
+original,S08,A4,direct,-473.0,LASTN,"LASTN(5, inf)",-473.9,1,0.9
+original,S08,A4,direct,-473.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-473.9,1,0.9
+original,S08,A4,direct,-473.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-473.9,1,0.9
+original,S08,A4,direct,-473.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-473.9,1,0.9
+original,S08,A4,direct,-473.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-473.9,1,0.9
+original,S09,A0,direct,185.7,EARLY,EARLY,181.4,0,4.3
+original,S09,A0,direct,185.7,FULL,FULL(8),181.6,1,4.1
+original,S09,A0,direct,185.7,LASTN,"LASTN(5, inf)",181.6,1,4.1
+original,S09,A0,direct,185.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",181.6,1,4.1
+original,S09,A0,direct,185.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",181.6,1,4.1
+original,S09,A0,direct,185.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",181.6,1,4.1
+original,S09,A0,direct,185.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",181.6,1,4.1
+original,S09,A1,direct,184.6,EARLY,EARLY,181.8,0,2.8
+original,S09,A1,direct,184.6,FULL,FULL(8),181.7,1,2.9
+original,S09,A1,direct,184.6,LASTN,"LASTN(5, inf)",181.7,1,2.9
+original,S09,A1,direct,184.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",181.7,1,2.9
+original,S09,A1,direct,184.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",181.7,1,2.9
+original,S09,A1,direct,184.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",181.7,1,2.9
+original,S09,A1,direct,184.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",181.7,1,2.9
+original,S09,A2,direct,182.8,EARLY,EARLY,182.3,0,0.5
+original,S09,A2,direct,182.8,FULL,FULL(8),181.0,1,1.8
+original,S09,A2,direct,182.8,LASTN,"LASTN(5, inf)",181.0,1,1.8
+original,S09,A2,direct,182.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",181.0,1,1.8
+original,S09,A2,direct,182.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",181.0,1,1.8
+original,S09,A2,direct,182.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",181.0,1,1.8
+original,S09,A2,direct,182.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",181.0,1,1.8
+original,S09,A3,direct,-916.0,EARLY,EARLY,-912.7,0,-3.3
+original,S09,A3,direct,-916.0,FULL,FULL(8),-909.9,1,-6.1
+original,S09,A3,direct,-916.0,LASTN,"LASTN(5, inf)",-909.9,1,-6.1
+original,S09,A3,direct,-916.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-909.9,1,-6.1
+original,S09,A3,direct,-916.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-909.9,1,-6.1
+original,S09,A3,direct,-916.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-909.9,1,-6.1
+original,S09,A3,direct,-916.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-909.9,1,-6.1
+original,S09,A4,direct,-904.3,EARLY,EARLY,-908.7,0,4.4
+original,S09,A4,direct,-904.3,FULL,FULL(8),-910.4,1,6.1
+original,S09,A4,direct,-904.3,LASTN,"LASTN(5, inf)",-910.4,1,6.1
+original,S09,A4,direct,-904.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-910.4,1,6.1
+original,S09,A4,direct,-904.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-910.4,1,6.1
+original,S09,A4,direct,-904.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-910.4,1,6.1
+original,S09,A4,direct,-904.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-910.4,1,6.1
+original,S09,A5,direct,-905.3,EARLY,EARLY,-913.3,0,8.0
+original,S09,A5,direct,-905.3,FULL,FULL(8),-909.4,1,4.1
+original,S09,A5,direct,-905.3,LASTN,"LASTN(5, inf)",-909.4,1,4.1
+original,S09,A5,direct,-905.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-909.4,1,4.1
+original,S09,A5,direct,-905.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-909.4,1,4.1
+original,S09,A5,direct,-905.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-909.4,1,4.1
+original,S09,A5,direct,-905.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-909.4,1,4.1
+original,S10,A0,direct,-920.1,EARLY,EARLY,-918.7,0,-1.4
+original,S10,A0,direct,-920.1,FULL,FULL(8),-921.1,1,1.0
+original,S10,A0,direct,-920.1,LASTN,"LASTN(5, inf)",-921.1,1,1.0
+original,S10,A0,direct,-920.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-921.1,1,1.0
+original,S10,A0,direct,-920.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-921.1,1,1.0
+original,S10,A0,direct,-920.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-921.1,1,1.0
+original,S10,A0,direct,-920.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-921.1,1,1.0
+original,S11,A0,direct,-951.7,EARLY,EARLY,-950.9,0,-0.8
+original,S11,A0,direct,-951.7,FULL,FULL(8),-950.8,1,-0.9
+original,S11,A0,direct,-951.7,LASTN,"LASTN(5, inf)",-951.5,1,-0.2
+original,S11,A0,direct,-951.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-951.5,1,-0.2
+original,S11,A0,direct,-951.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-951.5,1,-0.2
+original,S11,A0,direct,-951.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-951.5,1,-0.2
+original,S11,A0,direct,-951.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-951.5,1,-0.2
+original,S12,A0,direct,-956.0,EARLY,EARLY,-966.2,0,10.2
+original,S12,A0,direct,-956.0,FULL,FULL(8),-966.8,1,10.8
+original,S12,A0,direct,-956.0,LASTN,"LASTN(5, inf)",-966.8,1,10.8
+original,S12,A0,direct,-956.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-966.8,1,10.8
+original,S12,A0,direct,-956.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-966.8,1,10.8
+original,S12,A0,direct,-956.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-966.8,1,10.8
+original,S12,A0,direct,-956.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-966.8,1,10.8
+original,S12,A1,direct,-948.2,EARLY,EARLY,-965.9,0,17.7
+original,S12,A1,direct,-948.2,FULL,FULL(8),-966.2,1,18.0
+original,S12,A1,direct,-948.2,LASTN,"LASTN(5, inf)",-966.2,1,18.0
+original,S12,A1,direct,-948.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-966.2,1,18.0
+original,S12,A1,direct,-948.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-966.2,1,18.0
+original,S12,A1,direct,-948.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-966.2,1,18.0
+original,S12,A1,direct,-948.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-966.2,1,18.0
+original,S12,A2,direct,-957.2,EARLY,EARLY,-964.6,0,7.4
+original,S12,A2,direct,-957.2,FULL,FULL(8),-970.3,1,13.1
+original,S12,A2,direct,-957.2,LASTN,"LASTN(5, inf)",-970.3,1,13.1
+original,S12,A2,direct,-957.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-970.3,1,13.1
+original,S12,A2,direct,-957.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-970.3,1,13.1
+original,S12,A2,direct,-957.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-970.3,1,13.1
+original,S12,A2,direct,-957.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-970.3,1,13.1
+original,S13,A0,direct,-393.9,EARLY,EARLY,-403.5,0,9.6
+original,S13,A0,direct,-393.9,FULL,FULL(8),-401.6,1,7.7
+original,S13,A0,direct,-393.9,LASTN,"LASTN(5, inf)",-401.4,1,7.5
+original,S13,A0,direct,-393.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-401.4,1,7.5
+original,S13,A0,direct,-393.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-401.4,1,7.5
+original,S13,A0,direct,-393.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-401.4,1,7.5
+original,S13,A0,direct,-393.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-401.4,1,7.5
+original,S13,A1,direct,-396.5,EARLY,EARLY,-402.4,0,5.9
+original,S13,A1,direct,-396.5,FULL,FULL(8),-401.0,1,4.5
+original,S13,A1,direct,-396.5,LASTN,"LASTN(5, inf)",-401.0,1,4.5
+original,S13,A1,direct,-396.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-401.0,1,4.5
+original,S13,A1,direct,-396.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-401.0,1,4.5
+original,S13,A1,direct,-396.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-401.0,1,4.5
+original,S13,A1,direct,-396.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-401.0,1,4.5
+original,S13,A2,direct,-396.1,EARLY,EARLY,-401.0,0,4.9
+original,S13,A2,direct,-396.1,FULL,FULL(8),-399.6,1,3.5
+original,S13,A2,direct,-396.1,LASTN,"LASTN(5, inf)",-399.6,1,3.5
+original,S13,A2,direct,-396.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-399.6,1,3.5
+original,S13,A2,direct,-396.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-399.6,1,3.5
+original,S13,A2,direct,-396.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-399.6,1,3.5
+original,S13,A2,direct,-396.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-399.6,1,3.5
+original,S13,A3,direct,-107.3,EARLY,EARLY,-115.1,0,7.8
+original,S13,A3,direct,-107.3,FULL,FULL(8),-108.3,1,1.0
+original,S13,A3,direct,-107.3,LASTN,"LASTN(5, inf)",-108.3,1,1.0
+original,S13,A3,direct,-107.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-108.3,1,1.0
+original,S13,A3,direct,-107.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-108.3,1,1.0
+original,S13,A3,direct,-107.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-108.3,1,1.0
+original,S13,A3,direct,-107.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-108.3,1,1.0
+original,S13,A4,direct,-110.8,EARLY,EARLY,-113.9,0,3.1
+original,S13,A4,direct,-110.8,FULL,FULL(8),-113.9,1,3.1
+original,S13,A4,direct,-110.8,LASTN,"LASTN(5, inf)",-113.9,1,3.1
+original,S13,A4,direct,-110.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-113.9,1,3.1
+original,S13,A4,direct,-110.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-113.9,1,3.1
+original,S13,A4,direct,-110.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-113.9,1,3.1
+original,S13,A4,direct,-110.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-113.9,1,3.1
+original,S14,A0,direct,-128.9,EARLY,EARLY,-126.5,0,-2.4
+original,S14,A0,direct,-128.9,FULL,FULL(8),-130.1,1,1.2
+original,S14,A0,direct,-128.9,LASTN,"LASTN(5, inf)",-130.1,1,1.2
+original,S14,A0,direct,-128.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-130.1,1,1.2
+original,S14,A0,direct,-128.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-130.1,1,1.2
+original,S14,A0,direct,-128.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-130.1,1,1.2
+original,S14,A0,direct,-128.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-130.1,1,1.2
+original,S14,A1,direct,-127.5,EARLY,EARLY,-128.3,0,0.8
+original,S14,A1,direct,-127.5,FULL,FULL(8),-128.2,1,0.7
+original,S14,A1,direct,-127.5,LASTN,"LASTN(5, inf)",-128.2,1,0.7
+original,S14,A1,direct,-127.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-128.2,1,0.7
+original,S14,A1,direct,-127.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-128.2,1,0.7
+original,S14,A1,direct,-127.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-128.2,1,0.7
+original,S14,A1,direct,-127.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-128.2,1,0.7
+original,S14,A2,direct,-125.6,EARLY,EARLY,-125.8,0,0.2
+original,S14,A2,direct,-125.6,FULL,FULL(8),-131.1,1,5.5
+original,S14,A2,direct,-125.6,LASTN,"LASTN(5, inf)",-131.1,1,5.5
+original,S14,A2,direct,-125.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-131.1,1,5.5
+original,S14,A2,direct,-125.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-131.1,1,5.5
+original,S14,A2,direct,-125.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-131.1,1,5.5
+original,S14,A2,direct,-125.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-131.1,1,5.5
+original,S14,A4,direct,-229.2,EARLY,EARLY,-230.9,0,1.7
+original,S14,A4,direct,-229.2,FULL,FULL(8),-233.2,1,4.0
+original,S14,A4,direct,-229.2,LASTN,"LASTN(5, inf)",-233.2,1,4.0
+original,S14,A4,direct,-229.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-233.2,1,4.0
+original,S14,A4,direct,-229.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-233.2,1,4.0
+original,S14,A4,direct,-229.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-233.2,1,4.0
+original,S14,A4,direct,-229.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-233.2,1,4.0
+original,S15,A0,direct,-338.6,EARLY,EARLY,-333.7,0,-4.9
+original,S15,A0,direct,-338.6,FULL,FULL(8),-335.7,1,-2.9
+original,S15,A0,direct,-338.6,LASTN,"LASTN(5, inf)",-335.7,1,-2.9
+original,S15,A0,direct,-338.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-335.7,1,-2.9
+original,S15,A0,direct,-338.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-335.7,1,-2.9
+original,S15,A0,direct,-338.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-335.7,1,-2.9
+original,S15,A0,direct,-338.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-335.7,1,-2.9
+original,S16,A0,direct,-575.1,EARLY,EARLY,-580.6,0,5.5
+original,S16,A0,direct,-575.1,FULL,FULL(8),-581.3,1,6.2
+original,S16,A0,direct,-575.1,LASTN,"LASTN(5, inf)",-581.3,1,6.2
+original,S16,A0,direct,-575.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-581.3,1,6.2
+original,S16,A0,direct,-575.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-581.3,1,6.2
+original,S16,A0,direct,-575.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-581.3,1,6.2
+original,S16,A0,direct,-575.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-581.3,1,6.2
+original,S16,A1,direct,-578.1,EARLY,EARLY,-580.0,0,1.9
+original,S16,A1,direct,-578.1,FULL,FULL(8),-581.1,1,3.0
+original,S16,A1,direct,-578.1,LASTN,"LASTN(5, inf)",-581.1,1,3.0
+original,S16,A1,direct,-578.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-581.1,1,3.0
+original,S16,A1,direct,-578.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-581.1,1,3.0
+original,S16,A1,direct,-578.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-581.1,1,3.0
+original,S16,A1,direct,-578.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-581.1,1,3.0
+original,S16,A2,direct,-575.9,EARLY,EARLY,-580.4,0,4.5
+original,S16,A2,direct,-575.9,FULL,FULL(8),-581.9,1,6.0
+original,S16,A2,direct,-575.9,LASTN,"LASTN(5, inf)",-581.9,1,6.0
+original,S16,A2,direct,-575.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-581.9,1,6.0
+original,S16,A2,direct,-575.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-581.9,1,6.0
+original,S16,A2,direct,-575.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-581.9,1,6.0
+original,S16,A2,direct,-575.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-581.9,1,6.0
+original,S17,A0,direct,599.0,EARLY,EARLY,596.7,0,2.3
+original,S17,A0,direct,599.0,FULL,FULL(8),595.4,1,3.6
+original,S17,A0,direct,599.0,LASTN,"LASTN(5, inf)",595.4,1,3.6
+original,S17,A0,direct,599.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",595.4,1,3.6
+original,S17,A0,direct,599.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",595.4,1,3.6
+original,S17,A0,direct,599.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",595.4,1,3.6
+original,S17,A0,direct,599.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",595.4,1,3.6
+original,S17,A1,direct,604.8,EARLY,EARLY,596.5,0,8.3
+original,S17,A1,direct,604.8,FULL,FULL(8),599.0,1,5.8
+original,S17,A1,direct,604.8,LASTN,"LASTN(5, inf)",597.9,1,6.9
+original,S17,A1,direct,604.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",597.9,1,6.9
+original,S17,A1,direct,604.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",597.9,1,6.9
+original,S17,A1,direct,604.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",597.9,1,6.9
+original,S17,A1,direct,604.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",597.9,1,6.9
+original,S17,A2,direct,599.9,EARLY,EARLY,597.8,0,2.1
+original,S17,A2,direct,599.9,FULL,FULL(8),597.2,1,2.7
+original,S17,A2,direct,599.9,LASTN,"LASTN(5, inf)",597.2,1,2.7
+original,S17,A2,direct,599.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",597.2,1,2.7
+original,S17,A2,direct,599.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",597.2,1,2.7
+original,S17,A2,direct,599.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",597.2,1,2.7
+original,S17,A2,direct,599.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",597.2,1,2.7
+original,S17,A3,direct,15.2,EARLY,EARLY,17.7,0,-2.5
+original,S17,A3,direct,15.2,FULL,FULL(8),21.3,1,-6.1
+original,S17,A3,direct,15.2,LASTN,"LASTN(5, inf)",21.3,1,-6.1
+original,S17,A3,direct,15.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",21.3,1,-6.1
+original,S17,A3,direct,15.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",21.3,1,-6.1
+original,S17,A3,direct,15.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",21.3,1,-6.1
+original,S17,A3,direct,15.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",21.3,1,-6.1
+original,S17,A4,direct,18.5,EARLY,EARLY,19.3,0,-0.8
+original,S17,A4,direct,18.5,FULL,FULL(8),18.4,1,0.1
+original,S17,A4,direct,18.5,LASTN,"LASTN(5, inf)",18.4,1,0.1
+original,S17,A4,direct,18.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",18.4,1,0.1
+original,S17,A4,direct,18.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",18.4,1,0.1
+original,S17,A4,direct,18.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",18.4,1,0.1
+original,S17,A4,direct,18.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",18.4,1,0.1
+original,S17,A5,direct,82.5,EARLY,EARLY,21.0,0,61.5
+original,S17,A5,direct,82.5,FULL,FULL(8),16.5,1,66.0
+original,S17,A5,direct,82.5,LASTN,"LASTN(5, inf)",16.5,1,66.0
+original,S17,A5,direct,82.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",16.5,1,66.0
+original,S17,A5,direct,82.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",16.5,1,66.0
+original,S17,A5,direct,82.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",16.5,1,66.0
+original,S17,A5,direct,82.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",16.5,1,66.0
+original,S18,A0,direct,466.3,EARLY,EARLY,462.9,0,3.4
+original,S18,A0,direct,466.3,FULL,FULL(8),463.3,1,3.0
+original,S18,A0,direct,466.3,LASTN,"LASTN(5, inf)",463.3,1,3.0
+original,S18,A0,direct,466.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",463.3,1,3.0
+original,S18,A0,direct,466.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",463.3,1,3.0
+original,S18,A0,direct,466.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",463.3,1,3.0
+original,S18,A0,direct,466.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",463.3,1,3.0
+original,S18,A1,direct,460.1,EARLY,EARLY,462.7,0,-2.6
+original,S18,A1,direct,460.1,FULL,FULL(8),464.8,1,-4.7
+original,S18,A1,direct,460.1,LASTN,"LASTN(5, inf)",464.5,1,-4.4
+original,S18,A1,direct,460.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",464.5,1,-4.4
+original,S18,A1,direct,460.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",464.5,1,-4.4
+original,S18,A1,direct,460.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",464.5,1,-4.4
+original,S18,A1,direct,460.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",464.5,1,-4.4
+original,S18,A2,direct,800.5,EARLY,EARLY,793.8,0,6.7
+original,S18,A2,direct,800.5,FULL,FULL(8),792.5,1,8.0
+original,S18,A2,direct,800.5,LASTN,"LASTN(5, inf)",792.5,1,8.0
+original,S18,A2,direct,800.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",792.5,1,8.0
+original,S18,A2,direct,800.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",792.5,1,8.0
+original,S18,A2,direct,800.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",792.5,1,8.0
+original,S18,A2,direct,800.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",792.5,1,8.0
+original,S18,A3,direct,799.7,EARLY,EARLY,794.8,0,4.9
+original,S18,A3,direct,799.7,FULL,FULL(8),792.2,1,7.5
+original,S18,A3,direct,799.7,LASTN,"LASTN(5, inf)",792.2,1,7.5
+original,S18,A3,direct,799.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",792.2,1,7.5
+original,S18,A3,direct,799.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",792.2,1,7.5
+original,S18,A3,direct,799.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",792.2,1,7.5
+original,S18,A3,direct,799.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",792.2,1,7.5
+original,S19,A0,direct,84.1,EARLY,EARLY,83.5,0,0.6
+original,S19,A0,direct,84.1,FULL,FULL(8),84.5,1,-0.4
+original,S19,A0,direct,84.1,LASTN,"LASTN(5, inf)",84.5,1,-0.4
+original,S19,A0,direct,84.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",84.5,1,-0.4
+original,S19,A0,direct,84.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",84.5,1,-0.4
+original,S19,A0,direct,84.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",84.5,1,-0.4
+original,S19,A0,direct,84.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",84.5,1,-0.4
+original,S19,A1,direct,86.9,EARLY,EARLY,83.5,0,3.4
+original,S19,A1,direct,86.9,FULL,FULL(8),85.0,1,1.9
+original,S19,A1,direct,86.9,LASTN,"LASTN(5, inf)",85.0,1,1.9
+original,S19,A1,direct,86.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",85.0,1,1.9
+original,S19,A1,direct,86.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",85.0,1,1.9
+original,S19,A1,direct,86.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",85.0,1,1.9
+original,S19,A1,direct,86.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",85.0,1,1.9
+original,S19,A2,direct,88.4,EARLY,EARLY,81.8,0,6.6
+original,S19,A2,direct,88.4,FULL,FULL(8),84.8,1,3.6
+original,S19,A2,direct,88.4,LASTN,"LASTN(5, inf)",84.5,1,3.9
+original,S19,A2,direct,88.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",84.5,1,3.9
+original,S19,A2,direct,88.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",84.5,1,3.9
+original,S19,A2,direct,88.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",84.5,1,3.9
+original,S19,A2,direct,88.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",84.5,1,3.9
+original,S20,A0,direct,122.2,EARLY,EARLY,118.2,0,4.0
+original,S20,A0,direct,122.2,FULL,FULL(8),119.7,1,2.5
+original,S20,A0,direct,122.2,LASTN,"LASTN(5, inf)",119.7,1,2.5
+original,S20,A0,direct,122.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",119.7,1,2.5
+original,S20,A0,direct,122.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",119.7,1,2.5
+original,S20,A0,direct,122.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",119.7,1,2.5
+original,S20,A0,direct,122.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",119.7,1,2.5
+original,S22,A0,direct,94.6,EARLY,EARLY,91.7,0,2.9
+original,S22,A0,direct,94.6,FULL,FULL(8),92.8,1,1.8
+original,S22,A0,direct,94.6,LASTN,"LASTN(5, inf)",92.8,1,1.8
+original,S22,A0,direct,94.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",92.8,1,1.8
+original,S22,A0,direct,94.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",92.8,1,1.8
+original,S22,A0,direct,94.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",92.8,1,1.8
+original,S22,A0,direct,94.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",92.8,1,1.8
+original,S22,A1,direct,94.1,EARLY,EARLY,94.5,0,-0.4
+original,S22,A1,direct,94.1,FULL,FULL(8),93.5,1,0.6
+original,S22,A1,direct,94.1,LASTN,"LASTN(5, inf)",93.5,1,0.6
+original,S22,A1,direct,94.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",93.5,1,0.6
+original,S22,A1,direct,94.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",93.5,1,0.6
+original,S22,A1,direct,94.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",93.5,1,0.6
+original,S22,A1,direct,94.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",93.5,1,0.6
+original,S22,A2,direct,94.0,EARLY,EARLY,90.6,0,3.4
+original,S22,A2,direct,94.0,FULL,FULL(8),94.3,1,-0.3
+original,S22,A2,direct,94.0,LASTN,"LASTN(5, inf)",94.3,1,-0.3
+original,S22,A2,direct,94.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",94.3,1,-0.3
+original,S22,A2,direct,94.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",94.3,1,-0.3
+original,S22,A2,direct,94.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",94.3,1,-0.3
+original,S22,A2,direct,94.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",94.3,1,-0.3
+original,S22,A3,direct,-89.0,EARLY,EARLY,-90.3,0,1.3
+original,S22,A3,direct,-89.0,FULL,FULL(8),-90.9,1,1.9
+original,S22,A3,direct,-89.0,LASTN,"LASTN(5, inf)",-90.9,1,1.9
+original,S22,A3,direct,-89.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-90.9,1,1.9
+original,S22,A3,direct,-89.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-90.9,1,1.9
+original,S22,A3,direct,-89.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-90.9,1,1.9
+original,S22,A3,direct,-89.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-90.9,1,1.9
+original,S22,A4,direct,-92.0,EARLY,EARLY,-90.9,0,-1.1
+original,S22,A4,direct,-92.0,FULL,FULL(8),-94.3,1,2.3
+original,S22,A4,direct,-92.0,LASTN,"LASTN(5, inf)",-94.3,1,2.3
+original,S22,A4,direct,-92.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-94.3,1,2.3
+original,S22,A4,direct,-92.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-94.3,1,2.3
+original,S22,A4,direct,-92.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-94.3,1,2.3
+original,S22,A4,direct,-92.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-94.3,1,2.3
+original,S23,A0,direct,103.8,EARLY,EARLY,103.2,0,0.6
+original,S23,A0,direct,103.8,FULL,FULL(8),105.3,1,-1.5
+original,S23,A0,direct,103.8,LASTN,"LASTN(5, inf)",105.3,1,-1.5
+original,S23,A0,direct,103.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",105.3,1,-1.5
+original,S23,A0,direct,103.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",105.3,1,-1.5
+original,S23,A0,direct,103.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",105.3,1,-1.5
+original,S23,A0,direct,103.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",105.3,1,-1.5
+original,S23,A1,direct,103.6,EARLY,EARLY,103.6,0,0.0
+original,S23,A1,direct,103.6,FULL,FULL(8),104.1,1,-0.5
+original,S23,A1,direct,103.6,LASTN,"LASTN(5, inf)",104.1,1,-0.5
+original,S23,A1,direct,103.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",104.1,1,-0.5
+original,S23,A1,direct,103.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",104.1,1,-0.5
+original,S23,A1,direct,103.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",104.1,1,-0.5
+original,S23,A1,direct,103.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",104.1,1,-0.5
+original,S23,A2,direct,106.0,EARLY,EARLY,102.9,0,3.1
+original,S23,A2,direct,106.0,FULL,FULL(8),105.3,1,0.7
+original,S23,A2,direct,106.0,LASTN,"LASTN(5, inf)",105.3,1,0.7
+original,S23,A2,direct,106.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",105.3,1,0.7
+original,S23,A2,direct,106.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",105.3,1,0.7
+original,S23,A2,direct,106.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",105.3,1,0.7
+original,S23,A2,direct,106.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",105.3,1,0.7
+original,S23,A3,direct,103.7,EARLY,EARLY,104.2,0,-0.5
+original,S23,A3,direct,103.7,FULL,FULL(8),105.1,1,-1.4
+original,S23,A3,direct,103.7,LASTN,"LASTN(5, inf)",105.1,1,-1.4
+original,S23,A3,direct,103.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",105.1,1,-1.4
+original,S23,A3,direct,103.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",105.1,1,-1.4
+original,S23,A3,direct,103.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",105.1,1,-1.4
+original,S23,A3,direct,103.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",105.1,1,-1.4
+original,S23,A4,direct,-90.7,EARLY,EARLY,-106.2,0,15.5
+original,S23,A4,direct,-90.7,FULL,FULL(8),-106.7,1,16.0
+original,S23,A4,direct,-90.7,LASTN,"LASTN(5, inf)",-106.7,1,16.0
+original,S23,A4,direct,-90.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-106.7,1,16.0
+original,S23,A4,direct,-90.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-106.7,1,16.0
+original,S23,A4,direct,-90.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-106.7,1,16.0
+original,S23,A4,direct,-90.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-106.7,1,16.0
+original,S23,A5,direct,-103.7,EARLY,EARLY,-107.8,0,4.1
+original,S23,A5,direct,-103.7,FULL,FULL(8),-106.7,1,3.0
+original,S23,A5,direct,-103.7,LASTN,"LASTN(5, inf)",-106.7,1,3.0
+original,S23,A5,direct,-103.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-106.7,1,3.0
+original,S23,A5,direct,-103.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-106.7,1,3.0
+original,S23,A5,direct,-103.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-106.7,1,3.0
+original,S23,A5,direct,-103.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-106.7,1,3.0
+original,S24,A0,direct,-208.1,EARLY,EARLY,-201.0,0,-7.1
+original,S24,A0,direct,-208.1,FULL,FULL(8),-201.8,1,-6.3
+original,S24,A0,direct,-208.1,LASTN,"LASTN(5, inf)",-201.8,1,-6.3
+original,S24,A0,direct,-208.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-201.8,1,-6.3
+original,S24,A0,direct,-208.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-201.8,1,-6.3
+original,S24,A0,direct,-208.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-201.8,1,-6.3
+original,S24,A0,direct,-208.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-201.8,1,-6.3
+original,S24,A1,direct,-211.0,EARLY,EARLY,-207.5,0,-3.5
+original,S24,A1,direct,-211.0,FULL,FULL(8),-205.8,1,-5.2
+original,S24,A1,direct,-211.0,LASTN,"LASTN(5, inf)",-205.8,1,-5.2
+original,S24,A1,direct,-211.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-205.8,1,-5.2
+original,S24,A1,direct,-211.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-205.8,1,-5.2
+original,S24,A1,direct,-211.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-205.8,1,-5.2
+original,S24,A1,direct,-211.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-205.8,1,-5.2
+original,S25,A0,direct,-92.4,EARLY,EARLY,-139.9,0,47.5
+original,S25,A0,direct,-92.4,FULL,FULL(8),-135.4,1,43.0
+original,S25,A0,direct,-92.4,LASTN,"LASTN(5, inf)",-135.4,1,43.0
+original,S25,A0,direct,-92.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-135.4,1,43.0
+original,S25,A0,direct,-92.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-135.4,1,43.0
+original,S25,A0,direct,-92.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-135.4,1,43.0
+original,S25,A0,direct,-92.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-135.4,1,43.0
+original,S25,A1,direct,-138.6,EARLY,EARLY,-141.7,0,3.1
+original,S25,A1,direct,-138.6,FULL,FULL(8),-140.2,1,1.6
+original,S25,A1,direct,-138.6,LASTN,"LASTN(5, inf)",-140.2,1,1.6
+original,S25,A1,direct,-138.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-140.2,1,1.6
+original,S25,A1,direct,-138.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-140.2,1,1.6
+original,S25,A1,direct,-138.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-140.2,1,1.6
+original,S25,A1,direct,-138.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-140.2,1,1.6
+original,S25,A2,direct,-124.9,EARLY,EARLY,-138.4,0,13.5
+original,S25,A2,direct,-124.9,FULL,FULL(8),-137.7,1,12.8
+original,S25,A2,direct,-124.9,LASTN,"LASTN(5, inf)",-137.7,1,12.8
+original,S25,A2,direct,-124.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-137.7,1,12.8
+original,S25,A2,direct,-124.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-137.7,1,12.8
+original,S25,A2,direct,-124.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-137.7,1,12.8
+original,S25,A2,direct,-124.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-137.7,1,12.8
+original,S25,A3,direct,-273.2,EARLY,EARLY,-283.0,0,9.8
+original,S25,A3,direct,-273.2,FULL,FULL(8),-284.2,1,11.0
+original,S25,A3,direct,-273.2,LASTN,"LASTN(5, inf)",-284.2,1,11.0
+original,S25,A3,direct,-273.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-284.2,1,11.0
+original,S25,A3,direct,-273.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-284.2,1,11.0
+original,S25,A3,direct,-273.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-284.2,1,11.0
+original,S25,A3,direct,-273.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-284.2,1,11.0
+original,S25,A4,direct,-263.9,EARLY,EARLY,-286.9,0,23.0
+original,S25,A4,direct,-263.9,FULL,FULL(8),-281.9,1,18.0
+original,S25,A4,direct,-263.9,LASTN,"LASTN(5, inf)",-281.9,1,18.0
+original,S25,A4,direct,-263.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-281.9,1,18.0
+original,S25,A4,direct,-263.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-281.9,1,18.0
+original,S25,A4,direct,-263.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-281.9,1,18.0
+original,S25,A4,direct,-263.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-281.9,1,18.0
+original,S26,A0,direct,-102.1,EARLY,EARLY,-104.4,0,2.3
+original,S26,A0,direct,-102.1,FULL,FULL(8),-103.8,1,1.7
+original,S26,A0,direct,-102.1,LASTN,"LASTN(5, inf)",-103.8,1,1.7
+original,S26,A0,direct,-102.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-103.8,1,1.7
+original,S26,A0,direct,-102.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-103.8,1,1.7
+original,S26,A0,direct,-102.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-103.8,1,1.7
+original,S26,A0,direct,-102.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-103.8,1,1.7
+original,S26,A1,direct,-328.6,EARLY,EARLY,-330.0,0,1.4
+original,S26,A1,direct,-328.6,FULL,FULL(8),-332.6,1,4.0
+original,S26,A1,direct,-328.6,LASTN,"LASTN(5, inf)",-332.6,1,4.0
+original,S26,A1,direct,-328.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-332.6,1,4.0
+original,S26,A1,direct,-328.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-332.6,1,4.0
+original,S26,A1,direct,-328.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-332.6,1,4.0
+original,S26,A1,direct,-328.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-332.6,1,4.0
+original,S26,A2,direct,-100.8,EARLY,EARLY,-105.7,0,4.9
+original,S26,A2,direct,-100.8,FULL,FULL(8),-106.2,1,5.4
+original,S26,A2,direct,-100.8,LASTN,"LASTN(5, inf)",-106.2,1,5.4
+original,S26,A2,direct,-100.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-106.2,1,5.4
+original,S26,A2,direct,-100.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-106.2,1,5.4
+original,S26,A2,direct,-100.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-106.2,1,5.4
+original,S26,A2,direct,-100.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-106.2,1,5.4
+original,S26,A4,direct,-105.9,EARLY,EARLY,-105.7,0,-0.2
+original,S26,A4,direct,-105.9,FULL,FULL(8),-102.7,1,-3.2
+original,S26,A4,direct,-105.9,LASTN,"LASTN(5, inf)",-102.7,1,-3.2
+original,S26,A4,direct,-105.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-102.7,1,-3.2
+original,S26,A4,direct,-105.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-102.7,1,-3.2
+original,S26,A4,direct,-105.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-102.7,1,-3.2
+original,S26,A4,direct,-105.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-102.7,1,-3.2
+original,S26,A5,direct,-328.3,EARLY,EARLY,-331.4,0,3.1
+original,S26,A5,direct,-328.3,FULL,FULL(8),-330.3,1,2.0
+original,S26,A5,direct,-328.3,LASTN,"LASTN(5, inf)",-330.3,1,2.0
+original,S26,A5,direct,-328.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-330.3,1,2.0
+original,S26,A5,direct,-328.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-330.3,1,2.0
+original,S26,A5,direct,-328.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-330.3,1,2.0
+original,S26,A5,direct,-328.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-330.3,1,2.0
+original,S27,A0,direct,51.0,EARLY,EARLY,50.9,0,0.1
+original,S27,A0,direct,51.0,FULL,FULL(8),50.4,1,0.6
+original,S27,A0,direct,51.0,LASTN,"LASTN(5, inf)",50.4,1,0.6
+original,S27,A0,direct,51.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",50.4,1,0.6
+original,S27,A0,direct,51.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",50.4,1,0.6
+original,S27,A0,direct,51.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",50.4,1,0.6
+original,S27,A0,direct,51.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",50.4,1,0.6
+original,S27,A1,direct,51.3,EARLY,EARLY,50.6,0,0.7
+original,S27,A1,direct,51.3,FULL,FULL(8),50.5,1,0.8
+original,S27,A1,direct,51.3,LASTN,"LASTN(5, inf)",50.5,1,0.8
+original,S27,A1,direct,51.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",50.5,1,0.8
+original,S27,A1,direct,51.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",50.5,1,0.8
+original,S27,A1,direct,51.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",50.5,1,0.8
+original,S27,A1,direct,51.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",50.5,1,0.8
+original,S27,A3,direct,-94.9,EARLY,EARLY,-96.6,0,1.7
+original,S27,A3,direct,-94.9,FULL,FULL(8),-94.9,1,0.0
+original,S27,A3,direct,-94.9,LASTN,"LASTN(5, inf)",-94.9,1,0.0
+original,S27,A3,direct,-94.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-94.9,1,0.0
+original,S27,A3,direct,-94.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-94.9,1,0.0
+original,S27,A3,direct,-94.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-94.9,1,0.0
+original,S27,A3,direct,-94.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-94.9,1,0.0
+original,S27,A4,direct,-97.9,EARLY,EARLY,-96.7,0,-1.2
+original,S27,A4,direct,-97.9,FULL,FULL(8),-96.8,1,-1.1
+original,S27,A4,direct,-97.9,LASTN,"LASTN(5, inf)",-96.8,1,-1.1
+original,S27,A4,direct,-97.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-96.8,1,-1.1
+original,S27,A4,direct,-97.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-96.8,1,-1.1
+original,S27,A4,direct,-97.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-96.8,1,-1.1
+original,S27,A4,direct,-97.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-96.8,1,-1.1
+original,S28,A0,direct,61.8,EARLY,EARLY,53.1,0,8.7
+original,S28,A0,direct,61.8,FULL,FULL(5),53.1,0,8.7
+original,S28,A0,direct,61.8,LASTN,"LASTN(4, 10)",53.1,0,8.7
+original,S28,A0,direct,61.8,LASTN_CAP,"LASTN_CAP(4, 10, inf)",53.1,0,8.7
+original,S28,A0,direct,61.8,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",53.1,0,8.7
+original,S28,A0,direct,61.8,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",53.1,0,8.7
+original,S28,A0,direct,61.8,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",53.1,0,8.7
+original,S28,A1,direct,59.4,EARLY,EARLY,51.0,0,8.4
+original,S28,A1,direct,59.4,FULL,FULL(5),53.1,1,6.3
+original,S28,A1,direct,59.4,LASTN,"LASTN(4, 10)",51.0,0,8.4
+original,S28,A1,direct,59.4,LASTN_CAP,"LASTN_CAP(4, 10, inf)",51.0,0,8.4
+original,S28,A1,direct,59.4,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",51.0,0,8.4
+original,S28,A1,direct,59.4,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",51.0,0,8.4
+original,S28,A1,direct,59.4,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",51.0,0,8.4
+original,S28,A2,direct,57.0,EARLY,EARLY,52.6,0,4.4
+original,S28,A2,direct,57.0,FULL,FULL(5),52.6,0,4.4
+original,S28,A2,direct,57.0,LASTN,"LASTN(4, 10)",52.6,0,4.4
+original,S28,A2,direct,57.0,LASTN_CAP,"LASTN_CAP(4, 10, inf)",52.6,0,4.4
+original,S28,A2,direct,57.0,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",52.6,0,4.4
+original,S28,A2,direct,57.0,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",52.6,0,4.4
+original,S28,A2,direct,57.0,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",52.6,0,4.4
+original,S28,A3,direct,-493.7,EARLY,EARLY,-492.6,0,-1.1
+original,S28,A3,direct,-493.7,FULL,FULL(5),-492.8,1,-0.9
+original,S28,A3,direct,-493.7,LASTN,"LASTN(4, 10)",-492.8,1,-0.9
+original,S28,A3,direct,-493.7,LASTN_CAP,"LASTN_CAP(4, 10, inf)",-492.8,1,-0.9
+original,S28,A3,direct,-493.7,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",-492.8,1,-0.9
+original,S28,A3,direct,-493.7,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",-492.8,1,-0.9
+original,S28,A3,direct,-493.7,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",-492.8,1,-0.9
+original,S28,A4,direct,-492.2,EARLY,EARLY,-493.9,0,1.7
+original,S28,A4,direct,-492.2,FULL,FULL(5),-492.2,1,0.0
+original,S28,A4,direct,-492.2,LASTN,"LASTN(4, 10)",-492.2,1,0.0
+original,S28,A4,direct,-492.2,LASTN_CAP,"LASTN_CAP(4, 10, inf)",-492.2,1,0.0
+original,S28,A4,direct,-492.2,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",-492.2,1,0.0
+original,S28,A4,direct,-492.2,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",-492.2,1,0.0
+original,S28,A4,direct,-492.2,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",-492.2,1,0.0
+original,S29,A0,direct,121.1,EARLY,EARLY,120.9,0,0.2
+original,S29,A0,direct,121.1,FULL,FULL(8),124.5,1,-3.4
+original,S29,A0,direct,121.1,LASTN,"LASTN(5, inf)",124.5,1,-3.4
+original,S29,A0,direct,121.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",124.5,1,-3.4
+original,S29,A0,direct,121.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",124.5,1,-3.4
+original,S29,A0,direct,121.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",124.5,1,-3.4
+original,S29,A0,direct,121.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",124.5,1,-3.4
+original,S29,A1,direct,120.4,EARLY,EARLY,120.2,0,0.2
+original,S29,A1,direct,120.4,FULL,FULL(8),123.1,1,-2.7
+original,S29,A1,direct,120.4,LASTN,"LASTN(5, inf)",123.1,1,-2.7
+original,S29,A1,direct,120.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",123.1,1,-2.7
+original,S29,A1,direct,120.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",123.1,1,-2.7
+original,S29,A1,direct,120.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",123.1,1,-2.7
+original,S29,A1,direct,120.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",123.1,1,-2.7
+original,S29,A2,direct,121.7,EARLY,EARLY,120.6,0,1.1
+original,S29,A2,direct,121.7,FULL,FULL(8),126.0,1,-4.3
+original,S29,A2,direct,121.7,LASTN,"LASTN(5, inf)",126.0,1,-4.3
+original,S29,A2,direct,121.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",126.0,1,-4.3
+original,S29,A2,direct,121.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",126.0,1,-4.3
+original,S29,A2,direct,121.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",126.0,1,-4.3
+original,S29,A2,direct,121.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",126.0,1,-4.3
+original,S29,A3,direct,-569.4,EARLY,EARLY,-567.6,0,-1.8
+original,S29,A3,direct,-569.4,FULL,FULL(8),-567.2,1,-2.2
+original,S29,A3,direct,-569.4,LASTN,"LASTN(5, inf)",-567.2,1,-2.2
+original,S29,A3,direct,-569.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-567.2,1,-2.2
+original,S29,A3,direct,-569.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-567.2,1,-2.2
+original,S29,A3,direct,-569.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-567.2,1,-2.2
+original,S29,A3,direct,-569.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-567.2,1,-2.2
+original,S29,A4,direct,-565.0,EARLY,EARLY,-567.5,0,2.5
+original,S29,A4,direct,-565.0,FULL,FULL(8),-569.9,1,4.9
+original,S29,A4,direct,-565.0,LASTN,"LASTN(5, inf)",-569.9,1,4.9
+original,S29,A4,direct,-565.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-569.9,1,4.9
+original,S29,A4,direct,-565.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-569.9,1,4.9
+original,S29,A4,direct,-565.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-569.9,1,4.9
+original,S29,A4,direct,-565.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-569.9,1,4.9
+original,S30,A1,direct,128.3,EARLY,EARLY,133.1,0,-4.8
+original,S30,A1,direct,128.3,FULL,FULL(8),131.6,1,-3.3
+original,S30,A1,direct,128.3,LASTN,"LASTN(5, inf)",131.6,1,-3.3
+original,S30,A1,direct,128.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",131.6,1,-3.3
+original,S30,A1,direct,128.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",131.6,1,-3.3
+original,S30,A1,direct,128.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",131.6,1,-3.3
+original,S30,A1,direct,128.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",131.6,1,-3.3
+original,S30,A3,direct,-577.2,EARLY,EARLY,-578.2,0,1.0
+original,S30,A3,direct,-577.2,FULL,FULL(8),-577.2,1,0.0
+original,S30,A3,direct,-577.2,LASTN,"LASTN(5, inf)",-577.2,1,0.0
+original,S30,A3,direct,-577.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-577.2,1,0.0
+original,S30,A3,direct,-577.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-577.2,1,0.0
+original,S30,A3,direct,-577.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-577.2,1,0.0
+original,S30,A3,direct,-577.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-577.2,1,0.0
+original,S30,A4,direct,-575.9,EARLY,EARLY,-577.7,0,1.8
+original,S30,A4,direct,-575.9,FULL,FULL(8),-578.6,1,2.7
+original,S30,A4,direct,-575.9,LASTN,"LASTN(5, inf)",-578.6,1,2.7
+original,S30,A4,direct,-575.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-578.6,1,2.7
+original,S30,A4,direct,-575.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-578.6,1,2.7
+original,S30,A4,direct,-575.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-578.6,1,2.7
+original,S30,A4,direct,-575.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-578.6,1,2.7
+original,S31,A0,direct,227.5,EARLY,EARLY,219.5,0,8.0
+original,S31,A0,direct,227.5,FULL,FULL(8),219.7,1,7.8
+original,S31,A0,direct,227.5,LASTN,"LASTN(5, inf)",219.7,1,7.8
+original,S31,A0,direct,227.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",219.7,1,7.8
+original,S31,A0,direct,227.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",219.7,1,7.8
+original,S31,A0,direct,227.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",219.7,1,7.8
+original,S31,A0,direct,227.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",219.7,1,7.8
+original,S31,A1,direct,229.1,EARLY,EARLY,220.3,0,8.8
+original,S31,A1,direct,229.1,FULL,FULL(8),222.4,1,6.7
+original,S31,A1,direct,229.1,LASTN,"LASTN(5, inf)",222.4,1,6.7
+original,S31,A1,direct,229.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",222.4,1,6.7
+original,S31,A1,direct,229.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",222.4,1,6.7
+original,S31,A1,direct,229.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",222.4,1,6.7
+original,S31,A1,direct,229.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",222.4,1,6.7
+original,S31,A2,direct,223.2,EARLY,EARLY,220.7,0,2.5
+original,S31,A2,direct,223.2,FULL,FULL(8),219.9,1,3.3
+original,S31,A2,direct,223.2,LASTN,"LASTN(5, inf)",219.9,1,3.3
+original,S31,A2,direct,223.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",219.9,1,3.3
+original,S31,A2,direct,223.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",219.9,1,3.3
+original,S31,A2,direct,223.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",219.9,1,3.3
+original,S31,A2,direct,223.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",219.9,1,3.3
+original,S31,A3,direct,-698.0,EARLY,EARLY,-695.4,0,-2.6
+original,S31,A3,direct,-698.0,FULL,FULL(8),-696.0,1,-2.0
+original,S31,A3,direct,-698.0,LASTN,"LASTN(5, inf)",-696.0,1,-2.0
+original,S31,A3,direct,-698.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-696.0,1,-2.0
+original,S31,A3,direct,-698.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-696.0,1,-2.0
+original,S31,A3,direct,-698.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-696.0,1,-2.0
+original,S31,A3,direct,-698.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-696.0,1,-2.0
+original,S31,A4,direct,-692.3,EARLY,EARLY,-696.1,0,3.8
+original,S31,A4,direct,-692.3,FULL,FULL(8),-693.4,1,1.1
+original,S31,A4,direct,-692.3,LASTN,"LASTN(5, inf)",-693.4,1,1.1
+original,S31,A4,direct,-692.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-693.4,1,1.1
+original,S31,A4,direct,-692.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-693.4,1,1.1
+original,S31,A4,direct,-692.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-693.4,1,1.1
+original,S31,A4,direct,-692.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-693.4,1,1.1
+original,S31,A5,direct,-697.4,EARLY,EARLY,-695.8,0,-1.6
+original,S31,A5,direct,-697.4,FULL,FULL(8),-697.3,1,-0.1
+original,S31,A5,direct,-697.4,LASTN,"LASTN(5, inf)",-697.3,1,-0.1
+original,S31,A5,direct,-697.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-697.3,1,-0.1
+original,S31,A5,direct,-697.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-697.3,1,-0.1
+original,S31,A5,direct,-697.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-697.3,1,-0.1
+original,S31,A5,direct,-697.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-697.3,1,-0.1
+original,S32,A0,direct,511.3,EARLY,EARLY,512.9,0,-1.6
+original,S32,A0,direct,511.3,FULL,FULL(8),512.9,0,-1.6
+original,S32,A0,direct,511.3,LASTN,"LASTN(5, inf)",519.3,1,-8.0
+original,S32,A0,direct,511.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",519.3,1,-8.0
+original,S32,A0,direct,511.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",519.3,1,-8.0
+original,S32,A0,direct,511.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",519.3,1,-8.0
+original,S32,A0,direct,511.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",519.3,1,-8.0
+original,S32,A1,direct,512.9,EARLY,EARLY,510.1,0,2.8
+original,S32,A1,direct,512.9,FULL,FULL(8),515.7,1,-2.8
+original,S32,A1,direct,512.9,LASTN,"LASTN(5, inf)",515.7,1,-2.8
+original,S32,A1,direct,512.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",515.7,1,-2.8
+original,S32,A1,direct,512.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",515.7,1,-2.8
+original,S32,A1,direct,512.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",515.7,1,-2.8
+original,S32,A1,direct,512.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",515.7,1,-2.8
+original,S33,A0,direct,365.1,EARLY,EARLY,361.6,0,3.5
+original,S33,A0,direct,365.1,FULL,FULL(8),362.4,1,2.7
+original,S33,A0,direct,365.1,LASTN,"LASTN(5, inf)",362.4,1,2.7
+original,S33,A0,direct,365.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",362.4,1,2.7
+original,S33,A0,direct,365.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",362.4,1,2.7
+original,S33,A0,direct,365.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",362.4,1,2.7
+original,S33,A0,direct,365.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",362.4,1,2.7
+original,S33,A1,direct,361.6,EARLY,EARLY,359.5,0,2.1
+original,S33,A1,direct,361.6,FULL,FULL(8),363.0,1,-1.4
+original,S33,A1,direct,361.6,LASTN,"LASTN(5, inf)",363.0,1,-1.4
+original,S33,A1,direct,361.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",363.0,1,-1.4
+original,S33,A1,direct,361.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",363.0,1,-1.4
+original,S33,A1,direct,361.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",363.0,1,-1.4
+original,S33,A1,direct,361.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",363.0,1,-1.4
+original,S34,A0,direct,519.9,EARLY,EARLY,524.5,0,-4.6
+original,S34,A0,direct,519.9,FULL,FULL(8),523.1,1,-3.2
+original,S34,A0,direct,519.9,LASTN,"LASTN(5, inf)",522.6,1,-2.7
+original,S34,A0,direct,519.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",522.6,1,-2.7
+original,S34,A0,direct,519.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",522.6,1,-2.7
+original,S34,A0,direct,519.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",522.6,1,-2.7
+original,S34,A0,direct,519.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",522.6,1,-2.7
+original,S34,A1,direct,-695.1,EARLY,EARLY,-692.4,0,-2.7
+original,S34,A1,direct,-695.1,FULL,FULL(8),-695.2,1,0.1
+original,S34,A1,direct,-695.1,LASTN,"LASTN(5, inf)",-695.2,1,0.1
+original,S34,A1,direct,-695.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-695.2,1,0.1
+original,S34,A1,direct,-695.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-695.2,1,0.1
+original,S34,A1,direct,-695.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-695.2,1,0.1
+original,S34,A1,direct,-695.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-695.2,1,0.1
+original,S34,A2,direct,-691.3,EARLY,EARLY,-692.0,0,0.7
+original,S34,A2,direct,-691.3,FULL,FULL(8),-693.4,1,2.1
+original,S34,A2,direct,-691.3,LASTN,"LASTN(5, inf)",-693.4,1,2.1
+original,S34,A2,direct,-691.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-693.4,1,2.1
+original,S34,A2,direct,-691.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-693.4,1,2.1
+original,S34,A2,direct,-691.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-693.4,1,2.1
+original,S34,A2,direct,-691.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-693.4,1,2.1
+original,S36,A0,direct,513.2,EARLY,EARLY,514.9,0,-1.7
+original,S36,A0,direct,513.2,FULL,FULL(8),514.8,1,-1.6
+original,S36,A0,direct,513.2,LASTN,"LASTN(5, inf)",514.8,1,-1.6
+original,S36,A0,direct,513.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",514.8,1,-1.6
+original,S36,A0,direct,513.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",514.8,1,-1.6
+original,S36,A0,direct,513.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",514.8,1,-1.6
+original,S36,A0,direct,513.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",514.8,1,-1.6
+original,S37,A0,direct,-146.0,EARLY,EARLY,-152.1,0,6.1
+original,S37,A0,direct,-146.0,FULL,FULL(8),-152.7,1,6.7
+original,S37,A0,direct,-146.0,LASTN,"LASTN(4, 15)",-152.7,1,6.7
+original,S37,A0,direct,-146.0,LASTN_CAP,"LASTN_CAP(4, inf, 15)",-152.7,1,6.7
+original,S37,A0,direct,-146.0,LASTN_CAP10,"LASTN_CAP(4, 15, 10)",-152.7,1,6.7
+original,S37,A0,direct,-146.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-152.7,1,6.7
+original,S37,A0,direct,-146.0,LASTN_CAP20,"LASTN_CAP(4, 15, 20)",-152.7,1,6.7
+original,S37,A2,direct,854.9,EARLY,EARLY,855.9,0,-1.0
+original,S37,A2,direct,854.9,FULL,FULL(8),853.8,1,1.1
+original,S37,A2,direct,854.9,LASTN,"LASTN(4, 15)",855.9,0,-1.0
+original,S37,A2,direct,854.9,LASTN_CAP,"LASTN_CAP(4, inf, 15)",861.5,1,-6.6
+original,S37,A2,direct,854.9,LASTN_CAP10,"LASTN_CAP(4, 15, 10)",855.9,0,-1.0
+original,S37,A2,direct,854.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",861.5,1,-6.6
+original,S37,A2,direct,854.9,LASTN_CAP20,"LASTN_CAP(4, 15, 20)",855.9,0,-1.0
+original,S37,A3,direct,852.2,EARLY,EARLY,856.0,0,-3.8
+original,S37,A3,direct,852.2,FULL,FULL(8),852.2,1,0.0
+original,S37,A3,direct,852.2,LASTN,"LASTN(4, 15)",861.5,1,-9.3
+original,S37,A3,direct,852.2,LASTN_CAP,"LASTN_CAP(4, inf, 15)",861.5,1,-9.3
+original,S37,A3,direct,852.2,LASTN_CAP10,"LASTN_CAP(4, 15, 10)",861.5,1,-9.3
+original,S37,A3,direct,852.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",861.5,1,-9.3
+original,S37,A3,direct,852.2,LASTN_CAP20,"LASTN_CAP(4, 15, 20)",861.5,1,-9.3
+original,S38,A0,probe_triggered,39.4,EARLY,EARLY,40.9,0,-1.5
+original,S38,A0,probe_triggered,39.4,FULL,FULL(8),38.8,1,0.6
+original,S38,A0,probe_triggered,39.4,LASTN,"LASTN(5, inf)",38.8,1,0.6
+original,S38,A0,probe_triggered,39.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",38.8,1,0.6
+original,S38,A0,probe_triggered,39.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",38.8,1,0.6
+original,S38,A0,probe_triggered,39.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",38.8,1,0.6
+original,S38,A0,probe_triggered,39.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",38.8,1,0.6
+original,S38,A1,probe_triggered,48.1,EARLY,EARLY,38.7,0,9.4
+original,S38,A1,probe_triggered,48.1,FULL,FULL(8),38.4,1,9.7
+original,S38,A1,probe_triggered,48.1,LASTN,"LASTN(5, inf)",38.4,1,9.7
+original,S38,A1,probe_triggered,48.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",38.4,1,9.7
+original,S38,A1,probe_triggered,48.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",38.4,1,9.7
+original,S38,A1,probe_triggered,48.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",38.4,1,9.7
+original,S38,A1,probe_triggered,48.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",38.4,1,9.7
+original,S38,A2,probe_triggered,39.5,EARLY,EARLY,38.8,0,0.7
+original,S38,A2,probe_triggered,39.5,FULL,FULL(8),40.7,1,-1.2
+original,S38,A2,probe_triggered,39.5,LASTN,"LASTN(5, inf)",40.7,1,-1.2
+original,S38,A2,probe_triggered,39.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",40.7,1,-1.2
+original,S38,A2,probe_triggered,39.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",40.7,1,-1.2
+original,S38,A2,probe_triggered,39.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",40.7,1,-1.2
+original,S38,A2,probe_triggered,39.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",40.7,1,-1.2
+original,S39,A2,direct,244.8,EARLY,EARLY,219.8,0,25.0
+original,S39,A2,direct,244.8,FULL,FULL(8),222.6,1,22.2
+original,S39,A2,direct,244.8,LASTN,"LASTN(5, inf)",222.6,1,22.2
+original,S39,A2,direct,244.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",222.6,1,22.2
+original,S39,A2,direct,244.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",222.6,1,22.2
+original,S39,A2,direct,244.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",222.6,1,22.2
+original,S39,A2,direct,244.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",222.6,1,22.2
+original,S39,A3,direct,247.4,EARLY,EARLY,221.9,0,25.5
+original,S39,A3,direct,247.4,FULL,FULL(8),223.8,1,23.6
+original,S39,A3,direct,247.4,LASTN,"LASTN(5, inf)",223.8,1,23.6
+original,S39,A3,direct,247.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",223.8,1,23.6
+original,S39,A3,direct,247.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",223.8,1,23.6
+original,S39,A3,direct,247.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",223.8,1,23.6
+original,S39,A3,direct,247.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",223.8,1,23.6
+original,S40,A0,direct,113.7,EARLY,EARLY,88.5,0,25.2
+original,S40,A0,direct,113.7,FULL,FULL(8),87.6,1,26.1
+original,S40,A0,direct,113.7,LASTN,"LASTN(5, inf)",87.6,1,26.1
+original,S40,A0,direct,113.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",87.6,1,26.1
+original,S40,A0,direct,113.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",87.6,1,26.1
+original,S40,A0,direct,113.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",87.6,1,26.1
+original,S40,A0,direct,113.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",87.6,1,26.1
+original,S40,A1,direct,85.8,EARLY,EARLY,84.7,0,1.1
+original,S40,A1,direct,85.8,FULL,FULL(8),88.6,1,-2.8
+original,S40,A1,direct,85.8,LASTN,"LASTN(5, inf)",88.6,1,-2.8
+original,S40,A1,direct,85.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",88.6,1,-2.8
+original,S40,A1,direct,85.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",88.6,1,-2.8
+original,S40,A1,direct,85.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",88.6,1,-2.8
+original,S40,A1,direct,85.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",88.6,1,-2.8
+corrected,S01,A1,direct,118.5,EARLY,EARLY,120.0,0,-1.5
+corrected,S01,A1,direct,118.5,FULL,FULL(8),119.6,1,-1.1
+corrected,S01,A1,direct,118.5,LASTN,"LASTN(4, inf)",120.2,1,-1.7
+corrected,S01,A1,direct,118.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",120.2,1,-1.7
+corrected,S01,A1,direct,118.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",120.2,1,-1.7
+corrected,S01,A1,direct,118.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",120.2,1,-1.7
+corrected,S01,A1,direct,118.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",120.2,1,-1.7
+corrected,S02,A0,direct,476.2,EARLY,EARLY,472.4,0,3.8
+corrected,S02,A0,direct,476.2,FULL,FULL(8),471.7,1,4.5
+corrected,S02,A0,direct,476.2,LASTN,"LASTN(4, inf)",471.6,1,4.6
+corrected,S02,A0,direct,476.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",471.6,1,4.6
+corrected,S02,A0,direct,476.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",471.6,1,4.6
+corrected,S02,A0,direct,476.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",471.6,1,4.6
+corrected,S02,A0,direct,476.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",471.6,1,4.6
+corrected,S02,A1,direct,475.0,EARLY,EARLY,470.6,0,4.4
+corrected,S02,A1,direct,475.0,FULL,FULL(8),472.7,1,2.3
+corrected,S02,A1,direct,475.0,LASTN,"LASTN(4, inf)",472.6,1,2.4
+corrected,S02,A1,direct,475.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",472.6,1,2.4
+corrected,S02,A1,direct,475.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",472.6,1,2.4
+corrected,S02,A1,direct,475.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",472.6,1,2.4
+corrected,S02,A1,direct,475.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",472.6,1,2.4
+corrected,S02,A2,direct,475.5,EARLY,EARLY,471.6,0,3.9
+corrected,S02,A2,direct,475.5,FULL,FULL(8),472.6,1,2.9
+corrected,S02,A2,direct,475.5,LASTN,"LASTN(4, inf)",471.6,1,3.9
+corrected,S02,A2,direct,475.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",471.6,1,3.9
+corrected,S02,A2,direct,475.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",471.6,1,3.9
+corrected,S02,A2,direct,475.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",471.6,1,3.9
+corrected,S02,A2,direct,475.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",471.6,1,3.9
+corrected,S03,A0,direct,143.3,EARLY,EARLY,143.1,0,0.2
+corrected,S03,A0,direct,143.3,FULL,FULL(8),141.2,1,2.1
+corrected,S03,A0,direct,143.3,LASTN,"LASTN(4, inf)",141.2,1,2.1
+corrected,S03,A0,direct,143.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",141.2,1,2.1
+corrected,S03,A0,direct,143.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",141.2,1,2.1
+corrected,S03,A0,direct,143.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",141.2,1,2.1
+corrected,S03,A0,direct,143.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",141.2,1,2.1
+corrected,S03,A1,direct,144.5,EARLY,EARLY,145.5,0,-1.0
+corrected,S03,A1,direct,144.5,FULL,FULL(8),141.6,1,2.9
+corrected,S03,A1,direct,144.5,LASTN,"LASTN(4, inf)",141.6,1,2.9
+corrected,S03,A1,direct,144.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",141.6,1,2.9
+corrected,S03,A1,direct,144.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",141.6,1,2.9
+corrected,S03,A1,direct,144.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",141.6,1,2.9
+corrected,S03,A1,direct,144.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",141.6,1,2.9
+corrected,S03,A2,direct,143.6,EARLY,EARLY,143.1,0,0.5
+corrected,S03,A2,direct,143.6,FULL,FULL(8),142.4,1,1.2
+corrected,S03,A2,direct,143.6,LASTN,"LASTN(4, inf)",142.4,1,1.2
+corrected,S03,A2,direct,143.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",142.4,1,1.2
+corrected,S03,A2,direct,143.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",142.4,1,1.2
+corrected,S03,A2,direct,143.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",142.4,1,1.2
+corrected,S03,A2,direct,143.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",142.4,1,1.2
+corrected,S04,A0,direct,214.5,EARLY,EARLY,216.3,0,-1.8
+corrected,S04,A0,direct,214.5,FULL,FULL(8),220.0,1,-5.5
+corrected,S04,A0,direct,214.5,LASTN,"LASTN(5, inf)",220.0,1,-5.5
+corrected,S04,A0,direct,214.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",220.0,1,-5.5
+corrected,S04,A0,direct,214.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",220.0,1,-5.5
+corrected,S04,A0,direct,214.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",220.0,1,-5.5
+corrected,S04,A0,direct,214.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",220.0,1,-5.5
+corrected,S04,A1,direct,212.7,EARLY,EARLY,218.1,0,-5.4
+corrected,S04,A1,direct,212.7,FULL,FULL(8),217.7,1,-5.0
+corrected,S04,A1,direct,212.7,LASTN,"LASTN(5, inf)",218.2,1,-5.5
+corrected,S04,A1,direct,212.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",218.2,1,-5.5
+corrected,S04,A1,direct,212.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",218.2,1,-5.5
+corrected,S04,A1,direct,212.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",218.2,1,-5.5
+corrected,S04,A1,direct,212.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",218.2,1,-5.5
+corrected,S04,A2,direct,218.9,EARLY,EARLY,215.8,0,3.1
+corrected,S04,A2,direct,218.9,FULL,FULL(8),215.5,1,3.4
+corrected,S04,A2,direct,218.9,LASTN,"LASTN(5, inf)",218.1,1,0.8
+corrected,S04,A2,direct,218.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",218.1,1,0.8
+corrected,S04,A2,direct,218.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",218.1,1,0.8
+corrected,S04,A2,direct,218.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",218.1,1,0.8
+corrected,S04,A2,direct,218.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",218.1,1,0.8
+corrected,S05,A0,direct,326.2,EARLY,EARLY,328.9,0,-2.7
+corrected,S05,A0,direct,326.2,FULL,FULL(8),329.6,1,-3.4
+corrected,S05,A0,direct,326.2,LASTN,"LASTN(5, inf)",331.0,1,-4.8
+corrected,S05,A0,direct,326.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",331.0,1,-4.8
+corrected,S05,A0,direct,326.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",331.0,1,-4.8
+corrected,S05,A0,direct,326.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",331.0,1,-4.8
+corrected,S05,A0,direct,326.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",331.0,1,-4.8
+corrected,S05,A1,direct,325.5,EARLY,EARLY,326.8,0,-1.3
+corrected,S05,A1,direct,325.5,FULL,FULL(8),327.1,1,-1.6
+corrected,S05,A1,direct,325.5,LASTN,"LASTN(5, inf)",328.1,1,-2.6
+corrected,S05,A1,direct,325.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",328.1,1,-2.6
+corrected,S05,A1,direct,325.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",328.1,1,-2.6
+corrected,S05,A1,direct,325.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",328.1,1,-2.6
+corrected,S05,A1,direct,325.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",328.1,1,-2.6
+corrected,S06,A0,direct,314.6,EARLY,EARLY,310.3,0,4.3
+corrected,S06,A0,direct,314.6,FULL,FULL(5),307.0,1,7.6
+corrected,S06,A0,direct,314.6,LASTN,"LASTN(5, inf)",310.1,1,4.5
+corrected,S06,A0,direct,314.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.1,1,4.5
+corrected,S06,A0,direct,314.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.1,1,4.5
+corrected,S06,A0,direct,314.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.1,1,4.5
+corrected,S06,A0,direct,314.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.1,1,4.5
+corrected,S06,A1,direct,317.5,EARLY,EARLY,308.9,0,8.6
+corrected,S06,A1,direct,317.5,FULL,FULL(5),308.7,1,8.8
+corrected,S06,A1,direct,317.5,LASTN,"LASTN(5, inf)",308.7,1,8.8
+corrected,S06,A1,direct,317.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",308.7,1,8.8
+corrected,S06,A1,direct,317.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",308.7,1,8.8
+corrected,S06,A1,direct,317.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",308.7,1,8.8
+corrected,S06,A1,direct,317.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",308.7,1,8.8
+corrected,S06,A2,direct,312.2,EARLY,EARLY,306.6,0,5.6
+corrected,S06,A2,direct,312.2,FULL,FULL(5),308.9,1,3.3
+corrected,S06,A2,direct,312.2,LASTN,"LASTN(5, inf)",310.0,1,2.2
+corrected,S06,A2,direct,312.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.0,1,2.2
+corrected,S06,A2,direct,312.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.0,1,2.2
+corrected,S06,A2,direct,312.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.0,1,2.2
+corrected,S06,A2,direct,312.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.0,1,2.2
+corrected,S06,A3,direct,312.1,EARLY,EARLY,305.7,0,6.4
+corrected,S06,A3,direct,312.1,FULL,FULL(5),306.8,1,5.3
+corrected,S06,A3,direct,312.1,LASTN,"LASTN(5, inf)",307.6,1,4.5
+corrected,S06,A3,direct,312.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",307.6,1,4.5
+corrected,S06,A3,direct,312.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",307.6,1,4.5
+corrected,S06,A3,direct,312.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",307.6,1,4.5
+corrected,S06,A3,direct,312.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",307.6,1,4.5
+corrected,S06,A4,direct,318.4,EARLY,EARLY,307.9,0,10.5
+corrected,S06,A4,direct,318.4,FULL,FULL(5),309.5,1,8.9
+corrected,S06,A4,direct,318.4,LASTN,"LASTN(5, inf)",310.6,1,7.8
+corrected,S06,A4,direct,318.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.6,1,7.8
+corrected,S06,A4,direct,318.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.6,1,7.8
+corrected,S06,A4,direct,318.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.6,1,7.8
+corrected,S06,A4,direct,318.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.6,1,7.8
+corrected,S06,A5,direct,310.5,EARLY,EARLY,303.8,0,6.7
+corrected,S06,A5,direct,310.5,FULL,FULL(5),309.6,1,0.9
+corrected,S06,A5,direct,310.5,LASTN,"LASTN(5, inf)",310.1,1,0.4
+corrected,S06,A5,direct,310.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",310.1,1,0.4
+corrected,S06,A5,direct,310.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",310.1,1,0.4
+corrected,S06,A5,direct,310.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",310.1,1,0.4
+corrected,S06,A5,direct,310.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",310.1,1,0.4
+corrected,S06,A6,direct,337.0,EARLY,EARLY,305.7,0,31.3
+corrected,S06,A6,direct,337.0,FULL,FULL(5),305.7,0,31.3
+corrected,S06,A6,direct,337.0,LASTN,"LASTN(5, inf)",307.7,1,29.3
+corrected,S06,A6,direct,337.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",307.7,1,29.3
+corrected,S06,A6,direct,337.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",307.7,1,29.3
+corrected,S06,A6,direct,337.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",307.7,1,29.3
+corrected,S06,A6,direct,337.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",307.7,1,29.3
+corrected,S06,A7,direct,-323.6,EARLY,EARLY,-319.0,0,-4.6
+corrected,S06,A7,direct,-323.6,FULL,FULL(5),-320.4,1,-3.2
+corrected,S06,A7,direct,-323.6,LASTN,"LASTN(5, inf)",-319.5,1,-4.1
+corrected,S06,A7,direct,-323.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-319.5,1,-4.1
+corrected,S06,A7,direct,-323.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-319.5,1,-4.1
+corrected,S06,A7,direct,-323.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-319.5,1,-4.1
+corrected,S06,A7,direct,-323.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-319.5,1,-4.1
+corrected,S06,A8,direct,-327.4,EARLY,EARLY,-321.5,0,-5.9
+corrected,S06,A8,direct,-327.4,FULL,FULL(5),-325.3,1,-2.1
+corrected,S06,A8,direct,-327.4,LASTN,"LASTN(5, inf)",-324.4,1,-3.0
+corrected,S06,A8,direct,-327.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-324.4,1,-3.0
+corrected,S06,A8,direct,-327.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-324.4,1,-3.0
+corrected,S06,A8,direct,-327.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-324.4,1,-3.0
+corrected,S06,A8,direct,-327.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-324.4,1,-3.0
+corrected,S06,A9,direct,-326.7,EARLY,EARLY,-318.1,0,-8.6
+corrected,S06,A9,direct,-326.7,FULL,FULL(5),-317.6,1,-9.1
+corrected,S06,A9,direct,-326.7,LASTN,"LASTN(5, inf)",-317.6,1,-9.1
+corrected,S06,A9,direct,-326.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-317.6,1,-9.1
+corrected,S06,A9,direct,-326.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-317.6,1,-9.1
+corrected,S06,A9,direct,-326.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-317.6,1,-9.1
+corrected,S06,A9,direct,-326.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-317.6,1,-9.1
+corrected,S06,A10,direct,-313.9,EARLY,EARLY,-319.4,0,5.5
+corrected,S06,A10,direct,-313.9,FULL,FULL(5),-319.4,0,5.5
+corrected,S06,A10,direct,-313.9,LASTN,"LASTN(5, inf)",-314.3,1,0.4
+corrected,S06,A10,direct,-313.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-314.3,1,0.4
+corrected,S06,A10,direct,-313.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-314.3,1,0.4
+corrected,S06,A10,direct,-313.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-314.3,1,0.4
+corrected,S06,A10,direct,-313.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-314.3,1,0.4
+corrected,S06,A11,direct,-320.4,EARLY,EARLY,-317.4,0,-3.0
+corrected,S06,A11,direct,-320.4,FULL,FULL(5),-322.4,1,2.0
+corrected,S06,A11,direct,-320.4,LASTN,"LASTN(5, inf)",-322.4,1,2.0
+corrected,S06,A11,direct,-320.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-322.4,1,2.0
+corrected,S06,A11,direct,-320.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-322.4,1,2.0
+corrected,S06,A11,direct,-320.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-322.4,1,2.0
+corrected,S06,A11,direct,-320.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-322.4,1,2.0
+corrected,S06,A12,direct,-323.4,EARLY,EARLY,-319.0,0,-4.4
+corrected,S06,A12,direct,-323.4,FULL,FULL(5),-319.1,1,-4.3
+corrected,S06,A12,direct,-323.4,LASTN,"LASTN(5, inf)",-318.1,1,-5.3
+corrected,S06,A12,direct,-323.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-318.1,1,-5.3
+corrected,S06,A12,direct,-323.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-318.1,1,-5.3
+corrected,S06,A12,direct,-323.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-318.1,1,-5.3
+corrected,S06,A12,direct,-323.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-318.1,1,-5.3
+corrected,S06,A13,direct,-318.2,EARLY,EARLY,-318.1,0,-0.1
+corrected,S06,A13,direct,-318.2,FULL,FULL(5),-320.4,1,2.2
+corrected,S06,A13,direct,-318.2,LASTN,"LASTN(5, inf)",-320.4,1,2.2
+corrected,S06,A13,direct,-318.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-320.4,1,2.2
+corrected,S06,A13,direct,-318.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-320.4,1,2.2
+corrected,S06,A13,direct,-318.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-320.4,1,2.2
+corrected,S06,A13,direct,-318.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-320.4,1,2.2
+corrected,S07,A0,direct,-362.2,EARLY,EARLY,-362.1,0,-0.1
+corrected,S07,A0,direct,-362.2,FULL,FULL(8),-359.3,1,-2.9
+corrected,S07,A0,direct,-362.2,LASTN,"LASTN(5, inf)",-359.3,1,-2.9
+corrected,S07,A0,direct,-362.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-359.3,1,-2.9
+corrected,S07,A0,direct,-362.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-359.3,1,-2.9
+corrected,S07,A0,direct,-362.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-359.3,1,-2.9
+corrected,S07,A0,direct,-362.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-359.3,1,-2.9
+corrected,S07,A1,direct,-368.6,EARLY,EARLY,-361.0,0,-7.6
+corrected,S07,A1,direct,-368.6,FULL,FULL(8),-360.6,1,-8.0
+corrected,S07,A1,direct,-368.6,LASTN,"LASTN(5, inf)",-360.6,1,-8.0
+corrected,S07,A1,direct,-368.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-360.6,1,-8.0
+corrected,S07,A1,direct,-368.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-360.6,1,-8.0
+corrected,S07,A1,direct,-368.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-360.6,1,-8.0
+corrected,S07,A1,direct,-368.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-360.6,1,-8.0
+corrected,S08,A0,direct,-133.1,EARLY,EARLY,-134.1,0,1.0
+corrected,S08,A0,direct,-133.1,FULL,FULL(8),-131.7,1,-1.4
+corrected,S08,A0,direct,-133.1,LASTN,"LASTN(5, inf)",-131.7,1,-1.4
+corrected,S08,A0,direct,-133.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-131.7,1,-1.4
+corrected,S08,A0,direct,-133.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-131.7,1,-1.4
+corrected,S08,A0,direct,-133.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-131.7,1,-1.4
+corrected,S08,A0,direct,-133.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-131.7,1,-1.4
+corrected,S08,A1,direct,-135.8,EARLY,EARLY,-133.8,0,-2.0
+corrected,S08,A1,direct,-135.8,FULL,FULL(8),-135.4,1,-0.4
+corrected,S08,A1,direct,-135.8,LASTN,"LASTN(5, inf)",-135.4,1,-0.4
+corrected,S08,A1,direct,-135.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-135.4,1,-0.4
+corrected,S08,A1,direct,-135.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-135.4,1,-0.4
+corrected,S08,A1,direct,-135.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-135.4,1,-0.4
+corrected,S08,A1,direct,-135.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-135.4,1,-0.4
+corrected,S08,A2,direct,-133.2,EARLY,EARLY,-133.1,0,-0.1
+corrected,S08,A2,direct,-133.2,FULL,FULL(8),-132.0,1,-1.2
+corrected,S08,A2,direct,-133.2,LASTN,"LASTN(5, inf)",-132.0,1,-1.2
+corrected,S08,A2,direct,-133.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-132.0,1,-1.2
+corrected,S08,A2,direct,-133.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-132.0,1,-1.2
+corrected,S08,A2,direct,-133.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-132.0,1,-1.2
+corrected,S08,A2,direct,-133.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-132.0,1,-1.2
+corrected,S08,A3,direct,-475.2,EARLY,EARLY,-473.9,0,-1.3
+corrected,S08,A3,direct,-475.2,FULL,FULL(8),-477.1,1,1.9
+corrected,S08,A3,direct,-475.2,LASTN,"LASTN(5, inf)",-476.2,1,1.0
+corrected,S08,A3,direct,-475.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-476.2,1,1.0
+corrected,S08,A3,direct,-475.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-476.2,1,1.0
+corrected,S08,A3,direct,-475.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-476.2,1,1.0
+corrected,S08,A3,direct,-475.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-476.2,1,1.0
+corrected,S08,A4,direct,-473.0,EARLY,EARLY,-474.6,0,1.6
+corrected,S08,A4,direct,-473.0,FULL,FULL(8),-474.4,1,1.4
+corrected,S08,A4,direct,-473.0,LASTN,"LASTN(5, inf)",-473.9,1,0.9
+corrected,S08,A4,direct,-473.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-473.9,1,0.9
+corrected,S08,A4,direct,-473.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-473.9,1,0.9
+corrected,S08,A4,direct,-473.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-473.9,1,0.9
+corrected,S08,A4,direct,-473.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-473.9,1,0.9
+corrected,S09,A0,direct,185.7,EARLY,EARLY,180.9,0,4.8
+corrected,S09,A0,direct,185.7,FULL,FULL(8),181.6,1,4.1
+corrected,S09,A0,direct,185.7,LASTN,"LASTN(4, inf)",180.7,1,5.0
+corrected,S09,A0,direct,185.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",180.7,1,5.0
+corrected,S09,A0,direct,185.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",180.7,1,5.0
+corrected,S09,A0,direct,185.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",180.7,1,5.0
+corrected,S09,A0,direct,185.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",180.7,1,5.0
+corrected,S09,A1,direct,184.6,EARLY,EARLY,180.1,0,4.5
+corrected,S09,A1,direct,184.6,FULL,FULL(8),181.7,1,2.9
+corrected,S09,A1,direct,184.6,LASTN,"LASTN(4, inf)",180.5,1,4.1
+corrected,S09,A1,direct,184.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",180.5,1,4.1
+corrected,S09,A1,direct,184.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",180.5,1,4.1
+corrected,S09,A1,direct,184.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",180.5,1,4.1
+corrected,S09,A1,direct,184.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",180.5,1,4.1
+corrected,S09,A2,direct,182.8,EARLY,EARLY,182.2,0,0.6
+corrected,S09,A2,direct,182.8,FULL,FULL(8),181.0,1,1.8
+corrected,S09,A2,direct,182.8,LASTN,"LASTN(4, inf)",180.3,1,2.5
+corrected,S09,A2,direct,182.8,LASTN_CAP,"LASTN_CAP(4, inf, inf)",180.3,1,2.5
+corrected,S09,A2,direct,182.8,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",180.3,1,2.5
+corrected,S09,A2,direct,182.8,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",180.3,1,2.5
+corrected,S09,A2,direct,182.8,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",180.3,1,2.5
+corrected,S09,A3,direct,-916.0,EARLY,EARLY,-912.8,0,-3.2
+corrected,S09,A3,direct,-916.0,FULL,FULL(8),-909.9,1,-6.1
+corrected,S09,A3,direct,-916.0,LASTN,"LASTN(4, inf)",-912.0,1,-4.0
+corrected,S09,A3,direct,-916.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-912.0,1,-4.0
+corrected,S09,A3,direct,-916.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-912.0,1,-4.0
+corrected,S09,A3,direct,-916.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-912.0,1,-4.0
+corrected,S09,A3,direct,-916.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-912.0,1,-4.0
+corrected,S09,A4,direct,-904.3,EARLY,EARLY,-908.9,0,4.6
+corrected,S09,A4,direct,-904.3,FULL,FULL(8),-910.4,1,6.1
+corrected,S09,A4,direct,-904.3,LASTN,"LASTN(4, inf)",-910.3,1,6.0
+corrected,S09,A4,direct,-904.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-910.3,1,6.0
+corrected,S09,A4,direct,-904.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-910.3,1,6.0
+corrected,S09,A4,direct,-904.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-910.3,1,6.0
+corrected,S09,A4,direct,-904.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-910.3,1,6.0
+corrected,S09,A5,direct,-905.3,EARLY,EARLY,-913.4,0,8.1
+corrected,S09,A5,direct,-905.3,FULL,FULL(8),-909.4,1,4.1
+corrected,S09,A5,direct,-905.3,LASTN,"LASTN(4, inf)",-909.3,1,4.0
+corrected,S09,A5,direct,-905.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-909.3,1,4.0
+corrected,S09,A5,direct,-905.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-909.3,1,4.0
+corrected,S09,A5,direct,-905.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-909.3,1,4.0
+corrected,S09,A5,direct,-905.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-909.3,1,4.0
+corrected,S10,A0,direct,-920.1,EARLY,EARLY,-918.8,0,-1.3
+corrected,S10,A0,direct,-920.1,FULL,FULL(8),-921.2,1,1.1
+corrected,S10,A0,direct,-920.1,LASTN,"LASTN(4, inf)",-921.2,1,1.1
+corrected,S10,A0,direct,-920.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-921.2,1,1.1
+corrected,S10,A0,direct,-920.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-921.2,1,1.1
+corrected,S10,A0,direct,-920.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-921.2,1,1.1
+corrected,S10,A0,direct,-920.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-921.2,1,1.1
+corrected,S11,A0,direct,-951.7,EARLY,EARLY,-951.0,0,-0.7
+corrected,S11,A0,direct,-951.7,FULL,FULL(8),-951.1,1,-0.6
+corrected,S11,A0,direct,-951.7,LASTN,"LASTN(4, inf)",-951.9,1,0.2
+corrected,S11,A0,direct,-951.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-951.9,1,0.2
+corrected,S11,A0,direct,-951.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-951.9,1,0.2
+corrected,S11,A0,direct,-951.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-951.9,1,0.2
+corrected,S11,A0,direct,-951.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-951.9,1,0.2
+corrected,S12,A0,direct,-956.0,EARLY,EARLY,-966.8,0,10.8
+corrected,S12,A0,direct,-956.0,FULL,FULL(8),-966.8,1,10.8
+corrected,S12,A0,direct,-956.0,LASTN,"LASTN(5, inf)",-966.8,1,10.8
+corrected,S12,A0,direct,-956.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-966.8,1,10.8
+corrected,S12,A0,direct,-956.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-966.8,1,10.8
+corrected,S12,A0,direct,-956.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-966.8,1,10.8
+corrected,S12,A0,direct,-956.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-966.8,1,10.8
+corrected,S12,A1,direct,-948.2,EARLY,EARLY,-966.1,0,17.9
+corrected,S12,A1,direct,-948.2,FULL,FULL(8),-966.2,1,18.0
+corrected,S12,A1,direct,-948.2,LASTN,"LASTN(5, inf)",-966.2,1,18.0
+corrected,S12,A1,direct,-948.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-966.2,1,18.0
+corrected,S12,A1,direct,-948.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-966.2,1,18.0
+corrected,S12,A1,direct,-948.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-966.2,1,18.0
+corrected,S12,A1,direct,-948.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-966.2,1,18.0
+corrected,S12,A2,direct,-957.2,EARLY,EARLY,-965.3,0,8.1
+corrected,S12,A2,direct,-957.2,FULL,FULL(8),-970.3,1,13.1
+corrected,S12,A2,direct,-957.2,LASTN,"LASTN(5, inf)",-970.3,1,13.1
+corrected,S12,A2,direct,-957.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-970.3,1,13.1
+corrected,S12,A2,direct,-957.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-970.3,1,13.1
+corrected,S12,A2,direct,-957.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-970.3,1,13.1
+corrected,S12,A2,direct,-957.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-970.3,1,13.1
+corrected,S13,A0,direct,-393.9,EARLY,EARLY,-403.8,0,9.9
+corrected,S13,A0,direct,-393.9,FULL,FULL(8),-401.6,1,7.7
+corrected,S13,A0,direct,-393.9,LASTN,"LASTN(5, inf)",-401.4,1,7.5
+corrected,S13,A0,direct,-393.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-401.4,1,7.5
+corrected,S13,A0,direct,-393.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-401.4,1,7.5
+corrected,S13,A0,direct,-393.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-401.4,1,7.5
+corrected,S13,A0,direct,-393.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-401.4,1,7.5
+corrected,S13,A1,direct,-396.5,EARLY,EARLY,-402.4,0,5.9
+corrected,S13,A1,direct,-396.5,FULL,FULL(8),-401.0,1,4.5
+corrected,S13,A1,direct,-396.5,LASTN,"LASTN(5, inf)",-401.0,1,4.5
+corrected,S13,A1,direct,-396.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-401.0,1,4.5
+corrected,S13,A1,direct,-396.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-401.0,1,4.5
+corrected,S13,A1,direct,-396.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-401.0,1,4.5
+corrected,S13,A1,direct,-396.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-401.0,1,4.5
+corrected,S13,A2,direct,-396.1,EARLY,EARLY,-401.0,0,4.9
+corrected,S13,A2,direct,-396.1,FULL,FULL(8),-399.6,1,3.5
+corrected,S13,A2,direct,-396.1,LASTN,"LASTN(5, inf)",-399.6,1,3.5
+corrected,S13,A2,direct,-396.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-399.6,1,3.5
+corrected,S13,A2,direct,-396.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-399.6,1,3.5
+corrected,S13,A2,direct,-396.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-399.6,1,3.5
+corrected,S13,A2,direct,-396.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-399.6,1,3.5
+corrected,S13,A3,direct,-107.3,EARLY,EARLY,-115.1,0,7.8
+corrected,S13,A3,direct,-107.3,FULL,FULL(8),-108.3,1,1.0
+corrected,S13,A3,direct,-107.3,LASTN,"LASTN(5, inf)",-108.3,1,1.0
+corrected,S13,A3,direct,-107.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-108.3,1,1.0
+corrected,S13,A3,direct,-107.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-108.3,1,1.0
+corrected,S13,A3,direct,-107.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-108.3,1,1.0
+corrected,S13,A3,direct,-107.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-108.3,1,1.0
+corrected,S13,A4,direct,-110.8,EARLY,EARLY,-113.9,0,3.1
+corrected,S13,A4,direct,-110.8,FULL,FULL(8),-113.9,1,3.1
+corrected,S13,A4,direct,-110.8,LASTN,"LASTN(5, inf)",-113.9,1,3.1
+corrected,S13,A4,direct,-110.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-113.9,1,3.1
+corrected,S13,A4,direct,-110.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-113.9,1,3.1
+corrected,S13,A4,direct,-110.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-113.9,1,3.1
+corrected,S13,A4,direct,-110.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-113.9,1,3.1
+corrected,S14,A0,direct,-128.9,EARLY,EARLY,-126.7,0,-2.2
+corrected,S14,A0,direct,-128.9,FULL,FULL(8),-130.1,1,1.2
+corrected,S14,A0,direct,-128.9,LASTN,"LASTN(4, inf)",-130.6,1,1.7
+corrected,S14,A0,direct,-128.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-130.6,1,1.7
+corrected,S14,A0,direct,-128.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-130.6,1,1.7
+corrected,S14,A0,direct,-128.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-130.6,1,1.7
+corrected,S14,A0,direct,-128.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-130.6,1,1.7
+corrected,S14,A1,direct,-127.5,EARLY,EARLY,-128.3,0,0.8
+corrected,S14,A1,direct,-127.5,FULL,FULL(8),-128.2,1,0.7
+corrected,S14,A1,direct,-127.5,LASTN,"LASTN(4, inf)",-129.1,1,1.6
+corrected,S14,A1,direct,-127.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-129.1,1,1.6
+corrected,S14,A1,direct,-127.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-129.1,1,1.6
+corrected,S14,A1,direct,-127.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-129.1,1,1.6
+corrected,S14,A1,direct,-127.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-129.1,1,1.6
+corrected,S14,A2,direct,-125.6,EARLY,EARLY,-126.5,0,0.9
+corrected,S14,A2,direct,-125.6,FULL,FULL(8),-131.3,1,5.7
+corrected,S14,A2,direct,-125.6,LASTN,"LASTN(4, inf)",-131.3,1,5.7
+corrected,S14,A2,direct,-125.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-131.3,1,5.7
+corrected,S14,A2,direct,-125.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-131.3,1,5.7
+corrected,S14,A2,direct,-125.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-131.3,1,5.7
+corrected,S14,A2,direct,-125.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-131.3,1,5.7
+corrected,S14,A4,direct,-229.2,EARLY,EARLY,-231.7,0,2.5
+corrected,S14,A4,direct,-229.2,FULL,FULL(8),-233.2,1,4.0
+corrected,S14,A4,direct,-229.2,LASTN,"LASTN(4, inf)",-232.9,1,3.7
+corrected,S14,A4,direct,-229.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-232.9,1,3.7
+corrected,S14,A4,direct,-229.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-232.9,1,3.7
+corrected,S14,A4,direct,-229.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-232.9,1,3.7
+corrected,S14,A4,direct,-229.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-232.9,1,3.7
+corrected,S15,A0,direct,-338.6,EARLY,EARLY,-334.0,0,-4.6
+corrected,S15,A0,direct,-338.6,FULL,FULL(8),-336.4,1,-2.2
+corrected,S15,A0,direct,-338.6,LASTN,"LASTN(5, inf)",-335.7,1,-2.9
+corrected,S15,A0,direct,-338.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-335.7,1,-2.9
+corrected,S15,A0,direct,-338.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-335.7,1,-2.9
+corrected,S15,A0,direct,-338.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-335.7,1,-2.9
+corrected,S15,A0,direct,-338.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-335.7,1,-2.9
+corrected,S16,A0,direct,-575.1,EARLY,EARLY,-580.8,0,5.7
+corrected,S16,A0,direct,-575.1,FULL,FULL(8),-581.3,1,6.2
+corrected,S16,A0,direct,-575.1,LASTN,"LASTN(4, inf)",-581.5,1,6.4
+corrected,S16,A0,direct,-575.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-581.5,1,6.4
+corrected,S16,A0,direct,-575.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-581.5,1,6.4
+corrected,S16,A0,direct,-575.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-581.5,1,6.4
+corrected,S16,A0,direct,-575.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-581.5,1,6.4
+corrected,S16,A1,direct,-578.1,EARLY,EARLY,-580.5,0,2.4
+corrected,S16,A1,direct,-578.1,FULL,FULL(8),-581.1,1,3.0
+corrected,S16,A1,direct,-578.1,LASTN,"LASTN(4, inf)",-581.8,1,3.7
+corrected,S16,A1,direct,-578.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-581.8,1,3.7
+corrected,S16,A1,direct,-578.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-581.8,1,3.7
+corrected,S16,A1,direct,-578.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-581.8,1,3.7
+corrected,S16,A1,direct,-578.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-581.8,1,3.7
+corrected,S16,A2,direct,-575.9,EARLY,EARLY,-580.5,0,4.6
+corrected,S16,A2,direct,-575.9,FULL,FULL(8),-581.9,1,6.0
+corrected,S16,A2,direct,-575.9,LASTN,"LASTN(4, inf)",-582.5,1,6.6
+corrected,S16,A2,direct,-575.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-582.5,1,6.6
+corrected,S16,A2,direct,-575.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-582.5,1,6.6
+corrected,S16,A2,direct,-575.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-582.5,1,6.6
+corrected,S16,A2,direct,-575.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-582.5,1,6.6
+corrected,S17,A0,direct,599.0,EARLY,EARLY,596.5,0,2.5
+corrected,S17,A0,direct,599.0,FULL,FULL(8),595.4,1,3.6
+corrected,S17,A0,direct,599.0,LASTN,"LASTN(4, inf)",595.4,1,3.6
+corrected,S17,A0,direct,599.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",595.4,1,3.6
+corrected,S17,A0,direct,599.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",595.4,1,3.6
+corrected,S17,A0,direct,599.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",595.4,1,3.6
+corrected,S17,A0,direct,599.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",595.4,1,3.6
+corrected,S17,A1,direct,604.8,EARLY,EARLY,595.9,0,8.9
+corrected,S17,A1,direct,604.8,FULL,FULL(8),598.5,1,6.3
+corrected,S17,A1,direct,604.8,LASTN,"LASTN(4, inf)",597.8,1,7.0
+corrected,S17,A1,direct,604.8,LASTN_CAP,"LASTN_CAP(4, inf, inf)",597.8,1,7.0
+corrected,S17,A1,direct,604.8,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",597.8,1,7.0
+corrected,S17,A1,direct,604.8,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",597.8,1,7.0
+corrected,S17,A1,direct,604.8,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",597.8,1,7.0
+corrected,S17,A2,direct,599.9,EARLY,EARLY,597.5,0,2.4
+corrected,S17,A2,direct,599.9,FULL,FULL(8),597.2,1,2.7
+corrected,S17,A2,direct,599.9,LASTN,"LASTN(4, inf)",596.7,1,3.2
+corrected,S17,A2,direct,599.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",596.7,1,3.2
+corrected,S17,A2,direct,599.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",596.7,1,3.2
+corrected,S17,A2,direct,599.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",596.7,1,3.2
+corrected,S17,A2,direct,599.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",596.7,1,3.2
+corrected,S17,A3,direct,15.2,EARLY,EARLY,17.7,0,-2.5
+corrected,S17,A3,direct,15.2,FULL,FULL(8),21.3,1,-6.1
+corrected,S17,A3,direct,15.2,LASTN,"LASTN(4, inf)",20.4,1,-5.2
+corrected,S17,A3,direct,15.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",20.4,1,-5.2
+corrected,S17,A3,direct,15.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",20.4,1,-5.2
+corrected,S17,A3,direct,15.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",20.4,1,-5.2
+corrected,S17,A3,direct,15.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",20.4,1,-5.2
+corrected,S17,A4,direct,18.5,EARLY,EARLY,18.6,0,-0.1
+corrected,S17,A4,direct,18.5,FULL,FULL(8),18.4,1,0.1
+corrected,S17,A4,direct,18.5,LASTN,"LASTN(4, inf)",18.2,1,0.3
+corrected,S17,A4,direct,18.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",18.2,1,0.3
+corrected,S17,A4,direct,18.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",18.2,1,0.3
+corrected,S17,A4,direct,18.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",18.2,1,0.3
+corrected,S17,A4,direct,18.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",18.2,1,0.3
+corrected,S17,A5,direct,82.5,EARLY,EARLY,21.0,0,61.5
+corrected,S17,A5,direct,82.5,FULL,FULL(8),16.5,1,66.0
+corrected,S17,A5,direct,82.5,LASTN,"LASTN(4, inf)",16.3,1,66.2
+corrected,S17,A5,direct,82.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",16.3,1,66.2
+corrected,S17,A5,direct,82.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",16.3,1,66.2
+corrected,S17,A5,direct,82.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",16.3,1,66.2
+corrected,S17,A5,direct,82.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",16.3,1,66.2
+corrected,S18,A0,direct,466.3,EARLY,EARLY,462.9,0,3.4
+corrected,S18,A0,direct,466.3,FULL,FULL(8),463.3,1,3.0
+corrected,S18,A0,direct,466.3,LASTN,"LASTN(5, inf)",463.3,1,3.0
+corrected,S18,A0,direct,466.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",463.3,1,3.0
+corrected,S18,A0,direct,466.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",463.3,1,3.0
+corrected,S18,A0,direct,466.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",463.3,1,3.0
+corrected,S18,A0,direct,466.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",463.3,1,3.0
+corrected,S18,A1,direct,460.1,EARLY,EARLY,462.7,0,-2.6
+corrected,S18,A1,direct,460.1,FULL,FULL(8),464.6,1,-4.5
+corrected,S18,A1,direct,460.1,LASTN,"LASTN(5, inf)",464.5,1,-4.4
+corrected,S18,A1,direct,460.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",464.5,1,-4.4
+corrected,S18,A1,direct,460.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",464.5,1,-4.4
+corrected,S18,A1,direct,460.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",464.5,1,-4.4
+corrected,S18,A1,direct,460.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",464.5,1,-4.4
+corrected,S18,A2,direct,800.5,EARLY,EARLY,793.8,0,6.7
+corrected,S18,A2,direct,800.5,FULL,FULL(8),792.5,1,8.0
+corrected,S18,A2,direct,800.5,LASTN,"LASTN(5, inf)",792.5,1,8.0
+corrected,S18,A2,direct,800.5,LASTN_CAP,"LASTN_CAP(5, inf, inf)",792.5,1,8.0
+corrected,S18,A2,direct,800.5,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",792.5,1,8.0
+corrected,S18,A2,direct,800.5,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",792.5,1,8.0
+corrected,S18,A2,direct,800.5,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",792.5,1,8.0
+corrected,S18,A3,direct,799.7,EARLY,EARLY,794.8,0,4.9
+corrected,S18,A3,direct,799.7,FULL,FULL(8),792.2,1,7.5
+corrected,S18,A3,direct,799.7,LASTN,"LASTN(5, inf)",792.2,1,7.5
+corrected,S18,A3,direct,799.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",792.2,1,7.5
+corrected,S18,A3,direct,799.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",792.2,1,7.5
+corrected,S18,A3,direct,799.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",792.2,1,7.5
+corrected,S18,A3,direct,799.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",792.2,1,7.5
+corrected,S19,A0,direct,84.1,EARLY,EARLY,83.0,0,1.1
+corrected,S19,A0,direct,84.1,FULL,FULL(8),84.2,1,-0.1
+corrected,S19,A0,direct,84.1,LASTN,"LASTN(4, inf)",84.3,1,-0.2
+corrected,S19,A0,direct,84.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",84.3,1,-0.2
+corrected,S19,A0,direct,84.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",84.3,1,-0.2
+corrected,S19,A0,direct,84.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",84.3,1,-0.2
+corrected,S19,A0,direct,84.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",84.3,1,-0.2
+corrected,S19,A1,direct,86.9,EARLY,EARLY,83.2,0,3.7
+corrected,S19,A1,direct,86.9,FULL,FULL(8),84.5,1,2.4
+corrected,S19,A1,direct,86.9,LASTN,"LASTN(4, inf)",84.5,1,2.4
+corrected,S19,A1,direct,86.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",84.5,1,2.4
+corrected,S19,A1,direct,86.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",84.5,1,2.4
+corrected,S19,A1,direct,86.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",84.5,1,2.4
+corrected,S19,A1,direct,86.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",84.5,1,2.4
+corrected,S19,A2,direct,88.4,EARLY,EARLY,81.3,0,7.1
+corrected,S19,A2,direct,88.4,FULL,FULL(8),84.7,1,3.7
+corrected,S19,A2,direct,88.4,LASTN,"LASTN(4, inf)",84.1,1,4.3
+corrected,S19,A2,direct,88.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",84.1,1,4.3
+corrected,S19,A2,direct,88.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",84.1,1,4.3
+corrected,S19,A2,direct,88.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",84.1,1,4.3
+corrected,S19,A2,direct,88.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",84.1,1,4.3
+corrected,S20,A0,direct,122.2,EARLY,EARLY,118.2,0,4.0
+corrected,S20,A0,direct,122.2,FULL,FULL(8),119.7,1,2.5
+corrected,S20,A0,direct,122.2,LASTN,"LASTN(5, inf)",119.7,1,2.5
+corrected,S20,A0,direct,122.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",119.7,1,2.5
+corrected,S20,A0,direct,122.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",119.7,1,2.5
+corrected,S20,A0,direct,122.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",119.7,1,2.5
+corrected,S20,A0,direct,122.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",119.7,1,2.5
+corrected,S22,A0,direct,94.6,EARLY,EARLY,91.7,0,2.9
+corrected,S22,A0,direct,94.6,FULL,FULL(8),92.8,1,1.8
+corrected,S22,A0,direct,94.6,LASTN,"LASTN(4, inf)",92.7,1,1.9
+corrected,S22,A0,direct,94.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",92.7,1,1.9
+corrected,S22,A0,direct,94.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",92.7,1,1.9
+corrected,S22,A0,direct,94.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",92.7,1,1.9
+corrected,S22,A0,direct,94.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",92.7,1,1.9
+corrected,S22,A1,direct,94.1,EARLY,EARLY,93.8,0,0.3
+corrected,S22,A1,direct,94.1,FULL,FULL(8),92.7,1,1.4
+corrected,S22,A1,direct,94.1,LASTN,"LASTN(4, inf)",93.3,1,0.8
+corrected,S22,A1,direct,94.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",93.3,1,0.8
+corrected,S22,A1,direct,94.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",93.3,1,0.8
+corrected,S22,A1,direct,94.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",93.3,1,0.8
+corrected,S22,A1,direct,94.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",93.3,1,0.8
+corrected,S22,A2,direct,94.0,EARLY,EARLY,89.8,0,4.2
+corrected,S22,A2,direct,94.0,FULL,FULL(8),93.9,1,0.1
+corrected,S22,A2,direct,94.0,LASTN,"LASTN(4, inf)",95.5,1,-1.5
+corrected,S22,A2,direct,94.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",95.5,1,-1.5
+corrected,S22,A2,direct,94.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",95.5,1,-1.5
+corrected,S22,A2,direct,94.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",95.5,1,-1.5
+corrected,S22,A2,direct,94.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",95.5,1,-1.5
+corrected,S22,A3,direct,-89.0,EARLY,EARLY,-90.3,0,1.3
+corrected,S22,A3,direct,-89.0,FULL,FULL(8),-90.9,1,1.9
+corrected,S22,A3,direct,-89.0,LASTN,"LASTN(4, inf)",-89.9,1,0.9
+corrected,S22,A3,direct,-89.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-89.9,1,0.9
+corrected,S22,A3,direct,-89.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-89.9,1,0.9
+corrected,S22,A3,direct,-89.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-89.9,1,0.9
+corrected,S22,A3,direct,-89.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-89.9,1,0.9
+corrected,S22,A4,direct,-92.0,EARLY,EARLY,-91.4,0,-0.6
+corrected,S22,A4,direct,-92.0,FULL,FULL(8),-94.3,1,2.3
+corrected,S22,A4,direct,-92.0,LASTN,"LASTN(4, inf)",-94.1,1,2.1
+corrected,S22,A4,direct,-92.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-94.1,1,2.1
+corrected,S22,A4,direct,-92.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-94.1,1,2.1
+corrected,S22,A4,direct,-92.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-94.1,1,2.1
+corrected,S22,A4,direct,-92.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-94.1,1,2.1
+corrected,S23,A0,direct,103.8,EARLY,EARLY,102.8,0,1.0
+corrected,S23,A0,direct,103.8,FULL,FULL(8),105.3,1,-1.5
+corrected,S23,A0,direct,103.8,LASTN,"LASTN(4, inf)",106.5,1,-2.7
+corrected,S23,A0,direct,103.8,LASTN_CAP,"LASTN_CAP(4, inf, inf)",106.5,1,-2.7
+corrected,S23,A0,direct,103.8,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",106.5,1,-2.7
+corrected,S23,A0,direct,103.8,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",106.5,1,-2.7
+corrected,S23,A0,direct,103.8,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",106.5,1,-2.7
+corrected,S23,A1,direct,103.6,EARLY,EARLY,102.8,0,0.8
+corrected,S23,A1,direct,103.6,FULL,FULL(8),104.0,1,-0.4
+corrected,S23,A1,direct,103.6,LASTN,"LASTN(4, inf)",104.0,1,-0.4
+corrected,S23,A1,direct,103.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",104.0,1,-0.4
+corrected,S23,A1,direct,103.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",104.0,1,-0.4
+corrected,S23,A1,direct,103.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",104.0,1,-0.4
+corrected,S23,A1,direct,103.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",104.0,1,-0.4
+corrected,S23,A2,direct,106.0,EARLY,EARLY,102.7,0,3.3
+corrected,S23,A2,direct,106.0,FULL,FULL(8),105.2,1,0.8
+corrected,S23,A2,direct,106.0,LASTN,"LASTN(4, inf)",105.5,1,0.5
+corrected,S23,A2,direct,106.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",105.5,1,0.5
+corrected,S23,A2,direct,106.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",105.5,1,0.5
+corrected,S23,A2,direct,106.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",105.5,1,0.5
+corrected,S23,A2,direct,106.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",105.5,1,0.5
+corrected,S23,A3,direct,103.7,EARLY,EARLY,103.9,0,-0.2
+corrected,S23,A3,direct,103.7,FULL,FULL(8),105.1,1,-1.4
+corrected,S23,A3,direct,103.7,LASTN,"LASTN(4, inf)",105.2,1,-1.5
+corrected,S23,A3,direct,103.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",105.2,1,-1.5
+corrected,S23,A3,direct,103.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",105.2,1,-1.5
+corrected,S23,A3,direct,103.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",105.2,1,-1.5
+corrected,S23,A3,direct,103.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",105.2,1,-1.5
+corrected,S23,A4,direct,-90.7,EARLY,EARLY,-106.2,0,15.5
+corrected,S23,A4,direct,-90.7,FULL,FULL(8),-106.7,1,16.0
+corrected,S23,A4,direct,-90.7,LASTN,"LASTN(4, inf)",-106.0,1,15.3
+corrected,S23,A4,direct,-90.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-106.0,1,15.3
+corrected,S23,A4,direct,-90.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-106.0,1,15.3
+corrected,S23,A4,direct,-90.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-106.0,1,15.3
+corrected,S23,A4,direct,-90.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-106.0,1,15.3
+corrected,S23,A5,direct,-103.7,EARLY,EARLY,-108.0,0,4.3
+corrected,S23,A5,direct,-103.7,FULL,FULL(8),-106.7,1,3.0
+corrected,S23,A5,direct,-103.7,LASTN,"LASTN(4, inf)",-107.9,1,4.2
+corrected,S23,A5,direct,-103.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-107.9,1,4.2
+corrected,S23,A5,direct,-103.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-107.9,1,4.2
+corrected,S23,A5,direct,-103.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-107.9,1,4.2
+corrected,S23,A5,direct,-103.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-107.9,1,4.2
+corrected,S24,A0,direct,-208.1,EARLY,EARLY,-202.1,0,-6.0
+corrected,S24,A0,direct,-208.1,FULL,FULL(8),-201.8,1,-6.3
+corrected,S24,A0,direct,-208.1,LASTN,"LASTN(5, inf)",-201.8,1,-6.3
+corrected,S24,A0,direct,-208.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-201.8,1,-6.3
+corrected,S24,A0,direct,-208.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-201.8,1,-6.3
+corrected,S24,A0,direct,-208.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-201.8,1,-6.3
+corrected,S24,A0,direct,-208.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-201.8,1,-6.3
+corrected,S24,A1,direct,-211.0,EARLY,EARLY,-207.6,0,-3.4
+corrected,S24,A1,direct,-211.0,FULL,FULL(8),-206.4,1,-4.6
+corrected,S24,A1,direct,-211.0,LASTN,"LASTN(5, inf)",-205.8,1,-5.2
+corrected,S24,A1,direct,-211.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-205.8,1,-5.2
+corrected,S24,A1,direct,-211.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-205.8,1,-5.2
+corrected,S24,A1,direct,-211.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-205.8,1,-5.2
+corrected,S24,A1,direct,-211.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-205.8,1,-5.2
+corrected,S25,A0,direct,-92.4,EARLY,EARLY,-140.6,0,48.2
+corrected,S25,A0,direct,-92.4,FULL,FULL(8),-136.8,1,44.4
+corrected,S25,A0,direct,-92.4,LASTN,"LASTN(4, inf)",-136.8,1,44.4
+corrected,S25,A0,direct,-92.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-136.8,1,44.4
+corrected,S25,A0,direct,-92.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-136.8,1,44.4
+corrected,S25,A0,direct,-92.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-136.8,1,44.4
+corrected,S25,A0,direct,-92.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-136.8,1,44.4
+corrected,S25,A1,direct,-138.6,EARLY,EARLY,-141.7,0,3.1
+corrected,S25,A1,direct,-138.6,FULL,FULL(8),-140.3,1,1.7
+corrected,S25,A1,direct,-138.6,LASTN,"LASTN(4, inf)",-140.3,1,1.7
+corrected,S25,A1,direct,-138.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-140.3,1,1.7
+corrected,S25,A1,direct,-138.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-140.3,1,1.7
+corrected,S25,A1,direct,-138.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-140.3,1,1.7
+corrected,S25,A1,direct,-138.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-140.3,1,1.7
+corrected,S25,A2,direct,-124.9,EARLY,EARLY,-139.3,0,14.4
+corrected,S25,A2,direct,-124.9,FULL,FULL(8),-137.7,1,12.8
+corrected,S25,A2,direct,-124.9,LASTN,"LASTN(4, inf)",-138.8,1,13.9
+corrected,S25,A2,direct,-124.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-138.8,1,13.9
+corrected,S25,A2,direct,-124.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-138.8,1,13.9
+corrected,S25,A2,direct,-124.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-138.8,1,13.9
+corrected,S25,A2,direct,-124.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-138.8,1,13.9
+corrected,S25,A3,direct,-273.2,EARLY,EARLY,-283.2,0,10.0
+corrected,S25,A3,direct,-273.2,FULL,FULL(8),-284.2,1,11.0
+corrected,S25,A3,direct,-273.2,LASTN,"LASTN(4, inf)",-285.5,1,12.3
+corrected,S25,A3,direct,-273.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-285.5,1,12.3
+corrected,S25,A3,direct,-273.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-285.5,1,12.3
+corrected,S25,A3,direct,-273.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-285.5,1,12.3
+corrected,S25,A3,direct,-273.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-285.5,1,12.3
+corrected,S25,A4,direct,-263.9,EARLY,EARLY,-286.9,0,23.0
+corrected,S25,A4,direct,-263.9,FULL,FULL(8),-281.9,1,18.0
+corrected,S25,A4,direct,-263.9,LASTN,"LASTN(4, inf)",-281.6,1,17.7
+corrected,S25,A4,direct,-263.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-281.6,1,17.7
+corrected,S25,A4,direct,-263.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-281.6,1,17.7
+corrected,S25,A4,direct,-263.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-281.6,1,17.7
+corrected,S25,A4,direct,-263.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-281.6,1,17.7
+corrected,S26,A0,direct,-102.1,EARLY,EARLY,-104.6,0,2.5
+corrected,S26,A0,direct,-102.1,FULL,FULL(8),-103.8,1,1.7
+corrected,S26,A0,direct,-102.1,LASTN,"LASTN(4, inf)",-103.7,1,1.6
+corrected,S26,A0,direct,-102.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-103.7,1,1.6
+corrected,S26,A0,direct,-102.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-103.7,1,1.6
+corrected,S26,A0,direct,-102.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-103.7,1,1.6
+corrected,S26,A0,direct,-102.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-103.7,1,1.6
+corrected,S26,A1,direct,-328.6,EARLY,EARLY,-330.2,0,1.6
+corrected,S26,A1,direct,-328.6,FULL,FULL(8),-332.6,1,4.0
+corrected,S26,A1,direct,-328.6,LASTN,"LASTN(4, inf)",-332.7,1,4.1
+corrected,S26,A1,direct,-328.6,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-332.7,1,4.1
+corrected,S26,A1,direct,-328.6,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-332.7,1,4.1
+corrected,S26,A1,direct,-328.6,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-332.7,1,4.1
+corrected,S26,A1,direct,-328.6,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-332.7,1,4.1
+corrected,S26,A2,direct,-100.8,EARLY,EARLY,-105.8,0,5.0
+corrected,S26,A2,direct,-100.8,FULL,FULL(8),-106.2,1,5.4
+corrected,S26,A2,direct,-100.8,LASTN,"LASTN(4, inf)",-107.0,1,6.2
+corrected,S26,A2,direct,-100.8,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-107.0,1,6.2
+corrected,S26,A2,direct,-100.8,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-107.0,1,6.2
+corrected,S26,A2,direct,-100.8,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-107.0,1,6.2
+corrected,S26,A2,direct,-100.8,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-107.0,1,6.2
+corrected,S26,A4,direct,-105.9,EARLY,EARLY,-106.1,0,0.2
+corrected,S26,A4,direct,-105.9,FULL,FULL(8),-102.7,1,-3.2
+corrected,S26,A4,direct,-105.9,LASTN,"LASTN(4, inf)",-103.0,1,-2.9
+corrected,S26,A4,direct,-105.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-103.0,1,-2.9
+corrected,S26,A4,direct,-105.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-103.0,1,-2.9
+corrected,S26,A4,direct,-105.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-103.0,1,-2.9
+corrected,S26,A4,direct,-105.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-103.0,1,-2.9
+corrected,S26,A5,direct,-328.3,EARLY,EARLY,-331.4,0,3.1
+corrected,S26,A5,direct,-328.3,FULL,FULL(8),-330.3,1,2.0
+corrected,S26,A5,direct,-328.3,LASTN,"LASTN(4, inf)",-330.6,1,2.3
+corrected,S26,A5,direct,-328.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-330.6,1,2.3
+corrected,S26,A5,direct,-328.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-330.6,1,2.3
+corrected,S26,A5,direct,-328.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-330.6,1,2.3
+corrected,S26,A5,direct,-328.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-330.6,1,2.3
+corrected,S27,A0,direct,51.0,EARLY,EARLY,50.5,0,0.5
+corrected,S27,A0,direct,51.0,FULL,FULL(8),50.4,1,0.6
+corrected,S27,A0,direct,51.0,LASTN,"LASTN(4, inf)",49.8,1,1.2
+corrected,S27,A0,direct,51.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",49.8,1,1.2
+corrected,S27,A0,direct,51.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",49.8,1,1.2
+corrected,S27,A0,direct,51.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",49.8,1,1.2
+corrected,S27,A0,direct,51.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",49.8,1,1.2
+corrected,S27,A1,direct,51.3,EARLY,EARLY,50.5,0,0.8
+corrected,S27,A1,direct,51.3,FULL,FULL(8),50.3,1,1.0
+corrected,S27,A1,direct,51.3,LASTN,"LASTN(4, inf)",50.3,1,1.0
+corrected,S27,A1,direct,51.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",50.3,1,1.0
+corrected,S27,A1,direct,51.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",50.3,1,1.0
+corrected,S27,A1,direct,51.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",50.3,1,1.0
+corrected,S27,A1,direct,51.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",50.3,1,1.0
+corrected,S27,A3,direct,-94.9,EARLY,EARLY,-98.6,0,3.7
+corrected,S27,A3,direct,-94.9,FULL,FULL(8),-95.2,1,0.3
+corrected,S27,A3,direct,-94.9,LASTN,"LASTN(4, inf)",-95.2,1,0.3
+corrected,S27,A3,direct,-94.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-95.2,1,0.3
+corrected,S27,A3,direct,-94.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-95.2,1,0.3
+corrected,S27,A3,direct,-94.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-95.2,1,0.3
+corrected,S27,A3,direct,-94.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-95.2,1,0.3
+corrected,S27,A4,direct,-97.9,EARLY,EARLY,-96.8,0,-1.1
+corrected,S27,A4,direct,-97.9,FULL,FULL(8),-96.8,1,-1.1
+corrected,S27,A4,direct,-97.9,LASTN,"LASTN(4, inf)",-97.4,1,-0.5
+corrected,S27,A4,direct,-97.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-97.4,1,-0.5
+corrected,S27,A4,direct,-97.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-97.4,1,-0.5
+corrected,S27,A4,direct,-97.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-97.4,1,-0.5
+corrected,S27,A4,direct,-97.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-97.4,1,-0.5
+corrected,S28,A0,direct,61.8,EARLY,EARLY,53.1,0,8.7
+corrected,S28,A0,direct,61.8,FULL,FULL(8),57.5,1,4.3
+corrected,S28,A0,direct,61.8,LASTN,"LASTN(5, inf)",59.2,1,2.6
+corrected,S28,A0,direct,61.8,LASTN_CAP,"LASTN_CAP(5, inf, inf)",59.2,1,2.6
+corrected,S28,A0,direct,61.8,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",59.2,1,2.6
+corrected,S28,A0,direct,61.8,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",59.2,1,2.6
+corrected,S28,A0,direct,61.8,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",59.2,1,2.6
+corrected,S28,A1,direct,59.4,EARLY,EARLY,50.7,0,8.7
+corrected,S28,A1,direct,59.4,FULL,FULL(8),52.9,1,6.5
+corrected,S28,A1,direct,59.4,LASTN,"LASTN(5, inf)",53.1,1,6.3
+corrected,S28,A1,direct,59.4,LASTN_CAP,"LASTN_CAP(5, inf, inf)",53.1,1,6.3
+corrected,S28,A1,direct,59.4,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",53.1,1,6.3
+corrected,S28,A1,direct,59.4,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",53.1,1,6.3
+corrected,S28,A1,direct,59.4,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",53.1,1,6.3
+corrected,S28,A2,direct,57.0,EARLY,EARLY,52.6,0,4.4
+corrected,S28,A2,direct,57.0,FULL,FULL(8),55.6,1,1.4
+corrected,S28,A2,direct,57.0,LASTN,"LASTN(5, inf)",55.6,1,1.4
+corrected,S28,A2,direct,57.0,LASTN_CAP,"LASTN_CAP(5, inf, inf)",55.6,1,1.4
+corrected,S28,A2,direct,57.0,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",55.6,1,1.4
+corrected,S28,A2,direct,57.0,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",55.6,1,1.4
+corrected,S28,A2,direct,57.0,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",55.6,1,1.4
+corrected,S28,A3,direct,-493.7,EARLY,EARLY,-492.7,0,-1.0
+corrected,S28,A3,direct,-493.7,FULL,FULL(8),-492.8,1,-0.9
+corrected,S28,A3,direct,-493.7,LASTN,"LASTN(5, inf)",-492.8,1,-0.9
+corrected,S28,A3,direct,-493.7,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-492.8,1,-0.9
+corrected,S28,A3,direct,-493.7,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-492.8,1,-0.9
+corrected,S28,A3,direct,-493.7,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-492.8,1,-0.9
+corrected,S28,A3,direct,-493.7,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-492.8,1,-0.9
+corrected,S28,A4,direct,-492.2,EARLY,EARLY,-493.9,0,1.7
+corrected,S28,A4,direct,-492.2,FULL,FULL(8),-492.2,1,0.0
+corrected,S28,A4,direct,-492.2,LASTN,"LASTN(5, inf)",-492.2,1,0.0
+corrected,S28,A4,direct,-492.2,LASTN_CAP,"LASTN_CAP(5, inf, inf)",-492.2,1,0.0
+corrected,S28,A4,direct,-492.2,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",-492.2,1,0.0
+corrected,S28,A4,direct,-492.2,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",-492.2,1,0.0
+corrected,S28,A4,direct,-492.2,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",-492.2,1,0.0
+corrected,S29,A0,direct,121.1,EARLY,EARLY,120.8,0,0.3
+corrected,S29,A0,direct,121.1,FULL,FULL(8),124.5,1,-3.4
+corrected,S29,A0,direct,121.1,LASTN,"LASTN(4, inf)",124.5,1,-3.4
+corrected,S29,A0,direct,121.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",124.5,1,-3.4
+corrected,S29,A0,direct,121.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",124.5,1,-3.4
+corrected,S29,A0,direct,121.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",124.5,1,-3.4
+corrected,S29,A0,direct,121.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",124.5,1,-3.4
+corrected,S29,A1,direct,120.4,EARLY,EARLY,119.7,0,0.7
+corrected,S29,A1,direct,120.4,FULL,FULL(8),123.1,1,-2.7
+corrected,S29,A1,direct,120.4,LASTN,"LASTN(4, inf)",122.3,1,-1.9
+corrected,S29,A1,direct,120.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",122.3,1,-1.9
+corrected,S29,A1,direct,120.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",122.3,1,-1.9
+corrected,S29,A1,direct,120.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",122.3,1,-1.9
+corrected,S29,A1,direct,120.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",122.3,1,-1.9
+corrected,S29,A2,direct,121.7,EARLY,EARLY,120.6,0,1.1
+corrected,S29,A2,direct,121.7,FULL,FULL(8),126.0,1,-4.3
+corrected,S29,A2,direct,121.7,LASTN,"LASTN(4, inf)",126.5,1,-4.8
+corrected,S29,A2,direct,121.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",126.5,1,-4.8
+corrected,S29,A2,direct,121.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",126.5,1,-4.8
+corrected,S29,A2,direct,121.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",126.5,1,-4.8
+corrected,S29,A2,direct,121.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",126.5,1,-4.8
+corrected,S29,A3,direct,-569.4,EARLY,EARLY,-567.6,0,-1.8
+corrected,S29,A3,direct,-569.4,FULL,FULL(8),-568.3,1,-1.1
+corrected,S29,A3,direct,-569.4,LASTN,"LASTN(4, inf)",-566.3,1,-3.1
+corrected,S29,A3,direct,-569.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-566.3,1,-3.1
+corrected,S29,A3,direct,-569.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-566.3,1,-3.1
+corrected,S29,A3,direct,-569.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-566.3,1,-3.1
+corrected,S29,A3,direct,-569.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-566.3,1,-3.1
+corrected,S29,A4,direct,-565.0,EARLY,EARLY,-567.5,0,2.5
+corrected,S29,A4,direct,-565.0,FULL,FULL(8),-569.9,1,4.9
+corrected,S29,A4,direct,-565.0,LASTN,"LASTN(4, inf)",-570.4,1,5.4
+corrected,S29,A4,direct,-565.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-570.4,1,5.4
+corrected,S29,A4,direct,-565.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-570.4,1,5.4
+corrected,S29,A4,direct,-565.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-570.4,1,5.4
+corrected,S29,A4,direct,-565.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-570.4,1,5.4
+corrected,S30,A1,direct,128.3,EARLY,EARLY,132.8,0,-4.5
+corrected,S30,A1,direct,128.3,FULL,FULL(8),131.6,1,-3.3
+corrected,S30,A1,direct,128.3,LASTN,"LASTN(4, inf)",130.9,1,-2.6
+corrected,S30,A1,direct,128.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",130.9,1,-2.6
+corrected,S30,A1,direct,128.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",130.9,1,-2.6
+corrected,S30,A1,direct,128.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",130.9,1,-2.6
+corrected,S30,A1,direct,128.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",130.9,1,-2.6
+corrected,S30,A3,direct,-577.2,EARLY,EARLY,-578.2,0,1.0
+corrected,S30,A3,direct,-577.2,FULL,FULL(8),-577.2,1,0.0
+corrected,S30,A3,direct,-577.2,LASTN,"LASTN(4, inf)",-579.0,1,1.8
+corrected,S30,A3,direct,-577.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-579.0,1,1.8
+corrected,S30,A3,direct,-577.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-579.0,1,1.8
+corrected,S30,A3,direct,-577.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-579.0,1,1.8
+corrected,S30,A3,direct,-577.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-579.0,1,1.8
+corrected,S30,A4,direct,-575.9,EARLY,EARLY,-578.4,0,2.5
+corrected,S30,A4,direct,-575.9,FULL,FULL(8),-578.6,1,2.7
+corrected,S30,A4,direct,-575.9,LASTN,"LASTN(4, inf)",-579.0,1,3.1
+corrected,S30,A4,direct,-575.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-579.0,1,3.1
+corrected,S30,A4,direct,-575.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-579.0,1,3.1
+corrected,S30,A4,direct,-575.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-579.0,1,3.1
+corrected,S30,A4,direct,-575.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-579.0,1,3.1
+corrected,S31,A0,direct,227.5,EARLY,EARLY,219.5,0,8.0
+corrected,S31,A0,direct,227.5,FULL,FULL(8),219.3,1,8.2
+corrected,S31,A0,direct,227.5,LASTN,"LASTN(4, inf)",219.3,1,8.2
+corrected,S31,A0,direct,227.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",219.3,1,8.2
+corrected,S31,A0,direct,227.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",219.3,1,8.2
+corrected,S31,A0,direct,227.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",219.3,1,8.2
+corrected,S31,A0,direct,227.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",219.3,1,8.2
+corrected,S31,A1,direct,229.1,EARLY,EARLY,220.3,0,8.8
+corrected,S31,A1,direct,229.1,FULL,FULL(8),222.4,1,6.7
+corrected,S31,A1,direct,229.1,LASTN,"LASTN(4, inf)",221.7,1,7.4
+corrected,S31,A1,direct,229.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",221.7,1,7.4
+corrected,S31,A1,direct,229.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",221.7,1,7.4
+corrected,S31,A1,direct,229.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",221.7,1,7.4
+corrected,S31,A1,direct,229.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",221.7,1,7.4
+corrected,S31,A2,direct,223.2,EARLY,EARLY,220.4,0,2.8
+corrected,S31,A2,direct,223.2,FULL,FULL(8),219.8,1,3.4
+corrected,S31,A2,direct,223.2,LASTN,"LASTN(4, inf)",219.8,1,3.4
+corrected,S31,A2,direct,223.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",219.8,1,3.4
+corrected,S31,A2,direct,223.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",219.8,1,3.4
+corrected,S31,A2,direct,223.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",219.8,1,3.4
+corrected,S31,A2,direct,223.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",219.8,1,3.4
+corrected,S31,A3,direct,-698.0,EARLY,EARLY,-695.5,0,-2.5
+corrected,S31,A3,direct,-698.0,FULL,FULL(8),-696.0,1,-2.0
+corrected,S31,A3,direct,-698.0,LASTN,"LASTN(4, inf)",-696.1,1,-1.9
+corrected,S31,A3,direct,-698.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-696.1,1,-1.9
+corrected,S31,A3,direct,-698.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-696.1,1,-1.9
+corrected,S31,A3,direct,-698.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-696.1,1,-1.9
+corrected,S31,A3,direct,-698.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-696.1,1,-1.9
+corrected,S31,A4,direct,-692.3,EARLY,EARLY,-696.1,0,3.8
+corrected,S31,A4,direct,-692.3,FULL,FULL(8),-694.1,1,1.8
+corrected,S31,A4,direct,-692.3,LASTN,"LASTN(4, inf)",-692.2,1,-0.1
+corrected,S31,A4,direct,-692.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-692.2,1,-0.1
+corrected,S31,A4,direct,-692.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-692.2,1,-0.1
+corrected,S31,A4,direct,-692.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-692.2,1,-0.1
+corrected,S31,A4,direct,-692.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-692.2,1,-0.1
+corrected,S31,A5,direct,-697.4,EARLY,EARLY,-695.8,0,-1.6
+corrected,S31,A5,direct,-697.4,FULL,FULL(8),-697.3,1,-0.1
+corrected,S31,A5,direct,-697.4,LASTN,"LASTN(4, inf)",-697.9,1,0.5
+corrected,S31,A5,direct,-697.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-697.9,1,0.5
+corrected,S31,A5,direct,-697.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-697.9,1,0.5
+corrected,S31,A5,direct,-697.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-697.9,1,0.5
+corrected,S31,A5,direct,-697.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-697.9,1,0.5
+corrected,S32,A0,direct,511.3,EARLY,EARLY,512.4,0,-1.1
+corrected,S32,A0,direct,511.3,FULL,FULL(8),512.4,0,-1.1
+corrected,S32,A0,direct,511.3,LASTN,"LASTN(5, inf)",519.3,1,-8.0
+corrected,S32,A0,direct,511.3,LASTN_CAP,"LASTN_CAP(5, inf, inf)",519.3,1,-8.0
+corrected,S32,A0,direct,511.3,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",519.3,1,-8.0
+corrected,S32,A0,direct,511.3,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",519.3,1,-8.0
+corrected,S32,A0,direct,511.3,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",519.3,1,-8.0
+corrected,S32,A1,direct,512.9,EARLY,EARLY,509.4,0,3.5
+corrected,S32,A1,direct,512.9,FULL,FULL(8),515.7,1,-2.8
+corrected,S32,A1,direct,512.9,LASTN,"LASTN(5, inf)",515.7,1,-2.8
+corrected,S32,A1,direct,512.9,LASTN_CAP,"LASTN_CAP(5, inf, inf)",515.7,1,-2.8
+corrected,S32,A1,direct,512.9,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",515.7,1,-2.8
+corrected,S32,A1,direct,512.9,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",515.7,1,-2.8
+corrected,S32,A1,direct,512.9,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",515.7,1,-2.8
+corrected,S33,A0,direct,365.1,EARLY,EARLY,360.6,0,4.5
+corrected,S33,A0,direct,365.1,FULL,FULL(8),362.4,1,2.7
+corrected,S33,A0,direct,365.1,LASTN,"LASTN(5, inf)",362.4,1,2.7
+corrected,S33,A0,direct,365.1,LASTN_CAP,"LASTN_CAP(5, inf, inf)",362.4,1,2.7
+corrected,S33,A0,direct,365.1,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",362.4,1,2.7
+corrected,S33,A0,direct,365.1,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",362.4,1,2.7
+corrected,S33,A0,direct,365.1,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",362.4,1,2.7
+corrected,S33,A1,direct,361.6,EARLY,EARLY,359.5,0,2.1
+corrected,S33,A1,direct,361.6,FULL,FULL(8),362.6,1,-1.0
+corrected,S33,A1,direct,361.6,LASTN,"LASTN(5, inf)",363.0,1,-1.4
+corrected,S33,A1,direct,361.6,LASTN_CAP,"LASTN_CAP(5, inf, inf)",363.0,1,-1.4
+corrected,S33,A1,direct,361.6,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",363.0,1,-1.4
+corrected,S33,A1,direct,361.6,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",363.0,1,-1.4
+corrected,S33,A1,direct,361.6,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",363.0,1,-1.4
+corrected,S34,A0,direct,519.9,EARLY,EARLY,522.8,0,-2.9
+corrected,S34,A0,direct,519.9,FULL,FULL(8),522.9,1,-3.0
+corrected,S34,A0,direct,519.9,LASTN,"LASTN(4, inf)",522.9,1,-3.0
+corrected,S34,A0,direct,519.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",522.9,1,-3.0
+corrected,S34,A0,direct,519.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",522.9,1,-3.0
+corrected,S34,A0,direct,519.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",522.9,1,-3.0
+corrected,S34,A0,direct,519.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",522.9,1,-3.0
+corrected,S34,A1,direct,-695.1,EARLY,EARLY,-692.4,0,-2.7
+corrected,S34,A1,direct,-695.1,FULL,FULL(8),-695.2,1,0.1
+corrected,S34,A1,direct,-695.1,LASTN,"LASTN(4, inf)",-695.7,1,0.6
+corrected,S34,A1,direct,-695.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-695.7,1,0.6
+corrected,S34,A1,direct,-695.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-695.7,1,0.6
+corrected,S34,A1,direct,-695.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-695.7,1,0.6
+corrected,S34,A1,direct,-695.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-695.7,1,0.6
+corrected,S34,A2,direct,-691.3,EARLY,EARLY,-692.1,0,0.8
+corrected,S34,A2,direct,-691.3,FULL,FULL(8),-693.4,1,2.1
+corrected,S34,A2,direct,-691.3,LASTN,"LASTN(4, inf)",-693.5,1,2.2
+corrected,S34,A2,direct,-691.3,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-693.5,1,2.2
+corrected,S34,A2,direct,-691.3,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-693.5,1,2.2
+corrected,S34,A2,direct,-691.3,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-693.5,1,2.2
+corrected,S34,A2,direct,-691.3,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-693.5,1,2.2
+corrected,S36,A0,direct,513.2,EARLY,EARLY,514.7,0,-1.5
+corrected,S36,A0,direct,513.2,FULL,FULL(8),514.8,1,-1.6
+corrected,S36,A0,direct,513.2,LASTN,"LASTN(4, inf)",515.7,1,-2.5
+corrected,S36,A0,direct,513.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",515.7,1,-2.5
+corrected,S36,A0,direct,513.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",515.7,1,-2.5
+corrected,S36,A0,direct,513.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",515.7,1,-2.5
+corrected,S36,A0,direct,513.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",515.7,1,-2.5
+corrected,S37,A0,direct,-146.0,EARLY,EARLY,-152.1,0,6.1
+corrected,S37,A0,direct,-146.0,FULL,FULL(8),-152.7,1,6.7
+corrected,S37,A0,direct,-146.0,LASTN,"LASTN(4, inf)",-153.3,1,7.3
+corrected,S37,A0,direct,-146.0,LASTN_CAP,"LASTN_CAP(4, inf, inf)",-153.3,1,7.3
+corrected,S37,A0,direct,-146.0,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",-153.3,1,7.3
+corrected,S37,A0,direct,-146.0,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",-153.3,1,7.3
+corrected,S37,A0,direct,-146.0,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",-153.3,1,7.3
+corrected,S37,A2,direct,854.9,EARLY,EARLY,855.3,0,-0.4
+corrected,S37,A2,direct,854.9,FULL,FULL(8),853.8,1,1.1
+corrected,S37,A2,direct,854.9,LASTN,"LASTN(4, inf)",855.5,1,-0.6
+corrected,S37,A2,direct,854.9,LASTN_CAP,"LASTN_CAP(4, inf, inf)",855.5,1,-0.6
+corrected,S37,A2,direct,854.9,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",855.5,1,-0.6
+corrected,S37,A2,direct,854.9,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",855.5,1,-0.6
+corrected,S37,A2,direct,854.9,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",855.5,1,-0.6
+corrected,S37,A3,direct,852.2,EARLY,EARLY,855.0,0,-2.8
+corrected,S37,A3,direct,852.2,FULL,FULL(8),852.2,1,0.0
+corrected,S37,A3,direct,852.2,LASTN,"LASTN(4, inf)",856.9,1,-4.7
+corrected,S37,A3,direct,852.2,LASTN_CAP,"LASTN_CAP(4, inf, inf)",856.9,1,-4.7
+corrected,S37,A3,direct,852.2,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",856.9,1,-4.7
+corrected,S37,A3,direct,852.2,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",856.9,1,-4.7
+corrected,S37,A3,direct,852.2,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",856.9,1,-4.7
+corrected,S38,A0,probe_triggered,39.4,EARLY,EARLY,39.2,0,0.2
+corrected,S38,A0,probe_triggered,39.4,FULL,FULL(8),38.5,1,0.9
+corrected,S38,A0,probe_triggered,39.4,LASTN,"LASTN(4, inf)",38.5,1,0.9
+corrected,S38,A0,probe_triggered,39.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",38.5,1,0.9
+corrected,S38,A0,probe_triggered,39.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",38.5,1,0.9
+corrected,S38,A0,probe_triggered,39.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",38.5,1,0.9
+corrected,S38,A0,probe_triggered,39.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",38.5,1,0.9
+corrected,S38,A1,probe_triggered,48.1,EARLY,EARLY,38.2,0,9.9
+corrected,S38,A1,probe_triggered,48.1,FULL,FULL(8),38.4,1,9.7
+corrected,S38,A1,probe_triggered,48.1,LASTN,"LASTN(4, inf)",38.3,1,9.8
+corrected,S38,A1,probe_triggered,48.1,LASTN_CAP,"LASTN_CAP(4, inf, inf)",38.3,1,9.8
+corrected,S38,A1,probe_triggered,48.1,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",38.3,1,9.8
+corrected,S38,A1,probe_triggered,48.1,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",38.3,1,9.8
+corrected,S38,A1,probe_triggered,48.1,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",38.3,1,9.8
+corrected,S38,A2,probe_triggered,39.5,EARLY,EARLY,38.6,0,0.9
+corrected,S38,A2,probe_triggered,39.5,FULL,FULL(8),40.7,1,-1.2
+corrected,S38,A2,probe_triggered,39.5,LASTN,"LASTN(4, inf)",40.4,1,-0.9
+corrected,S38,A2,probe_triggered,39.5,LASTN_CAP,"LASTN_CAP(4, inf, inf)",40.4,1,-0.9
+corrected,S38,A2,probe_triggered,39.5,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",40.4,1,-0.9
+corrected,S38,A2,probe_triggered,39.5,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",40.4,1,-0.9
+corrected,S38,A2,probe_triggered,39.5,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",40.4,1,-0.9
+corrected,S39,A2,direct,244.8,EARLY,EARLY,219.5,0,25.3
+corrected,S39,A2,direct,244.8,FULL,FULL(8),222.6,1,22.2
+corrected,S39,A2,direct,244.8,LASTN,"LASTN(4, inf)",222.6,1,22.2
+corrected,S39,A2,direct,244.8,LASTN_CAP,"LASTN_CAP(4, inf, inf)",222.6,1,22.2
+corrected,S39,A2,direct,244.8,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",222.6,1,22.2
+corrected,S39,A2,direct,244.8,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",222.6,1,22.2
+corrected,S39,A2,direct,244.8,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",222.6,1,22.2
+corrected,S39,A3,direct,247.4,EARLY,EARLY,221.1,0,26.3
+corrected,S39,A3,direct,247.4,FULL,FULL(8),223.8,1,23.6
+corrected,S39,A3,direct,247.4,LASTN,"LASTN(4, inf)",222.4,1,25.0
+corrected,S39,A3,direct,247.4,LASTN_CAP,"LASTN_CAP(4, inf, inf)",222.4,1,25.0
+corrected,S39,A3,direct,247.4,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",222.4,1,25.0
+corrected,S39,A3,direct,247.4,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",222.4,1,25.0
+corrected,S39,A3,direct,247.4,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",222.4,1,25.0
+corrected,S40,A0,direct,113.7,EARLY,EARLY,87.3,0,26.4
+corrected,S40,A0,direct,113.7,FULL,FULL(8),87.6,1,26.1
+corrected,S40,A0,direct,113.7,LASTN,"LASTN(4, inf)",86.8,1,26.9
+corrected,S40,A0,direct,113.7,LASTN_CAP,"LASTN_CAP(4, inf, inf)",86.8,1,26.9
+corrected,S40,A0,direct,113.7,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",86.8,1,26.9
+corrected,S40,A0,direct,113.7,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",86.8,1,26.9
+corrected,S40,A0,direct,113.7,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",86.8,1,26.9
+corrected,S40,A1,direct,85.8,EARLY,EARLY,84.6,0,1.2
+corrected,S40,A1,direct,85.8,FULL,FULL(8),88.6,1,-2.8
+corrected,S40,A1,direct,85.8,LASTN,"LASTN(4, inf)",88.0,1,-2.2
+corrected,S40,A1,direct,85.8,LASTN_CAP,"LASTN_CAP(4, inf, inf)",88.0,1,-2.2
+corrected,S40,A1,direct,85.8,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",88.0,1,-2.2
+corrected,S40,A1,direct,85.8,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",88.0,1,-2.2
+corrected,S40,A1,direct,85.8,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",88.0,1,-2.2

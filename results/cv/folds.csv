@@ -1,0 +1,457 @@
+rules,held_out_session,n_test,n_train,family,config,g,n,s,c,train_mean_abs_drift_ms,grid_points_at_min,test_mean_abs_drift_ms
+original,S01,1,134,FULL,FULL(8),8,,,,5.09,1,1.20
+original,S01,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.12,1,1.20
+original,S01,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.12,4,1.20
+original,S01,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.12,1,1.20
+original,S01,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.12,1,1.20
+original,S01,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.12,1,1.20
+original,S02,3,132,FULL,FULL(8),8,,,,5.10,1,3.23
+original,S02,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.13,1,3.23
+original,S02,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.13,4,3.23
+original,S02,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.13,1,3.23
+original,S02,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.13,1,3.23
+original,S02,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.13,1,3.23
+original,S03,3,132,FULL,FULL(8),8,,,,5.13,1,1.87
+original,S03,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.16,1,1.87
+original,S03,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.16,4,1.87
+original,S03,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.16,1,1.87
+original,S03,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.16,1,1.87
+original,S03,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.16,1,1.87
+original,S04,3,132,FULL,FULL(8),8,,,,5.07,1,4.80
+original,S04,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.12,1,3.93
+original,S04,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.12,4,3.93
+original,S04,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.12,1,3.93
+original,S04,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.12,1,3.93
+original,S04,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.12,1,3.93
+original,S05,2,133,FULL,FULL(8),8,,,,5.09,1,3.20
+original,S05,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.11,1,3.70
+original,S05,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.11,4,3.70
+original,S05,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.11,1,3.70
+original,S05,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.11,1,3.70
+original,S05,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.11,1,3.70
+original,S06,14,121,FULL,FULL(8),8,,,,4.95,1,5.99
+original,S06,14,121,LASTN,"LASTN(5, inf)",,5,inf,,4.99,1,5.97
+original,S06,14,121,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.99,4,5.97
+original,S06,14,121,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.99,1,5.97
+original,S06,14,121,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.99,1,5.97
+original,S06,14,121,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.99,1,5.97
+original,S07,2,133,FULL,FULL(8),8,,,,5.05,1,5.45
+original,S07,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.08,1,5.45
+original,S07,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.08,4,5.45
+original,S07,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.08,1,5.45
+original,S07,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.08,1,5.45
+original,S07,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.08,1,5.45
+original,S08,5,130,FULL,FULL(8),8,,,,5.22,1,0.98
+original,S08,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.25,1,0.98
+original,S08,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.25,4,0.98
+original,S08,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.25,1,0.98
+original,S08,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.25,1,0.98
+original,S08,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.25,1,0.98
+original,S09,6,129,FULL,FULL(8),8,,,,5.10,1,4.18
+original,S09,6,129,LASTN,"LASTN(5, inf)",,5,inf,,5.13,1,4.18
+original,S09,6,129,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.13,4,4.18
+original,S09,6,129,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.13,1,4.18
+original,S09,6,129,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.13,1,4.18
+original,S09,6,129,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.13,1,4.18
+original,S10,1,134,FULL,FULL(8),8,,,,5.09,1,1.00
+original,S10,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.12,1,1.00
+original,S10,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.12,4,1.00
+original,S10,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.12,1,1.00
+original,S10,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.12,1,1.00
+original,S10,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.12,1,1.00
+original,S11,1,134,FULL,FULL(8),8,,,,5.09,1,0.90
+original,S11,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.13,1,0.20
+original,S11,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.13,4,0.20
+original,S11,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.13,1,0.20
+original,S11,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.13,1,0.20
+original,S11,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.13,1,0.20
+original,S12,3,132,FULL,FULL(8),8,,,,4.86,1,13.97
+original,S12,3,132,LASTN,"LASTN(5, inf)",,5,inf,,4.89,1,13.97
+original,S12,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.89,4,13.97
+original,S12,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.89,1,13.97
+original,S12,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.89,1,13.97
+original,S12,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.89,1,13.97
+original,S13,5,130,FULL,FULL(8),8,,,,5.10,1,3.96
+original,S13,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.14,1,3.92
+original,S13,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.14,4,3.92
+original,S13,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.14,1,3.92
+original,S13,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.14,1,3.92
+original,S13,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.14,1,3.92
+original,S14,4,131,FULL,FULL(8),8,,,,5.13,1,2.85
+original,S14,4,131,LASTN,"LASTN(5, inf)",,5,inf,,5.16,1,2.85
+original,S14,4,131,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.16,4,2.85
+original,S14,4,131,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.16,1,2.85
+original,S14,4,131,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.16,1,2.85
+original,S14,4,131,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.16,1,2.85
+original,S15,1,134,FULL,FULL(8),8,,,,5.08,1,2.90
+original,S15,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.11,1,2.90
+original,S15,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.11,4,2.90
+original,S15,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.11,1,2.90
+original,S15,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.11,1,2.90
+original,S15,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.11,1,2.90
+original,S16,3,132,FULL,FULL(8),8,,,,5.06,1,5.07
+original,S16,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.09,1,5.07
+original,S16,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.09,4,5.07
+original,S16,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.09,1,5.07
+original,S16,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.09,1,5.07
+original,S16,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.09,1,5.07
+original,S17,6,129,FULL,FULL(8),8,,,,4.64,1,14.05
+original,S17,6,129,LASTN,"LASTN(5, inf)",,5,inf,,4.67,1,14.23
+original,S17,6,129,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.67,4,14.23
+original,S17,6,129,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.67,1,14.23
+original,S17,6,129,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.67,1,14.23
+original,S17,6,129,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.67,1,14.23
+original,S18,4,131,FULL,FULL(8),8,,,,5.04,1,5.80
+original,S18,4,131,LASTN,"LASTN(5, inf)",,5,inf,,5.07,1,5.73
+original,S18,4,131,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.07,4,5.73
+original,S18,4,131,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.07,1,5.73
+original,S18,4,131,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.07,1,5.73
+original,S18,4,131,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.07,1,5.73
+original,S19,3,132,FULL,FULL(8),8,,,,5.13,1,1.97
+original,S19,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.16,1,2.07
+original,S19,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.16,4,2.07
+original,S19,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.16,1,2.07
+original,S19,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.16,1,2.07
+original,S19,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.16,1,2.07
+original,S20,1,134,FULL,FULL(8),8,,,,5.08,1,2.50
+original,S20,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.11,1,2.50
+original,S20,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.11,4,2.50
+original,S20,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.11,1,2.50
+original,S20,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.11,1,2.50
+original,S20,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.11,1,2.50
+original,S22,5,130,FULL,FULL(8),8,,,,5.20,1,1.38
+original,S22,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.23,1,1.38
+original,S22,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.23,4,1.38
+original,S22,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.23,1,1.38
+original,S22,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.23,1,1.38
+original,S22,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.23,1,1.38
+original,S23,6,129,FULL,FULL(8),8,,,,5.12,1,3.85
+original,S23,6,129,LASTN,"LASTN(5, inf)",,5,inf,,5.15,1,3.85
+original,S23,6,129,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.15,4,3.85
+original,S23,6,129,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.15,1,3.85
+original,S23,6,129,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.15,1,3.85
+original,S23,6,129,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.15,1,3.85
+original,S24,2,133,FULL,FULL(8),8,,,,5.05,1,5.75
+original,S24,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.08,1,5.75
+original,S24,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.08,4,5.75
+original,S24,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.08,1,5.75
+original,S24,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.08,1,5.75
+original,S24,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.08,1,5.75
+original,S25,5,130,FULL,FULL(8),8,,,,4.59,1,17.28
+original,S25,5,130,LASTN,"LASTN(5, inf)",,5,inf,,4.62,1,17.28
+original,S25,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.62,4,17.28
+original,S25,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.62,1,17.28
+original,S25,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.62,1,17.28
+original,S25,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.62,1,17.28
+original,S26,5,130,FULL,FULL(8),8,,,,5.13,1,3.26
+original,S26,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.16,1,3.26
+original,S26,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.16,4,3.26
+original,S26,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.16,1,3.26
+original,S26,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.16,1,3.26
+original,S26,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.16,1,3.26
+original,S27,4,131,FULL,FULL(8),8,,,,5.19,1,0.63
+original,S27,4,131,LASTN,"LASTN(5, inf)",,5,inf,,5.23,1,0.63
+original,S27,4,131,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.23,4,0.63
+original,S27,4,131,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.23,1,0.63
+original,S27,4,131,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.23,1,0.63
+original,S27,4,131,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.23,1,0.63
+original,S28,5,130,FULL,FULL(5),5,,,,5.17,2,4.06
+original,S28,5,130,LASTN,"LASTN(4, 10)",,4,10,,5.18,1,4.48
+original,S28,5,130,LASTN_CAP,"LASTN_CAP(4, 10, inf)",,4,10,inf,5.18,4,4.48
+original,S28,5,130,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",,4,10,10,5.18,1,4.48
+original,S28,5,130,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",,4,10,15,5.18,1,4.48
+original,S28,5,130,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",,4,10,20,5.18,1,4.48
+original,S29,5,130,FULL,FULL(8),8,,,,5.12,1,3.50
+original,S29,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.15,1,3.50
+original,S29,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.15,4,3.50
+original,S29,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.15,1,3.50
+original,S29,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.15,1,3.50
+original,S29,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.15,1,3.50
+original,S30,3,132,FULL,FULL(8),8,,,,5.13,1,2.00
+original,S30,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.16,1,2.00
+original,S30,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.16,4,2.00
+original,S30,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.16,1,2.00
+original,S30,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.16,1,2.00
+original,S30,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.16,1,2.00
+original,S31,6,129,FULL,FULL(8),8,,,,5.13,1,3.50
+original,S31,6,129,LASTN,"LASTN(5, inf)",,5,inf,,5.16,1,3.50
+original,S31,6,129,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.16,4,3.50
+original,S31,6,129,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.16,1,3.50
+original,S31,6,129,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.16,1,3.50
+original,S31,6,129,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.16,1,3.50
+original,S32,2,133,FULL,FULL(8),8,,,,5.10,1,2.20
+original,S32,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.09,1,5.40
+original,S32,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.09,4,5.40
+original,S32,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.09,1,5.40
+original,S32,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.09,1,5.40
+original,S32,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.09,1,5.40
+original,S33,2,133,FULL,FULL(8),8,,,,5.10,1,2.05
+original,S33,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.14,1,2.05
+original,S33,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.14,4,2.05
+original,S33,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.14,1,2.05
+original,S33,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.14,1,2.05
+original,S33,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.14,1,2.05
+original,S34,3,132,FULL,FULL(8),8,,,,5.13,1,1.80
+original,S34,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.17,1,1.63
+original,S34,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.17,4,1.63
+original,S34,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.17,1,1.63
+original,S34,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.17,1,1.63
+original,S34,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.17,1,1.63
+original,S36,1,134,FULL,FULL(8),8,,,,5.09,1,1.60
+original,S36,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.12,1,1.60
+original,S36,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.12,4,1.60
+original,S36,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.12,1,1.60
+original,S36,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.12,1,1.60
+original,S36,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.12,1,1.60
+original,S37,3,132,FULL,FULL(8),8,,,,5.12,1,2.60
+original,S37,3,132,LASTN,"LASTN(4, 15)",,4,15,,5.13,1,5.67
+original,S37,3,132,LASTN_CAP,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.10,1,7.53
+original,S37,3,132,LASTN_CAP10,"LASTN_CAP(4, 15, 10)",,4,15,10,5.13,1,5.67
+original,S37,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.10,1,7.53
+original,S37,3,132,LASTN_CAP20,"LASTN_CAP(4, 15, 20)",,4,15,20,5.13,1,5.67
+original,S38,3,132,FULL,FULL(8),8,,,,5.09,1,3.83
+original,S38,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.12,1,3.83
+original,S38,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.12,4,3.83
+original,S38,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.12,1,3.83
+original,S38,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.12,1,3.83
+original,S38,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.12,1,3.83
+original,S39,2,133,FULL,FULL(8),8,,,,4.79,1,22.90
+original,S39,2,133,LASTN,"LASTN(5, inf)",,5,inf,,4.82,1,22.90
+original,S39,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.82,4,22.90
+original,S39,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.82,1,22.90
+original,S39,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.82,1,22.90
+original,S39,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.82,1,22.90
+original,S40,2,133,FULL,FULL(8),8,,,,4.92,1,14.45
+original,S40,2,133,LASTN,"LASTN(5, inf)",,5,inf,,4.95,1,14.45
+original,S40,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.95,4,14.45
+original,S40,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.95,1,14.45
+original,S40,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.95,1,14.45
+original,S40,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.95,1,14.45
+corrected,S01,1,134,FULL,FULL(8),8,,,,5.14,1,1.10
+corrected,S01,1,134,LASTN,"LASTN(4, inf)",,4,inf,,5.12,1,1.70
+corrected,S01,1,134,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.12,4,1.70
+corrected,S01,1,134,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.12,1,1.70
+corrected,S01,1,134,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.12,1,1.70
+corrected,S01,1,134,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.12,1,1.70
+corrected,S02,3,132,FULL,FULL(8),8,,,,5.15,1,3.23
+corrected,S02,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.12,1,3.63
+corrected,S02,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.12,4,3.63
+corrected,S02,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.12,1,3.63
+corrected,S02,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.12,1,3.63
+corrected,S02,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.12,1,3.63
+corrected,S03,3,132,FULL,FULL(8),8,,,,5.18,1,2.07
+corrected,S03,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.16,1,2.07
+corrected,S03,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.16,4,2.07
+corrected,S03,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.16,1,2.07
+corrected,S03,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.16,1,2.07
+corrected,S03,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.16,1,2.07
+corrected,S04,3,132,FULL,FULL(8),8,,,,5.12,1,4.63
+corrected,S04,3,132,LASTN,"LASTN(5, inf)",,5,inf,,5.12,1,3.93
+corrected,S04,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.12,4,3.93
+corrected,S04,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.12,1,3.93
+corrected,S04,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.12,1,3.93
+corrected,S04,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.12,1,3.93
+corrected,S05,2,133,FULL,FULL(8),8,,,,5.15,1,2.50
+corrected,S05,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.11,1,3.70
+corrected,S05,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.11,4,3.70
+corrected,S05,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.11,1,3.70
+corrected,S05,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.11,1,3.70
+corrected,S05,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.11,1,3.70
+corrected,S06,14,121,FULL,FULL(5),5,,,,4.97,1,6.75
+corrected,S06,14,121,LASTN,"LASTN(5, inf)",,5,inf,,4.99,1,5.97
+corrected,S06,14,121,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.99,4,5.97
+corrected,S06,14,121,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.99,1,5.97
+corrected,S06,14,121,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.99,1,5.97
+corrected,S06,14,121,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.99,1,5.97
+corrected,S07,2,133,FULL,FULL(8),8,,,,5.10,1,5.45
+corrected,S07,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.08,1,5.45
+corrected,S07,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.08,4,5.45
+corrected,S07,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.08,1,5.45
+corrected,S07,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.08,1,5.45
+corrected,S07,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.08,1,5.45
+corrected,S08,5,130,FULL,FULL(8),8,,,,5.26,1,1.26
+corrected,S08,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.25,1,0.98
+corrected,S08,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.25,4,0.98
+corrected,S08,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.25,1,0.98
+corrected,S08,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.25,1,0.98
+corrected,S08,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.25,1,0.98
+corrected,S09,6,129,FULL,FULL(8),8,,,,5.15,1,4.18
+corrected,S09,6,129,LASTN,"LASTN(4, inf)",,4,inf,,5.13,1,4.27
+corrected,S09,6,129,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.13,4,4.27
+corrected,S09,6,129,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.13,1,4.27
+corrected,S09,6,129,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.13,1,4.27
+corrected,S09,6,129,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.13,1,4.27
+corrected,S10,1,134,FULL,FULL(8),8,,,,5.14,1,1.10
+corrected,S10,1,134,LASTN,"LASTN(4, inf)",,4,inf,,5.12,1,1.10
+corrected,S10,1,134,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.12,4,1.10
+corrected,S10,1,134,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.12,1,1.10
+corrected,S10,1,134,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.12,1,1.10
+corrected,S10,1,134,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.12,1,1.10
+corrected,S11,1,134,FULL,FULL(8),8,,,,5.14,1,0.60
+corrected,S11,1,134,LASTN,"LASTN(4, inf)",,4,inf,,5.13,2,0.20
+corrected,S11,1,134,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.13,8,0.20
+corrected,S11,1,134,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.13,2,0.20
+corrected,S11,1,134,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.13,2,0.20
+corrected,S11,1,134,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.13,2,0.20
+corrected,S12,3,132,FULL,FULL(8),8,,,,4.91,1,13.97
+corrected,S12,3,132,LASTN,"LASTN(5, inf)",,5,inf,,4.89,1,13.97
+corrected,S12,3,132,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,4.89,4,13.97
+corrected,S12,3,132,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,4.89,1,13.97
+corrected,S12,3,132,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,4.89,1,13.97
+corrected,S12,3,132,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,4.89,1,13.97
+corrected,S13,5,130,FULL,FULL(8),8,,,,5.15,1,3.96
+corrected,S13,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.14,1,3.92
+corrected,S13,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.14,4,3.92
+corrected,S13,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.14,1,3.92
+corrected,S13,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.14,1,3.92
+corrected,S13,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.14,1,3.92
+corrected,S14,4,131,FULL,FULL(8),8,,,,5.18,1,2.90
+corrected,S14,4,131,LASTN,"LASTN(4, inf)",,4,inf,,5.15,1,3.18
+corrected,S14,4,131,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.15,4,3.18
+corrected,S14,4,131,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.15,1,3.18
+corrected,S14,4,131,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.15,1,3.18
+corrected,S14,4,131,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.15,1,3.18
+corrected,S15,1,134,FULL,FULL(8),8,,,,5.13,1,2.20
+corrected,S15,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.11,1,2.90
+corrected,S15,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.11,4,2.90
+corrected,S15,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.11,1,2.90
+corrected,S15,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.11,1,2.90
+corrected,S15,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.11,1,2.90
+corrected,S16,3,132,FULL,FULL(8),8,,,,5.11,1,5.07
+corrected,S16,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.08,1,5.57
+corrected,S16,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.08,4,5.57
+corrected,S16,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.08,1,5.57
+corrected,S16,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.08,1,5.57
+corrected,S16,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.08,1,5.57
+corrected,S17,6,129,FULL,FULL(8),8,,,,4.69,1,14.13
+corrected,S17,6,129,LASTN,"LASTN(4, inf)",,4,inf,,4.66,1,14.25
+corrected,S17,6,129,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,4.66,4,14.25
+corrected,S17,6,129,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,4.66,1,14.25
+corrected,S17,6,129,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,4.66,1,14.25
+corrected,S17,6,129,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,4.66,1,14.25
+corrected,S18,4,131,FULL,FULL(8),8,,,,5.09,1,5.75
+corrected,S18,4,131,LASTN,"LASTN(5, inf)",,5,inf,,5.07,1,5.73
+corrected,S18,4,131,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.07,4,5.73
+corrected,S18,4,131,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.07,1,5.73
+corrected,S18,4,131,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.07,1,5.73
+corrected,S18,4,131,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.07,1,5.73
+corrected,S19,3,132,FULL,FULL(8),8,,,,5.18,1,2.07
+corrected,S19,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.15,1,2.30
+corrected,S19,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.15,4,2.30
+corrected,S19,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.15,1,2.30
+corrected,S19,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.15,1,2.30
+corrected,S19,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.15,1,2.30
+corrected,S20,1,134,FULL,FULL(8),8,,,,5.13,1,2.50
+corrected,S20,1,134,LASTN,"LASTN(5, inf)",,5,inf,,5.11,1,2.50
+corrected,S20,1,134,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.11,4,2.50
+corrected,S20,1,134,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.11,1,2.50
+corrected,S20,1,134,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.11,1,2.50
+corrected,S20,1,134,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.11,1,2.50
+corrected,S22,5,130,FULL,FULL(8),8,,,,5.25,1,1.50
+corrected,S22,5,130,LASTN,"LASTN(4, inf)",,4,inf,,5.23,1,1.44
+corrected,S22,5,130,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.23,4,1.44
+corrected,S22,5,130,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.23,1,1.44
+corrected,S22,5,130,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.23,1,1.44
+corrected,S22,5,130,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.23,1,1.44
+corrected,S23,6,129,FULL,FULL(8),8,,,,5.17,1,3.85
+corrected,S23,6,129,LASTN,"LASTN(4, inf)",,4,inf,,5.14,1,4.10
+corrected,S23,6,129,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.14,4,4.10
+corrected,S23,6,129,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.14,1,4.10
+corrected,S23,6,129,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.14,1,4.10
+corrected,S23,6,129,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.14,1,4.10
+corrected,S24,2,133,FULL,FULL(8),8,,,,5.10,1,5.45
+corrected,S24,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.08,1,5.75
+corrected,S24,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.08,4,5.75
+corrected,S24,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.08,1,5.75
+corrected,S24,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.08,1,5.75
+corrected,S24,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.08,1,5.75
+corrected,S25,5,130,FULL,FULL(8),8,,,,4.63,1,17.58
+corrected,S25,5,130,LASTN,"LASTN(4, inf)",,4,inf,,4.59,1,18.00
+corrected,S25,5,130,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,4.59,4,18.00
+corrected,S25,5,130,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,4.59,1,18.00
+corrected,S25,5,130,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,4.59,1,18.00
+corrected,S25,5,130,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,4.59,1,18.00
+corrected,S26,5,130,FULL,FULL(8),8,,,,5.18,1,3.26
+corrected,S26,5,130,LASTN,"LASTN(4, inf)",,4,inf,,5.15,1,3.42
+corrected,S26,5,130,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.15,4,3.42
+corrected,S26,5,130,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.15,1,3.42
+corrected,S26,5,130,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.15,1,3.42
+corrected,S26,5,130,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.15,1,3.42
+corrected,S27,4,131,FULL,FULL(8),8,,,,5.24,1,0.75
+corrected,S27,4,131,LASTN,"LASTN(4, inf)",,4,inf,,5.22,1,0.75
+corrected,S27,4,131,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.22,4,0.75
+corrected,S27,4,131,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.22,1,0.75
+corrected,S27,4,131,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.22,1,0.75
+corrected,S27,4,131,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.22,1,0.75
+corrected,S28,5,130,FULL,FULL(8),8,,,,5.20,1,2.62
+corrected,S28,5,130,LASTN,"LASTN(5, inf)",,5,inf,,5.20,1,2.24
+corrected,S28,5,130,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.20,4,2.24
+corrected,S28,5,130,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.20,1,2.24
+corrected,S28,5,130,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.20,1,2.24
+corrected,S28,5,130,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.20,1,2.24
+corrected,S29,5,130,FULL,FULL(8),8,,,,5.18,1,3.28
+corrected,S29,5,130,LASTN,"LASTN(4, inf)",,4,inf,,5.14,1,3.72
+corrected,S29,5,130,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.14,4,3.72
+corrected,S29,5,130,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.14,1,3.72
+corrected,S29,5,130,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.14,1,3.72
+corrected,S29,5,130,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.14,1,3.72
+corrected,S30,3,132,FULL,FULL(8),8,,,,5.18,1,2.00
+corrected,S30,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.15,1,2.50
+corrected,S30,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.15,4,2.50
+corrected,S30,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.15,1,2.50
+corrected,S30,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.15,1,2.50
+corrected,S30,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.15,1,2.50
+corrected,S31,6,129,FULL,FULL(8),8,,,,5.17,1,3.70
+corrected,S31,6,129,LASTN,"LASTN(4, inf)",,4,inf,,5.16,1,3.58
+corrected,S31,6,129,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.16,4,3.58
+corrected,S31,6,129,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.16,1,3.58
+corrected,S31,6,129,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.16,1,3.58
+corrected,S31,6,129,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.16,1,3.58
+corrected,S32,2,133,FULL,FULL(8),8,,,,5.16,3,1.95
+corrected,S32,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.09,1,5.40
+corrected,S32,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.09,4,5.40
+corrected,S32,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.09,1,5.40
+corrected,S32,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.09,1,5.40
+corrected,S32,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.09,1,5.40
+corrected,S33,2,133,FULL,FULL(8),8,,,,5.16,1,1.85
+corrected,S33,2,133,LASTN,"LASTN(5, inf)",,5,inf,,5.14,1,2.05
+corrected,S33,2,133,LASTN_CAP,"LASTN_CAP(5, inf, inf)",,5,inf,inf,5.14,4,2.05
+corrected,S33,2,133,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",,5,inf,10,5.14,1,2.05
+corrected,S33,2,133,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",,5,inf,15,5.14,1,2.05
+corrected,S33,2,133,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",,5,inf,20,5.14,1,2.05
+corrected,S34,3,132,FULL,FULL(8),8,,,,5.18,1,1.73
+corrected,S34,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.16,1,1.93
+corrected,S34,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.16,4,1.93
+corrected,S34,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.16,1,1.93
+corrected,S34,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.16,1,1.93
+corrected,S34,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.16,1,1.93
+corrected,S36,1,134,FULL,FULL(8),8,,,,5.13,1,1.60
+corrected,S36,1,134,LASTN,"LASTN(4, inf)",,4,inf,,5.11,1,2.50
+corrected,S36,1,134,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.11,4,2.50
+corrected,S36,1,134,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.11,1,2.50
+corrected,S36,1,134,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.11,1,2.50
+corrected,S36,1,134,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.11,1,2.50
+corrected,S37,3,132,FULL,FULL(8),8,,,,5.17,1,2.60
+corrected,S37,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.11,1,4.20
+corrected,S37,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.11,4,4.20
+corrected,S37,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.11,1,4.20
+corrected,S37,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.11,1,4.20
+corrected,S37,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.11,1,4.20
+corrected,S38,3,132,FULL,FULL(8),8,,,,5.13,1,3.93
+corrected,S38,3,132,LASTN,"LASTN(4, inf)",,4,inf,,5.12,1,3.87
+corrected,S38,3,132,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,5.12,4,3.87
+corrected,S38,3,132,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,5.12,1,3.87
+corrected,S38,3,132,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,5.12,1,3.87
+corrected,S38,3,132,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,5.12,1,3.87
+corrected,S39,2,133,FULL,FULL(8),8,,,,4.84,1,22.90
+corrected,S39,2,133,LASTN,"LASTN(4, inf)",,4,inf,,4.81,1,23.60
+corrected,S39,2,133,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,4.81,4,23.60
+corrected,S39,2,133,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,4.81,1,23.60
+corrected,S39,2,133,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,4.81,1,23.60
+corrected,S39,2,133,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,4.81,1,23.60
+corrected,S40,2,133,FULL,FULL(8),8,,,,4.97,1,14.45
+corrected,S40,2,133,LASTN,"LASTN(4, inf)",,4,inf,,4.95,1,14.55
+corrected,S40,2,133,LASTN_CAP,"LASTN_CAP(4, inf, inf)",,4,inf,inf,4.95,4,14.55
+corrected,S40,2,133,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",,4,inf,10,4.95,1,14.55
+corrected,S40,2,133,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",,4,inf,15,4.95,1,14.55
+corrected,S40,2,133,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",,4,inf,20,4.95,1,14.55

@@ -1,0 +1,43 @@
+rules,subset,sample,role,method_a,method_b,n,better,worse,tied,better_band,worse_band,tied_band,sign_p,sessions_better,sessions_worse,sessions_tied,session_sign_p,mean_abs_diff_ms,ci_low_ms,ci_high_ms
+original,ALL,out-of-fold,main (question 2),LASTN,FULL,135,7,7,121,2,5,128,1,6,6,26,1,0.11,-0.03,0.32
+original,ALL,out-of-fold,question 2,LASTN,EARLY,135,64,65,6,52,50,33,1,21,17,0,0.63,-0.05,-0.54,0.50
+original,ALL,out-of-fold,question 2,FULL,EARLY,135,65,64,6,52,48,35,1,21,16,1,0.51,-0.16,-0.63,0.36
+original,ALL,out-of-fold,exploratory (question 3),LASTN_CAP,LASTN,135,0,1,134,0,1,134,1,0,1,37,1,0.04,0.00,0.14
+original,ALL,out-of-fold,exploratory (question 3),LASTN_CAP10,LASTN,135,0,0,135,0,0,135,1,0,0,38,1,0.00,0.00,0.00
+original,ALL,out-of-fold,exploratory (question 3),LASTN_CAP15,LASTN,135,0,1,134,0,1,134,1,0,1,37,1,0.04,0.00,0.14
+original,ALL,out-of-fold,exploratory (question 3),LASTN_CAP20,LASTN,135,0,0,135,0,0,135,1,0,0,38,1,0.00,0.00,0.00
+original,DIRECT,out-of-fold,main (question 2),LASTN,FULL,132,7,7,118,2,5,125,1,6,6,25,1,0.12,-0.03,0.32
+original,DIRECT,out-of-fold,question 2,LASTN,EARLY,132,63,63,6,51,50,31,1,20,17,0,0.74,-0.05,-0.56,0.51
+original,DIRECT,out-of-fold,question 2,FULL,EARLY,132,64,62,6,51,48,33,0.93,20,16,1,0.62,-0.16,-0.65,0.37
+original,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP,LASTN,132,0,1,131,0,1,131,1,0,1,36,1,0.04,0.00,0.14
+original,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP10,LASTN,132,0,0,132,0,0,132,1,0,0,37,1,0.00,0.00,0.00
+original,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP15,LASTN,132,0,1,131,0,1,131,1,0,1,36,1,0.04,0.00,0.14
+original,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP20,LASTN,132,0,0,132,0,0,132,1,0,0,37,1,0.00,0.00,0.00
+original,PROBE,out-of-fold,main (question 2),LASTN,FULL,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+original,PROBE,out-of-fold,question 2,LASTN,EARLY,3,1,2,0,1,0,2,1,1,0,0,1,-0.03,,
+original,PROBE,out-of-fold,question 2,FULL,EARLY,3,1,2,0,1,0,2,1,1,0,0,1,-0.03,,
+original,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+original,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP10,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+original,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP15,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+original,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP20,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+corrected,ALL,out-of-fold,main (question 2),LASTN,FULL,135,36,54,45,19,33,83,0.073,10,22,6,0.050,0.11,-0.10,0.35
+corrected,ALL,out-of-fold,question 2,LASTN,EARLY,135,62,69,4,48,52,35,0.60,20,18,0,0.87,-0.11,-0.61,0.45
+corrected,ALL,out-of-fold,question 2,FULL,EARLY,135,65,63,7,52,43,40,0.93,22,16,0,0.42,-0.22,-0.63,0.23
+corrected,ALL,out-of-fold,exploratory (question 3),LASTN_CAP,LASTN,135,0,0,135,0,0,135,1,0,0,38,1,0.00,0.00,0.00
+corrected,ALL,out-of-fold,exploratory (question 3),LASTN_CAP10,LASTN,135,0,0,135,0,0,135,1,0,0,38,1,0.00,0.00,0.00
+corrected,ALL,out-of-fold,exploratory (question 3),LASTN_CAP15,LASTN,135,0,0,135,0,0,135,1,0,0,38,1,0.00,0.00,0.00
+corrected,ALL,out-of-fold,exploratory (question 3),LASTN_CAP20,LASTN,135,0,0,135,0,0,135,1,0,0,38,1,0.00,0.00,0.00
+corrected,DIRECT,out-of-fold,main (question 2),LASTN,FULL,132,35,53,44,19,33,80,0.069,9,22,6,0.029,0.12,-0.10,0.36
+corrected,DIRECT,out-of-fold,question 2,LASTN,EARLY,132,61,68,3,48,51,33,0.60,20,17,0,0.74,-0.11,-0.62,0.47
+corrected,DIRECT,out-of-fold,question 2,FULL,EARLY,132,64,61,7,52,42,38,0.86,22,15,0,0.32,-0.23,-0.67,0.22
+corrected,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP,LASTN,132,0,0,132,0,0,132,1,0,0,37,1,0.00,0.00,0.00
+corrected,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP10,LASTN,132,0,0,132,0,0,132,1,0,0,37,1,0.00,0.00,0.00
+corrected,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP15,LASTN,132,0,0,132,0,0,132,1,0,0,37,1,0.00,0.00,0.00
+corrected,DIRECT,out-of-fold,exploratory (question 3),LASTN_CAP20,LASTN,132,0,0,132,0,0,132,1,0,0,37,1,0.00,0.00,0.00
+corrected,PROBE,out-of-fold,main (question 2),LASTN,FULL,3,1,1,1,0,0,3,1,1,0,0,1,-0.07,,
+corrected,PROBE,out-of-fold,question 2,LASTN,EARLY,3,1,1,1,0,1,2,1,0,1,0,1,0.20,,
+corrected,PROBE,out-of-fold,question 2,FULL,EARLY,3,1,2,0,0,1,2,1,0,1,0,1,0.27,,
+corrected,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+corrected,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP10,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+corrected,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP15,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,
+corrected,PROBE,out-of-fold,exploratory (question 3),LASTN_CAP20,LASTN,3,0,0,3,0,0,3,1,0,0,1,1,0.00,,

@@ -1,0 +1,30 @@
+rules,family,config,folds
+original,FULL,FULL(8),37
+original,FULL,FULL(5),1
+original,LASTN,"LASTN(5, inf)",36
+original,LASTN,"LASTN(4, 10)",1
+original,LASTN,"LASTN(4, 15)",1
+original,LASTN_CAP,"LASTN_CAP(5, inf, inf)",36
+original,LASTN_CAP,"LASTN_CAP(4, 10, inf)",1
+original,LASTN_CAP,"LASTN_CAP(4, inf, 15)",1
+original,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",36
+original,LASTN_CAP10,"LASTN_CAP(4, 10, 10)",1
+original,LASTN_CAP10,"LASTN_CAP(4, 15, 10)",1
+original,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",36
+original,LASTN_CAP15,"LASTN_CAP(4, 10, 15)",1
+original,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",1
+original,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",36
+original,LASTN_CAP20,"LASTN_CAP(4, 10, 20)",1
+original,LASTN_CAP20,"LASTN_CAP(4, 15, 20)",1
+corrected,FULL,FULL(8),37
+corrected,FULL,FULL(5),1
+corrected,LASTN,"LASTN(4, inf)",24
+corrected,LASTN,"LASTN(5, inf)",14
+corrected,LASTN_CAP,"LASTN_CAP(4, inf, inf)",24
+corrected,LASTN_CAP,"LASTN_CAP(5, inf, inf)",14
+corrected,LASTN_CAP10,"LASTN_CAP(4, inf, 10)",24
+corrected,LASTN_CAP10,"LASTN_CAP(5, inf, 10)",14
+corrected,LASTN_CAP15,"LASTN_CAP(4, inf, 15)",24
+corrected,LASTN_CAP15,"LASTN_CAP(5, inf, 15)",14
+corrected,LASTN_CAP20,"LASTN_CAP(4, inf, 20)",24
+corrected,LASTN_CAP20,"LASTN_CAP(5, inf, 20)",14
