@@ -16,9 +16,9 @@ rules and replaced by the original early plan: 0.
 
 | A vs B | better / worse / tied | (band 0.5 ms) | sign p | sessions b / w / t | session p | mean diff A-B [95% CI] |
 |---|---|---|---|---|---|---|
-| LASTN(3, 15) vs FULL(5) | 36 / 63 / 36 | 21 / 38 / 76 | 0.00863 | 14 / 23 / 1 | 0.188 | 0.19 [-0.03, 0.41] |
-| FULL(5) vs EARLY | 62 / 58 / 15 | 49 / 40 / 46 | 0.784 | 22 / 15 / 1 | 0.324 | -0.23 [-0.63, 0.21] |
-| LASTN(3, 15) vs EARLY | 61 / 60 / 14 | 50 / 47 / 38 | 1 | 18 / 16 / 4 | 0.864 | -0.03 [-0.40, 0.37] |
+| LASTN(3, 15) vs FULL(5) | 36 / 63 / 36 | 21 / 38 / 76 | 0.0086 | 14 / 23 / 1 | 0.19 | 0.19 [-0.03, 0.41] |
+| FULL(5) vs EARLY | 62 / 58 / 15 | 49 / 40 / 46 | 0.78 | 22 / 15 / 1 | 0.32 | -0.23 [-0.63, 0.21] |
+| LASTN(3, 15) vs EARLY | 61 / 60 / 14 | 50 / 47 / 38 | 1 | 18 / 16 / 4 | 0.86 | -0.03 [-0.40, 0.37] |
 
 ## DIRECT (132 account-sessions, 37 sessions; all)
 
@@ -30,8 +30,8 @@ rules and replaced by the original early plan: 0.
 
 | A vs B | better / worse / tied | (band 0.5 ms) | sign p | sessions b / w / t | session p | mean diff A-B [95% CI] |
 |---|---|---|---|---|---|---|
-| LASTN(3, 15) vs FULL(5) | 34 / 62 / 36 | 20 / 38 / 74 | 0.00557 | 13 / 23 / 1 | 0.132 | 0.21 [-0.02, 0.43] |
-| FULL(5) vs EARLY | 61 / 56 / 15 | 49 / 39 / 44 | 0.712 | 22 / 14 / 1 | 0.243 | -0.24 [-0.66, 0.20] |
+| LASTN(3, 15) vs FULL(5) | 34 / 62 / 36 | 20 / 38 / 74 | 0.0056 | 13 / 23 / 1 | 0.13 | 0.21 [-0.02, 0.43] |
+| FULL(5) vs EARLY | 61 / 56 / 15 | 49 / 39 / 44 | 0.71 | 22 / 14 / 1 | 0.24 | -0.24 [-0.66, 0.20] |
 | LASTN(3, 15) vs EARLY | 59 / 59 / 14 | 49 / 47 / 36 | 1 | 17 / 16 / 4 | 1 | -0.03 [-0.40, 0.38] |
 
 ## PROBE (3 account-sessions, 1 session; all)
@@ -60,7 +60,7 @@ rules and replaced by the original early plan: 0.
 |---|---|---|---|---|---|---|
 | LASTN(3, 15) vs FULL(5) | 2 / 1 / 3 | 1 / 0 / 5 | 1 | 1 / 0 / 1 | 1 | -0.22 [-0.43, 0.00] |
 | FULL(5) vs EARLY | 2 / 3 / 1 | 1 / 2 / 3 | 1 | 1 / 1 / 0 | 1 | -0.23 [-0.73, 0.27] |
-| LASTN(3, 15) vs EARLY | 3 / 2 / 1 | 2 / 1 / 3 | 1 | 2 / 0 / 0 | 0.5 | -0.45 [-0.73, -0.17] |
+| LASTN(3, 15) vs EARLY | 3 / 2 / 1 | 2 / 1 / 3 | 1 | 2 / 0 / 0 | 0.50 | -0.45 [-0.73, -0.17] |
 
 ## HOLDOUT (129 account-sessions, 36 sessions; out-of-sample)
 
@@ -72,11 +72,11 @@ rules and replaced by the original early plan: 0.
 
 | A vs B | better / worse / tied | (band 0.5 ms) | sign p | sessions b / w / t | session p | mean diff A-B [95% CI] |
 |---|---|---|---|---|---|---|
-| LASTN(3, 15) vs FULL(5) | 34 / 62 / 33 | 20 / 38 / 71 | 0.00557 | 13 / 23 / 0 | 0.132 | 0.21 [-0.02, 0.44] |
-| FULL(5) vs EARLY | 60 / 55 / 14 | 48 / 38 / 43 | 0.709 | 21 / 14 / 1 | 0.311 | -0.23 [-0.65, 0.23] |
+| LASTN(3, 15) vs FULL(5) | 34 / 62 / 33 | 20 / 38 / 71 | 0.0056 | 13 / 23 / 0 | 0.13 | 0.21 [-0.02, 0.44] |
+| FULL(5) vs EARLY | 60 / 55 / 14 | 48 / 38 / 43 | 0.71 | 21 / 14 / 1 | 0.31 | -0.23 [-0.65, 0.23] |
 | LASTN(3, 15) vs EARLY | 58 / 58 / 13 | 48 / 46 / 35 | 1 | 16 / 16 / 4 | 1 | -0.01 [-0.39, 0.42] |
 
 Units: ms. Means: exact, rounded half away from zero to 2 decimals. better / worse /
 tied compare \|drift\| exactly on the 0.1 ms grid (band: \|difference\| <= 0.5 ms counts
-as tied). Sign tests: exact, two-sided, ties excluded; p-values are descriptive and
-not adjusted. CI: session-cluster bootstrap, 10 000 resamples, fixed seed.
+as tied). Sign tests: exact, two-sided, ties excluded; p-values (two significant digits) are
+descriptive and not adjusted. CI: session-cluster bootstrap, 10 000 resamples, fixed seed.

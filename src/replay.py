@@ -247,4 +247,12 @@ def ms(tenths, places: int = 1) -> str:
 
 
 def pval(p: float) -> str:
-    return f"{p:.3g}"
+    """Descriptive p-value with two significant digits, rounded half away from zero."""
+    if p >= 1:
+        return "1"
+    if p <= 0:
+        raise ValueError(f"p-value out of range: {p!r}")
+    d = Decimal(repr(p))
+    for _ in range(2):  # a second pass if rounding added a digit (0.0999 -> 0.10)
+        d = d.quantize(Decimal(1).scaleb(d.adjusted() - 1), rounding=ROUND_HALF_UP)
+    return f"{d:f}"

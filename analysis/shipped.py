@@ -91,8 +91,8 @@ def run(cases: list[Case], rules: Rules, rules_label: str, out_dir: Path):
         md.append("")
     md += ["Units: ms. Means: exact, rounded half away from zero to 2 decimals. better / worse /",
            "tied compare \\|drift\\| exactly on the 0.1 ms grid (band: \\|difference\\| <= 0.5 ms counts",
-           "as tied). Sign tests: exact, two-sided, ties excluded; p-values are descriptive and",
-           "not adjusted. CI: session-cluster bootstrap, 10 000 resamples, fixed seed."]
+           "as tied). Sign tests: exact, two-sided, ties excluded; p-values (two significant digits) are",
+           "descriptive and not adjusted. CI: session-cluster bootstrap, 10 000 resamples, fixed seed."]
 
     _write_csv(out_dir / "summary.csv",
                ["rules", "subset", "sample", "method", "n_account_sessions", "n_sessions",

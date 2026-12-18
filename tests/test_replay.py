@@ -5,7 +5,7 @@ from fractions import Fraction
 import pytest
 
 from replay import (EARLY, SHIPPED_FULL, SHIPPED_LAST3, Case, Method, compare, complete_paired_set,
-                    ms, predict, sign_test_p, summarize, to_tenths)
+                    ms, predict, pval, sign_test_p, summarize, to_tenths)
 
 
 def test_sign_test_exact_values():
@@ -22,6 +22,12 @@ def test_ms_rounds_half_away_from_zero():
     assert ms(Fraction(2275, 100), 2) == "2.28"
     assert ms(-2) == "-0.2" and ms(79) == "7.9"
     assert ms(Fraction(-1, 1000), 2) == "0.00"     # no negative zero
+
+
+def test_pval_two_significant_digits():
+    assert pval(1.0) == "1" and pval(0.627) == "0.63" and pval(0.13) == "0.13"
+    assert pval(0.0465) == "0.047" and pval(0.0167) == "0.017" and pval(0.0501) == "0.050"
+    assert pval(0.0014) == "0.0014" and pval(0.0999) == "0.10" and pval(0.00999) == "0.010"
 
 
 def test_to_tenths():
