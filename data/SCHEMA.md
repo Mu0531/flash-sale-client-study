@@ -17,6 +17,10 @@ addresses and no calendar dates or clock times are included.
 | `node_group` G1–G6 | Server-side network segment of the node that answered a probe (first two octets of its address), numbered by frequency. |
 | `shop` K01, K02, … | A shop within a session. Numbered per session, not linked across sessions. |
 
+Account and shop codes are local to their session: `A0` or `K01` in one session is unrelated
+to `A0` or `K01` in another. Do not group, join or aggregate by these codes across sessions;
+always use the pair (`session`, code).
+
 An *account-session* is one account in one session.
 
 ## Terms
