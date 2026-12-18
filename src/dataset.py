@@ -78,10 +78,25 @@ class Outcome:
     early_estimate: Optional[float]
     late_applied: Optional[bool]
     version: Optional[str]
+    clock_correction: Optional[float]  # probe_triggered only
 
     @property
     def key(self) -> Key:
         return (self.session, self.account)
+
+
+@dataclass(frozen=True)
+class Attempt:
+    """One request around the open (attempts.csv)."""
+
+    session: str
+    account: str
+    shop: Optional[str]
+    stage_class: str                 # "first" | "retry" | "precheck"
+    landing_rel_open: Optional[float]
+    send_rel_open: Optional[float]
+    decision_cost: Optional[float]
+    outcome: str
 
 
 def load_probe_offsets(data_dir: Path = DATA_DIR) -> dict[tuple[str, str, str], tuple[float, ...]]:
@@ -146,8 +161,19 @@ def load_outcomes(data_dir: Path = DATA_DIR) -> dict[Key, Outcome]:
             early_estimate=_float(r["early_estimate_ms"]),
             late_applied=_flag(r["late_applied"]),
             version=r["version"] or None,
+            clock_correction=_float(r["clock_correction_ms"]),
         )
         if o.key in out:
             raise ValueError(f"duplicate outcome {o.key}")
         out[o.key] = o
     return out
+
+
+def load_attempts(data_dir: Path = DATA_DIR) -> list[Attempt]:
+    """Requests around the open, in file order."""
+    return [Attempt(session=r["session"], account=r["account"], shop=r["shop"] or None,
+                    stage_class=r["stage_class"],
+                    landing_rel_open=_float(r["landing_rel_open_ms"]),
+                    send_rel_open=_float(r["send_rel_open_ms"]),
+                    decision_cost=_float(r["decision_cost_ms"]), outcome=r["outcome"])
+            for r in _rows("attempts.csv", data_dir)]

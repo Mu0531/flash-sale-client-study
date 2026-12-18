@@ -10,8 +10,8 @@ compared exactly. Mismatches are reported grouped by client version.
 
 from collections import Counter
 
-from dataset import load_batches, load_outcomes
-from estimators import FULL_BATCH, LAST_THREE, early_plan, final_plan, late_refine
+from dataset import load_attempts, load_batches, load_outcomes
+from estimators import FULL_BATCH, LAST_THREE, early_plan, final_plan, late_refine, r1
 
 BATCHES = load_batches()
 OUTCOMES = load_outcomes()
@@ -104,3 +104,20 @@ def test_shot_plans_match_recomputed_plans():
         c.eq(o.version, where, "late_applied", None if late is None else late.applied, o.late_applied)
     assert not c.mismatches, c.report()
     assert c.checked["planned_offset"] > 0
+
+
+def test_probe_triggered_truth_is_reconstructible():
+    """actual_offset_ms of a probe_triggered row = landing - send + clock_correction_ms of the
+    account's earliest pre-check in attempts.csv, rounded like the client (data/SCHEMA.md)."""
+    attempts = load_attempts()
+    checked = 0
+    for o in OUTCOMES.values():
+        if o.fire_kind != "probe_triggered":
+            assert o.clock_correction is None
+            continue
+        pre = [a for a in attempts if (a.session, a.account) == o.key and a.stage_class == "precheck"
+               and a.send_rel_open is not None and a.landing_rel_open is not None]
+        first = min(pre, key=lambda a: a.send_rel_open)
+        assert r1(first.landing_rel_open - first.send_rel_open + o.clock_correction) == o.actual_offset, o.key
+        checked += 1
+    assert checked == 4

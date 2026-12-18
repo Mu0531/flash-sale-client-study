@@ -87,6 +87,7 @@ These recorded values are the reference ("golden") values for re-implementation 
 | `early_estimate_ms` | Plan produced by the early batch; empty if the early batch was rejected. |
 | `late_applied` | 1/0 whether the late batch was written back; empty if there was no late batch. |
 | `version` | As above. |
+| `clock_correction_ms` | `probe_triggered` only: the correction the client had applied to its local clock schedule at the shot, 0.1 ms. Empty for `direct`. See below. |
 
 **`fire_kind`**
 
@@ -96,7 +97,13 @@ These recorded values are the reference ("golden") values for re-implementation 
   planned moment was a pre-check probe, which, if positive, triggered order submissions.
   `actual_offset_ms` comes from that first pre-check request, **not** from an
   order-submission request. It is reconstructed from logged values on two time axes and
-  is accurate to about ±0.5 ms.
+  is accurate to about ±0.5 ms: the landing time of that request is logged relative to the
+  nominal open on the server clock (integer ms), its send time relative to the client's
+  corrected local open time, which differs from the nominal open by `clock_correction_ms`.
+  Hence `actual_offset_ms` = landing − send + `clock_correction_ms`, rounded to 0.1 ms.
+  The landing and send times are those of the account's earliest pre-check in
+  `attempts.csv` (`landing_rel_open_ms`, `send_rel_open_ms`), so the reconstruction can be
+  repeated from the published files.
 
 The two kinds of ground truth come from different request types, so results are reported
 separately by `fire_kind`.
