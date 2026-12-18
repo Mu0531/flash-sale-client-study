@@ -1,0 +1,17 @@
+{
+  "name": "flash-sale-client-study-scheduler",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Deterministic model of the client's request scheduler, tested with a fake clock and a fake transport",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "tsc --noEmit && vitest run"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
