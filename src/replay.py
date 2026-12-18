@@ -82,10 +82,11 @@ def _num(x: Optional[float]) -> str:
 
 @dataclass(frozen=True)
 class Method:
-    family: str                  # "EARLY" | "FULL" | "LASTN"
+    family: str                  # "EARLY" | "FULL" | "LASTN" | "LASTN_CAP"
     g: Optional[float] = None    # FULL: sigma gate
-    n: Optional[int] = None      # LASTN: number of last probes
-    s: Optional[float] = None    # LASTN: spread gate
+    n: Optional[int] = None      # LASTN, LASTN_CAP: number of last probes
+    s: Optional[float] = None    # LASTN, LASTN_CAP: spread gate
+    c: Optional[float] = None    # LASTN_CAP: cap on |late plan - early plan| (inf = no cap)
 
     @property
     def label(self) -> str:
@@ -93,6 +94,8 @@ class Method:
             return "EARLY"
         if self.family == "FULL":
             return f"FULL({_num(self.g)})"
+        if self.family == "LASTN_CAP":
+            return f"LASTN_CAP({self.n}, {_num(self.s)}, {_num(self.c)})"
         return f"LASTN({self.n}, {_num(self.s)})"
 
     def late_config(self) -> LateConfig:
@@ -100,6 +103,8 @@ class Method:
             return LateConfig(tail_count=0, max_sigma_ms=self.g)
         if self.family == "LASTN":
             return LateConfig(tail_count=self.n, tail_max_spread_ms=self.s)
+        if self.family == "LASTN_CAP":
+            return LateConfig(tail_count=self.n, tail_max_spread_ms=self.s, max_correction_ms=self.c)
         raise ValueError(f"{self.label} does not use the late batch")
 
 
@@ -132,7 +137,7 @@ def predict(case: Case, method: Method, rules: Rules = ORIGINAL) -> Prediction:
         plan, applied = early_value, False
     else:
         late = late_refine(case.late_offsets, in_time=case.late_in_time,
-                           config=method.late_config(), rules=rules)
+                           config=method.late_config(), rules=rules, early=early_value)
         plan, applied = final_plan(early_value, late), late.applied
     return Prediction(early_value, substituted, plan, applied,
                       to_tenths(case.actual) - to_tenths(plan))

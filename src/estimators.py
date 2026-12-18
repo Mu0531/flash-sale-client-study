@@ -8,15 +8,22 @@ not separated. A *plan* is the offset value used to schedule the shot:
 
 where 0.5 ms compensates the local cost between the timer callback and the send call.
 
-`ORIGINAL` reproduces the original client's rules value for value, including four known
-quirks (see the evidence table in the README):
+Two rule sets are available:
 
-* E1: when the median absolute deviation (MAD) of a batch is 0, the outlier threshold is
-  infinite, so nothing is rejected (the 4 ms minimum radius is skipped).
-* E2: the median of an even number of values is the upper one (index n // 2).
-* E3: the last-N-probes mode has no cap on the size of the correction.
-* E4: cold-start removal drops the first *successful* probe by position. If the first probe
-  on the wire failed, a probe on an already warm connection is dropped instead.
+* `ORIGINAL` reproduces the original client's rules value for value, including four known
+  quirks (see the evidence table in the README):
+
+  - E1: when the median absolute deviation (MAD) of a batch is 0, the outlier threshold is
+    infinite, so nothing is rejected (the 4 ms minimum radius is skipped).
+  - E2: the median of an even number of values is the upper one (index n // 2).
+  - E3: the last-N-probes mode has no cap on the size of the correction.
+  - E4: cold-start removal drops the first *successful* probe by position. If the first
+    probe on the wire failed, a probe on an already warm connection is dropped instead.
+
+* `FIXED` (named "corrected") changes E1 (the 4 ms radius also applies when MAD = 0) and E2
+  (standard median: mean of the two middle values for an even count), everywhere a median
+  or the rejection threshold is used. E3 is available separately as an optional cap
+  (`LateConfig.max_correction_ms`); E4 is documented, not changed.
 
 Rounding: the client rounded with JavaScript ``Number(x.toFixed(1))``. `r1` reproduces that
 (see `js_to_fixed`); Python's ``round`` rounds half to even and gives different results.
@@ -30,7 +37,7 @@ from decimal import ROUND_HALF_UP, Decimal, localcontext
 from typing import Callable, Optional, Sequence
 
 __all__ = [
-    "js_to_fixed", "r1", "upper_median",
+    "js_to_fixed", "r1", "upper_median", "standard_median",
     "Rules", "ORIGINAL", "FIXED",
     "HAMPEL_K", "HAMPEL_MIN_ABS_MS", "MAD_TO_SIGMA",
     "StampEstimate", "stamp_estimate",
@@ -87,29 +94,37 @@ def upper_median(values: Sequence[float]) -> Optional[float]:
     return s[len(s) // 2]
 
 
+def standard_median(values: Sequence[float]) -> Optional[float]:
+    """Standard median: the middle value, or the mean of the two middle values; None if empty."""
+    if not values:
+        return None
+    s = sorted(values)
+    n = len(s)
+    return s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2
+
+
 # --------------------------------------------------------------------------------------
 # Rule sets
 
 @dataclass(frozen=True)
 class Rules:
-    """Estimator rule set. Only the original client's rules are implemented so far."""
+    """Estimator rule set."""
 
     name: str = "original"
+    median: str = "upper"         # "upper" (original, E2) or "standard"
+    mad_zero_floor: bool = False  # True: the minimum radius also applies when MAD = 0 (E1 fix)
 
 
 ORIGINAL = Rules()
-
-# Placeholder. The corrected rules (E1: keep the 4 ms rejection radius when MAD = 0;
-# E2: standard median, i.e. the mean of the two middle values for an even count) are
-# specified by tests in tests/test_estimators.py and will be implemented in a later
-# commit. Until then FIXED is the original rule set, so those tests fail.
-FIXED = ORIGINAL
+FIXED = Rules(name="corrected", median="standard", mad_zero_floor=True)
 
 
 def _median_fn(rules: Rules) -> Callable[[Sequence[float]], Optional[float]]:
-    if rules.name == "original":
+    if rules.median == "upper":
         return upper_median
-    raise NotImplementedError(f"rule set {rules.name!r}")
+    if rules.median == "standard":
+        return standard_median
+    raise ValueError(f"unknown median rule {rules.median!r}")
 
 
 # --------------------------------------------------------------------------------------
@@ -135,8 +150,9 @@ class StampEstimate:
 def stamp_estimate(offsets: Sequence[float], rules: Rules = ORIGINAL) -> StampEstimate:
     """Robust offset estimate of one batch: Hampel filter around the median, then median.
 
-    Original rules: threshold = max(3 x 1.4826 x MAD, 4 ms) if MAD > 0, else infinite (E1);
-    every median is the upper median (E2).
+    Threshold = max(3 x 1.4826 x MAD, 4 ms). Original rules: infinite if MAD = 0 (E1), and
+    every median is the upper median (E2). Corrected rules: the 4 ms radius also applies
+    when MAD = 0, and every median is the standard median.
     """
     median = _median_fn(rules)
     xs = [float(o) for o in offsets]
@@ -145,7 +161,10 @@ def stamp_estimate(offsets: Sequence[float], rules: Rules = ORIGINAL) -> StampEs
     if median_all is None:
         return StampEstimate(None, None, None, (), 0, spread)
     sigma0 = MAD_TO_SIGMA * median([abs(o - median_all) for o in xs])
-    thresh = max(HAMPEL_K * sigma0, HAMPEL_MIN_ABS_MS) if sigma0 > 0 else math.inf
+    if sigma0 > 0 or rules.mad_zero_floor:
+        thresh = max(HAMPEL_K * sigma0, HAMPEL_MIN_ABS_MS)
+    else:
+        thresh = math.inf
     inliers = tuple(o for o in xs if abs(o - median_all) <= thresh)
     estimate = median(inliers) if inliers else median_all
     sigma_hat = (r1(MAD_TO_SIGMA * median([abs(o - estimate) for o in inliers]))
@@ -207,6 +226,7 @@ class LateConfig:
     tail_max_spread_ms: float = 15.0  # last-N mode: larger spread of the N probes -> skip
     min_inliers: int = 3              # minimum number of probes (both modes) and of inliers
     max_sigma_ms: float = 5.0         # full-batch mode: larger sigma_hat -> skip
+    max_correction_ms: Optional[float] = None  # optional cap (E3 variant); None = no cap
 
 
 FULL_BATCH = LateConfig(tail_count=0)  # client 9.7.1 to 9.9.0: Hampel estimate + sigma gate
@@ -225,14 +245,18 @@ class LateResult:
 
 
 def late_refine(offsets: Sequence[float], in_time: bool, config: LateConfig = LAST_THREE,
-                rules: Rules = ORIGINAL) -> LateResult:
+                rules: Rules = ORIGINAL, early: Optional[float] = None) -> LateResult:
     """Late re-estimate; if any check fails the early plan stays in force.
 
     The checks run in the client's order: too few probes, no estimate, (last-N mode) spread
     of the last N, (full-batch mode) too few inliers, sigma gate, and finally whether the
-    batch finished early enough (``in_time``, measured by the client). There is no cap on
-    the size of the correction (E3).
+    batch finished early enough (``in_time``, measured by the client). The client had no cap
+    on the size of the correction (E3). With ``config.max_correction_ms`` set, the batch is
+    also skipped if |new plan - early plan| exceeds it (checked before ``in_time``); this
+    variant needs the early plan as ``early``.
     """
+    if config.max_correction_ms is not None and early is None:
+        raise ValueError("a correction cap needs the early plan")
     median = _median_fn(rules)
     xs = [float(o) for o in offsets]
     full = stamp_estimate(xs, rules)
@@ -252,6 +276,9 @@ def late_refine(offsets: Sequence[float], in_time: bool, config: LateConfig = LA
         reason = "too_few_inliers"
     elif not tail_used and full.sigma_hat is not None and full.sigma_hat > config.max_sigma_ms:
         reason = "sigma_gate"
+    elif (config.max_correction_ms is not None
+          and abs(r1(r1(estimate) - early)) > config.max_correction_ms):  # exact on the 0.1 grid
+        reason = "correction_cap"
     elif not in_time:
         reason = "too_late"
     else:

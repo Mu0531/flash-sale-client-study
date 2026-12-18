@@ -4,8 +4,8 @@ from fractions import Fraction
 
 import pytest
 
-from replay import (EARLY, SHIPPED_FULL, SHIPPED_LAST3, Case, compare, complete_paired_set, ms,
-                    predict, sign_test_p, summarize, to_tenths)
+from replay import (EARLY, SHIPPED_FULL, SHIPPED_LAST3, Case, Method, compare, complete_paired_set,
+                    ms, predict, sign_test_p, summarize, to_tenths)
 
 
 def test_sign_test_exact_values():
@@ -69,3 +69,15 @@ def test_complete_paired_set_matches_plan():
     assert sum(c.fire_kind == "direct" for c in cases) == 132
     holdout = [c for c in cases if c.subset == "HOLDOUT"]
     assert len(holdout) == 129 and len({c.session for c in holdout}) == 36
+
+
+def test_predict_with_correction_cap():
+    case = Case("S01", "A0", "direct", actual=21.0,
+                early_offsets=(20.1, 19.8, 20.4, 20.0, 19.9, 20.2, 20.3, 20.6),
+                late_offsets=(23.0, 22.0, 21.0, 20.9, 21.1), late_in_time=True)
+    inf = float("inf")
+    assert Method("LASTN_CAP", n=3, s=15.0, c=inf).label == "LASTN_CAP(3, 15, inf)"
+    assert predict(case, Method("LASTN_CAP", n=3, s=15.0, c=inf)).plan == 21.0   # = LASTN(3, 15)
+    assert predict(case, Method("LASTN_CAP", n=3, s=15.0, c=0.8)).plan == 21.0   # |21.0 - 20.2| = 0.8
+    capped = predict(case, Method("LASTN_CAP", n=3, s=15.0, c=0.5))
+    assert not capped.applied and capped.plan == 20.2

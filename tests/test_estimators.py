@@ -3,8 +3,9 @@
 * ``test_original_*`` pin the original client's rules, including the known quirks E1-E4
   (see the evidence table in the README). They pass.
 * ``test_fixed_*`` specify the corrected rules: E1 (keep the 4 ms rejection radius when the
-  MAD is 0) and E2 (standard median for an even count). They are expected to FAIL until
-  the corrected rules are implemented.
+  MAD is 0) and E2 (standard median for an even count). They were written first and failed
+  until the corrected rules were implemented.
+* ``test_cap_*`` cover the optional correction cap (E3 variant).
 """
 
 import math
@@ -16,6 +17,7 @@ from estimators import (
     FULL_BATCH,
     LAST_THREE,
     ORIGINAL,
+    LateConfig,
     early_plan,
     drop_cold_start,
     final_plan,
@@ -23,6 +25,7 @@ from estimators import (
     late_refine,
     r1,
     stamp_estimate,
+    standard_median,
     upper_median,
 )
 
@@ -198,3 +201,57 @@ def test_original_rules_unchanged_by_fixed_rules():
     # The original rule set must stay available for the golden tests and the replay.
     assert ORIGINAL.name == "original"
     assert stamp_estimate([1.0, 2.0, 3.0, 4.0], rules=ORIGINAL).estimate == 3.0
+
+
+def test_standard_median():
+    assert standard_median([]) is None
+    assert standard_median([3.0, 1.0, 2.0]) == 2.0
+    assert standard_median([4.0, 1.0, 3.0, 2.0]) == 2.5
+
+
+def test_fixed_sigma_hat_uses_standard_median():
+    original = stamp_estimate([0.0, 1.0, 5.0, 6.0], rules=ORIGINAL)
+    fixed = stamp_estimate([0.0, 1.0, 5.0, 6.0], rules=FIXED)
+    assert (original.median_all, original.estimate, original.sigma_hat) == (5.0, 5.0, 5.9)
+    assert (fixed.median_all, fixed.estimate, fixed.sigma_hat) == (3.0, 3.0, 3.7)
+
+
+def test_fixed_e1_can_reject_an_early_batch_the_original_accepts():
+    # Consequence of the E1 fix: with 4 identical values and 3 far ones, the 4 ms radius
+    # leaves 4 inliers, fewer than the 5 the early batch needs.
+    offsets = [10.0, 10.0, 10.0, 10.0, 30.0, 40.0, 50.0]
+    assert early_plan(offsets, rules=ORIGINAL).plan == 10.0
+    res = early_plan(offsets, rules=FIXED)
+    assert not res.accepted and res.reason == "too_few_inliers"
+
+
+def test_fixed_last_n_with_even_n():
+    cfg = LateConfig(tail_count=4)
+    assert late_refine([1.0, 2.0, 3.0, 4.0, 5.0], in_time=True, config=cfg).new_plan == 4.0
+    assert late_refine([1.0, 2.0, 3.0, 4.0, 5.0], in_time=True, config=cfg, rules=FIXED).new_plan == 3.5
+
+
+CAP10 = LateConfig(max_correction_ms=10.0)
+
+
+def test_cap_skips_large_correction():
+    res = late_refine([20.0, 20.1, 120.0, 120.2, 120.1], in_time=True, config=CAP10, early=20.0)
+    assert not res.applied and res.reason == "correction_cap"
+    assert final_plan(20.0, res) == 20.0
+
+
+def test_cap_boundary_is_inclusive_on_the_grid():
+    # 30.1 - 20.1 is 10.000000000000002 in binary floating point; on the 0.1 ms grid it is 10.0
+    res = late_refine([30.0, 30.1, 30.2, 30.1, 30.0], in_time=True, config=CAP10, early=20.1)
+    assert res.applied and res.new_plan == 30.1
+
+
+def test_cap_needs_early_plan():
+    with pytest.raises(ValueError):
+        late_refine(GOOD_LATE, in_time=True, config=CAP10)
+
+
+def test_cap_none_is_the_original_behaviour():
+    a = late_refine([20.0, 20.1, 120.0, 120.2, 120.1], in_time=True, early=20.0)
+    b = late_refine([20.0, 20.1, 120.0, 120.2, 120.1], in_time=True)
+    assert a == b and a.applied

@@ -1,0 +1,16 @@
+rules,subset,sample,method_a,method_b,n,better,worse,tied,better_band,worse_band,tied_band,sign_p,sessions_better,sessions_worse,sessions_tied,session_sign_p,mean_abs_diff_ms,ci_low_ms,ci_high_ms
+corrected,ALL,all,"LASTN(3, 15)",FULL(5),135,36,63,36,21,38,76,0.00863,14,23,1,0.188,0.19,-0.03,0.41
+corrected,ALL,all,FULL(5),EARLY,135,62,58,15,49,40,46,0.784,22,15,1,0.324,-0.23,-0.63,0.21
+corrected,ALL,all,"LASTN(3, 15)",EARLY,135,61,60,14,50,47,38,1,18,16,4,0.864,-0.03,-0.40,0.37
+corrected,DIRECT,all,"LASTN(3, 15)",FULL(5),132,34,62,36,20,38,74,0.00557,13,23,1,0.132,0.21,-0.02,0.43
+corrected,DIRECT,all,FULL(5),EARLY,132,61,56,15,49,39,44,0.712,22,14,1,0.243,-0.24,-0.66,0.20
+corrected,DIRECT,all,"LASTN(3, 15)",EARLY,132,59,59,14,49,47,36,1,17,16,4,1,-0.03,-0.40,0.38
+corrected,PROBE,all,"LASTN(3, 15)",FULL(5),3,2,1,0,1,0,2,1,1,0,0,1,-0.43,,
+corrected,PROBE,all,FULL(5),EARLY,3,1,2,0,0,1,2,1,0,1,0,1,0.27,,
+corrected,PROBE,all,"LASTN(3, 15)",EARLY,3,2,1,0,1,0,2,1,1,0,0,1,-0.17,,
+corrected,FIT,in-sample,"LASTN(3, 15)",FULL(5),6,2,1,3,1,0,5,1,1,0,1,1,-0.22,-0.43,0.00
+corrected,FIT,in-sample,FULL(5),EARLY,6,2,3,1,1,2,3,1,1,1,0,1,-0.23,-0.73,0.27
+corrected,FIT,in-sample,"LASTN(3, 15)",EARLY,6,3,2,1,2,1,3,1,2,0,0,0.5,-0.45,-0.73,-0.17
+corrected,HOLDOUT,out-of-sample,"LASTN(3, 15)",FULL(5),129,34,62,33,20,38,71,0.00557,13,23,0,0.132,0.21,-0.02,0.44
+corrected,HOLDOUT,out-of-sample,FULL(5),EARLY,129,60,55,14,48,38,43,0.709,21,14,1,0.311,-0.23,-0.65,0.23
+corrected,HOLDOUT,out-of-sample,"LASTN(3, 15)",EARLY,129,58,58,13,48,46,35,1,16,16,4,1,-0.01,-0.39,0.42
