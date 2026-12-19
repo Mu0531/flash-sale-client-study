@@ -7,7 +7,7 @@
  *   B4  a gate-holding check that ends in a non-network error releases the gate
  *   B6  a refresh that already holds the gate does not wait for it again
  *
- * Not wired yet: every switch is accepted and has no effect.
+ * Wired: B1. Not wired yet (accepted, no effect): B2, B3, B4, B6.
  */
 
 export type Fix = 'B1' | 'B2' | 'B3' | 'B4' | 'B6';

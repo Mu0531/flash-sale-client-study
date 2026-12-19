@@ -36,21 +36,27 @@ async function submitOne(ctx: Context, target: Target): Promise<SubmitOutcome> {
 /**
  * Batch path: submit every ready target concurrently. Each target's in-flight flag is cleared as
  * soon as that target is done, but successes are booked only after the whole batch is done (B1).
+ * With the B1 fix each success is booked before its target's flag is cleared.
  */
 export async function submitBatch(ctx: Context, ids: readonly string[]): Promise<SubmitOutcome[]> {
+  const bookEach = ctx.fixes.has('B1');
   const ready = ids.map((id) => targetOf(ctx, id));
   const outcomes = await Promise.all(
     ready.map(async (target) => {
       target.batchInFlight = true;
       try {
-        return await submitOne(ctx, target);
+        const outcome = await submitOne(ctx, target);
+        if (bookEach && outcome.ok) book(ctx, target, outcome.filled, 'batch');
+        return outcome;
       } finally {
         target.batchInFlight = false;
       }
     }),
   );
-  for (const outcome of outcomes) {
-    if (outcome.ok) book(ctx, targetOf(ctx, outcome.target), outcome.filled, 'batch');
+  if (!bookEach) {
+    for (const outcome of outcomes) {
+      if (outcome.ok) book(ctx, targetOf(ctx, outcome.target), outcome.filled, 'batch');
+    }
   }
   return outcomes;
 }
