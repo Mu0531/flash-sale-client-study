@@ -111,6 +111,39 @@ export async function b3StaleSuccess(fixes: Iterable<Fix>): Promise<Setup> {
 }
 
 /**
+ * B3, boundary of the fix: a refresh that gets the gate while another refresh is in flight.
+ * At 0 the second retry path sends T2, T3 and T4: T2 fails at 100 (cooldown until 1100), T3
+ * succeeds at 300 (count back to 0), T4 fails at 600 (cooldown until 1600). Refresh C asks at 200
+ * and sleeps out both cooldowns. Refresh D starts at 400 while healthy; its check takes until
+ * 2400. At 1600 C gets the gate, finds D in flight and returns D's result. W (second retry path
+ * for T1) asks at 1700.
+ */
+export async function b3RefreshInFlight(
+  fixes: Iterable<Fix>,
+): Promise<Setup & { c: Tracked<RefreshResult>; d: Tracked<RefreshResult> }> {
+  const s = setup({
+    targets: [one('T1', 1), one('T2', 2), one('T3', 3), one('T4', 4)],
+    replies: {
+      'submit:T2': [fail(100)],
+      'submit:T3': [ok(300, filled(1))],
+      'submit:T4': [fail(600)],
+      'check:T1,T2,T4': [ok(2000, alive('T1'))],
+      'submit:T1': [ok(100, filled(1))],
+    },
+    fixes,
+  });
+  for (const id of ['T2', 'T3', 'T4']) track(s.clock, s.scheduler.submitSingle(id));
+  await s.clock.advanceTo(200);
+  const c = track(s.clock, s.scheduler.refreshShared());
+  await s.clock.advanceTo(400);
+  const d = track(s.clock, s.scheduler.refreshShared());
+  await s.clock.advanceTo(1700);
+  track(s.clock, s.scheduler.submitSingle('T1'));
+  await s.clock.runUntilIdle();
+  return { ...s, c, d };
+}
+
+/**
  * B4. A refresh's check fails at 100 (cooldown until 1100). Refresh R becomes the probe at 1100;
  * its check gets a 2xx with an unparseable body at 1300. W (second retry path for T2) asks at 1400.
  */

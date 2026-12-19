@@ -10,6 +10,22 @@ import type { Trace } from './trace.ts';
 /** How a caller got through: no failure pending ('healthy'), or as the single probe holding the gate. */
 export type Admission = 'healthy' | 'probe';
 
+/**
+ * What waitForAdmission hands out. A probe's ticket stands for its hold on the gate; callers pass
+ * it back when they report an outcome. The original ignores it; with the B3 fix it decides who
+ * may release the gate.
+ */
+export interface Ticket {
+  readonly admission: Admission;
+}
+
+/** Filled in by a request with the ticket it got, so that its caller can report a failure under it. */
+export interface Admitted {
+  ticket?: Ticket;
+}
+
+const HEALTHY: Ticket = { admission: 'healthy' };
+
 export interface BreakerDeps {
   readonly clock: Clock;
   readonly random: Random;
@@ -27,20 +43,25 @@ export interface BreakerDeps {
  * breaker for good.
  *
  * Faithful to the original, including its defects: the gate has no owner, so any success and any
- * non-network failure release it, whoever reports it (B3).
+ * non-network failure release it, whoever reports it (B3). With the B3 fix only the holder's
+ * ticket, the watchdog or opening the breaker release it; a success reported by anyone else still
+ * clears the failure count and wakes the waiters, which then pass as healthy.
  */
 export class Breaker {
   readonly #deps: BreakerDeps;
+  readonly #owned: boolean;
   #consecutiveFailures = 0;
   #cooldownUntil = 0;
   #isOpen = false;
-  #gateHeld = false;
+  /** The probe ticket holding the gate; undefined while the gate is free. */
+  #holder: Ticket | undefined;
   #gateHeldSince = 0;
   #watchdog: TimerId | undefined;
   readonly #waiters: Array<() => void> = [];
 
   constructor(deps: BreakerDeps) {
     this.#deps = deps;
+    this.#owned = deps.fixes.has('B3');
   }
 
   get consecutiveFailures(): number {
@@ -56,7 +77,7 @@ export class Breaker {
   }
 
   get gateHeld(): boolean {
-    return this.#gateHeld;
+    return this.#holder !== undefined;
   }
 
   /** Callers waiting for the gate. */
@@ -64,7 +85,12 @@ export class Breaker {
     return this.#waiters.length;
   }
 
-  async waitForAdmission(stage: string): Promise<Admission> {
+  /** True if `ticket` holds the gate now. */
+  holds(ticket: Ticket | undefined): boolean {
+    return ticket !== undefined && ticket === this.#holder;
+  }
+
+  async waitForAdmission(stage: string): Promise<Ticket> {
     const { clock, trace, config } = this.#deps;
     for (;;) {
       if (this.#isOpen) throw new CircuitOpenError(stage);
@@ -73,14 +99,15 @@ export class Breaker {
         await sleep(clock, left);
         continue;
       }
-      if (this.#consecutiveFailures === 0) return 'healthy';
-      if (!this.#gateHeld) {
-        this.#gateHeld = true;
+      if (this.#consecutiveFailures === 0) return HEALTHY;
+      if (this.#holder === undefined) {
+        const ticket: Ticket = { admission: 'probe' };
+        this.#holder = ticket;
         this.#gateHeldSince = clock.now();
         if (this.#watchdog !== undefined) clock.clearTimeout(this.#watchdog);
         this.#watchdog = clock.setTimeout(() => this.#leaseExpired(stage), config.gateLeaseMs);
         trace.emit('gate.acquire', { stage });
-        return 'probe';
+        return ticket;
       }
       trace.emit('gate.wait', { stage });
       await new Promise<void>((resolve) => {
@@ -89,60 +116,79 @@ export class Breaker {
     }
   }
 
-  /** Release the gate and wake every waiter (each re-checks the state when it resumes). */
-  releaseGate(): void {
-    const wasHeld = this.#gateHeld;
-    const woke = this.#waiters.length;
-    if (this.#watchdog !== undefined) {
-      this.#deps.clock.clearTimeout(this.#watchdog);
-      this.#watchdog = undefined;
-    }
-    this.#gateHeld = false;
-    this.#gateHeldSince = 0;
-    while (this.#waiters.length > 0) this.#waiters.shift()?.();
-    if (wasHeld || woke > 0) this.#deps.trace.emit('gate.release', { wasHeld, woke });
+  /**
+   * Release the gate and wake every waiter (each re-checks the state when it resumes).
+   * Original: whoever calls it. With the B3 fix: only the holder's ticket.
+   */
+  releaseGate(ticket?: Ticket): void {
+    if (this.#owned && !this.holds(ticket)) return;
+    this.#release();
   }
 
   openHard(stage: string): boolean {
     if (this.#isOpen) return true;
     this.#isOpen = true;
-    this.releaseGate();
+    this.#release();
     this.#deps.trace.emit('breaker.open', { stage });
     return true;
   }
 
   /** Returns true if the breaker is (now) open. */
-  recordFailure(stage: string, error: unknown): boolean {
+  recordFailure(stage: string, error: unknown, ticket?: Ticket): boolean {
     const { clock, random, trace, config } = this.#deps;
     if (this.#isOpen) return true;
     if (!isNetworkFailure(error)) {
-      this.releaseGate();
+      this.releaseGate(ticket);
       trace.emit('breaker.nonNetworkFailure', { stage });
       return false;
     }
     this.#consecutiveFailures++;
-    this.releaseGate();
+    this.releaseGate(ticket);
     trace.emit('breaker.failure', { stage, consecutive: this.#consecutiveFailures });
     if (this.#consecutiveFailures >= config.failureThreshold) return this.openHard(stage);
     this.#cooldownUntil = clock.now() + uniformInt(random, config.cooldownMinMs, config.cooldownMaxMs);
     return false;
   }
 
-  recordSuccess(stage: string): void {
+  recordSuccess(stage: string, ticket?: Ticket): void {
     if (this.#isOpen) return;
     if (this.#consecutiveFailures > 0) this.#deps.trace.emit('breaker.recovered', { stage });
     this.#consecutiveFailures = 0;
     this.#cooldownUntil = 0;
-    this.releaseGate();
+    if (this.#owned && !this.holds(ticket)) {
+      // B3 fix: the gate stays with its holder, but nobody needs it now that the count is clear.
+      this.#wakeWaiters();
+      return;
+    }
+    this.#release();
+  }
+
+  #release(): void {
+    const wasHeld = this.#holder !== undefined;
+    const woke = this.#waiters.length;
+    if (this.#watchdog !== undefined) {
+      this.#deps.clock.clearTimeout(this.#watchdog);
+      this.#watchdog = undefined;
+    }
+    this.#holder = undefined;
+    this.#gateHeldSince = 0;
+    while (this.#waiters.length > 0) this.#waiters.shift()?.();
+    if (wasHeld || woke > 0) this.#deps.trace.emit('gate.release', { wasHeld, woke });
+  }
+
+  #wakeWaiters(): void {
+    const woke = this.#waiters.length;
+    while (this.#waiters.length > 0) this.#waiters.shift()?.();
+    if (woke > 0) this.#deps.trace.emit('gate.wake', { woke });
   }
 
   #leaseExpired(stage: string): void {
-    if (!this.#gateHeld) return;
+    if (this.#holder === undefined) return;
     this.#deps.trace.emit('gate.forcedRelease', {
       stage,
       heldForMs: Math.round(this.#deps.clock.now() - this.#gateHeldSince),
       waiting: this.#waiters.length,
     });
-    this.releaseGate();
+    this.#release();
   }
 }

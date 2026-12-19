@@ -1,4 +1,4 @@
-import type { Admission } from './breaker.ts';
+import type { Admission, Admitted, Ticket } from './breaker.ts';
 import { sleep } from './clock.ts';
 import type { Context, SubmitPath, Target } from './context.ts';
 import { failureKind, readJson } from './errors.ts';
@@ -19,10 +19,12 @@ export interface SubmitReply {
 export interface SlotOptions {
   /** Lower number = served first. */
   readonly priority?: number;
-  /** The caller already passed the gate, with this admission; the request does not wait for it again. */
-  readonly inherited?: Admission;
+  /** The caller already passed the gate, with this ticket; the request does not wait for it again. */
+  readonly inherited?: Ticket;
   /** Skip the minimum spacing between slot requests. */
   readonly bypassMinGap?: boolean;
+  /** Receives the ticket the request gets at the gate (when it does not inherit one). */
+  readonly admitted?: Admitted;
 }
 
 /**
@@ -32,16 +34,16 @@ export interface SlotOptions {
  */
 export async function slotRequest(ctx: Context, targets: readonly string[], options: SlotOptions = {}): Promise<CheckReply> {
   const { clock, config, mutex, breaker, fixes } = ctx;
-  let admission = options.inherited;
-  if (admission === undefined && fixes.has('B2')) admission = await breaker.waitForAdmission('check');
+  let ticket = options.inherited;
+  if (ticket === undefined && fixes.has('B2')) ticket = noted(options.admitted, await breaker.waitForAdmission('check'));
   await mutex.acquire(options.priority ?? 10);
   try {
-    admission ??= await breaker.waitForAdmission('check');
+    ticket ??= noted(options.admitted, await breaker.waitForAdmission('check'));
     const gap = options.bypassMinGap === true ? 0 : config.slotMinGapMs;
     const wait = ctx.lastSlotRequestAt + gap - clock.now();
     if (wait > 0) await sleep(clock, wait);
     ctx.lastSlotRequestAt = clock.now();
-    return await checkRequest(ctx, targets, admission, options.inherited !== undefined);
+    return await checkRequest(ctx, targets, ticket, options.inherited !== undefined);
   } finally {
     mutex.release();
   }
@@ -51,19 +53,22 @@ export async function slotRequest(ctx: Context, targets: readonly string[], opti
  * Only a 2xx response with a JSON object body counts as a success, and it is recorded right where
  * the response is read. Failures are not recorded here: callers decide (see batchCheck, recompute).
  */
-async function checkRequest(ctx: Context, targets: readonly string[], admission: Admission, inherited: boolean): Promise<CheckReply> {
+async function checkRequest(ctx: Context, targets: readonly string[], ticket: Ticket, inherited: boolean): Promise<CheckReply> {
   const request: OutboundRequest = { kind: 'check', targets, timeoutMs: ctx.config.slotTimeoutMs };
-  const data = readJson(await exchange(ctx, request, admission, inherited));
-  ctx.breaker.recordSuccess('check');
+  const data = readJson(await exchange(ctx, request, ticket.admission, inherited));
+  ctx.breaker.recordSuccess('check', ticket);
   return { ok: data['ok'] === true, alive: strings(data['alive']), dead: strings(data['dead']) };
 }
 
-/** Pass the gate, send, read. Like a check, only a readable 2xx is recorded as a success here. */
-export async function submit(ctx: Context, target: Target, path: SubmitPath): Promise<SubmitReply> {
-  const admission = await ctx.breaker.waitForAdmission('submit');
+/**
+ * Pass the gate, send, read. Like a check, only a readable 2xx is recorded as a success here;
+ * the caller reports a failure, under the ticket left in `admitted`.
+ */
+export async function submit(ctx: Context, target: Target, path: SubmitPath, admitted?: Admitted): Promise<SubmitReply> {
+  const ticket = noted(admitted, await ctx.breaker.waitForAdmission('submit'));
   const request: OutboundRequest = { kind: 'submit', targets: [target.id], timeoutMs: ctx.config.submitTimeoutMs };
-  const data = readJson(await exchange(ctx, request, admission, false));
-  ctx.breaker.recordSuccess('submit');
+  const data = readJson(await exchange(ctx, request, ticket.admission, false));
+  ctx.breaker.recordSuccess('submit', ticket);
   const filled = data['filled'];
   const reply: SubmitReply = { ok: data['ok'] === true, filled: typeof filled === 'number' && filled > 0 ? filled : 1 };
   ctx.trace.emit('submit.done', { target: target.id, path, ok: reply.ok });
@@ -72,11 +77,12 @@ export async function submit(ctx: Context, target: Target, path: SubmitPath): Pr
 
 /** Re-check one target right before submitting it: top priority, no spacing. */
 export async function recompute(ctx: Context, target: Target): Promise<boolean> {
+  const admitted: Admitted = {};
   try {
-    const reply = await slotRequest(ctx, [target.id], { priority: 0, bypassMinGap: true });
+    const reply = await slotRequest(ctx, [target.id], { priority: 0, bypassMinGap: true, admitted });
     return reply.ok;
   } catch (error) {
-    ctx.breaker.recordFailure('recompute', error);
+    ctx.breaker.recordFailure('recompute', error, admitted.ticket);
     return false;
   }
 }
@@ -95,6 +101,12 @@ function exchange(ctx: Context, request: OutboundRequest, admission: Admission, 
     (error: unknown) => ctx.trace.emit('request.done', { req, result: failureKind(error) }),
   );
   return reply;
+}
+
+/** Leave the ticket where the caller can find it, and pass it on (synchronous: no extra await). */
+function noted(admitted: Admitted | undefined, ticket: Ticket): Ticket {
+  if (admitted !== undefined) admitted.ticket = ticket;
+  return ticket;
 }
 
 function strings(value: unknown): string[] {

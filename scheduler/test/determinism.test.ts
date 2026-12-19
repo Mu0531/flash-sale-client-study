@@ -1,12 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import type { Setup } from './support/scenario.ts';
-import { b1, b2, b3NonHolderFailure, b3StaleSuccess, b4, b6LongGap, b6Settle, recovery } from './support/scenarios.ts';
+import { b1, b2, b3NonHolderFailure, b3RefreshInFlight, b3StaleSuccess, b4, b6LongGap, b6Settle, recovery } from './support/scenarios.ts';
 
 const scenarios: Array<[string, () => Promise<Setup>]> = [
   ['B1', () => b1([], 500)],
   ['B2', () => b2([])],
   ['B3 non-holder failure', () => b3NonHolderFailure([])],
   ['B3 stale success', () => b3StaleSuccess([])],
+  ['B3 refresh in flight', () => b3RefreshInFlight([])],
   ['B4', () => b4([])],
   ['B6 long gap', () => b6LongGap([])],
   ['B6 settle', () => b6Settle([])],

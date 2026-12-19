@@ -1,4 +1,4 @@
-import type { Admission } from './breaker.ts';
+import type { Ticket } from './breaker.ts';
 import { sleep } from './clock.ts';
 import type { Context, RefreshResult, TargetState } from './context.ts';
 import { isNetworkFailure } from './errors.ts';
@@ -11,15 +11,22 @@ const DEFERRED: RefreshResult = { cancelled: false, deferred: true, states: new 
  * Shared refresh: concurrent callers share the one in flight. A caller passes the gate first and
  * then may still sleep (state settling, minimum spacing) and loop back to the top, where it asks
  * for the gate again even if it already holds it (B6).
+ *
+ * A caller that got the gate and then finds another refresh in flight returns that one, still
+ * holding the gate. The original gets away with it because any success releases the gate; once
+ * the gate has an owner (B3 fix) nobody else can, so that caller lets go itself.
  */
 export async function refreshShared(ctx: Context): Promise<RefreshResult> {
-  const { clock, config, breaker, trace } = ctx;
+  const { clock, config, breaker, trace, fixes } = ctx;
+  let ticket: Ticket | undefined;
   for (;;) {
     if (breaker.isOpen) return CANCELLED;
-    if (ctx.activeRefresh !== undefined) return ctx.activeRefresh;
-    let admission: Admission;
+    if (ctx.activeRefresh !== undefined) {
+      if (fixes.has('B3') && breaker.holds(ticket)) breaker.releaseGate(ticket);
+      return ctx.activeRefresh;
+    }
     try {
-      admission = await breaker.waitForAdmission('refresh');
+      ticket = await breaker.waitForAdmission('refresh');
     } catch {
       return CANCELLED;
     }
@@ -37,7 +44,7 @@ export async function refreshShared(ctx: Context): Promise<RefreshResult> {
       continue;
     }
     ctx.lastRefreshStartedAt = clock.now();
-    const current = batchCheck(ctx, admission);
+    const current = batchCheck(ctx, ticket);
     ctx.activeRefresh = current;
     void current.finally(() => {
       if (ctx.activeRefresh === current) ctx.activeRefresh = undefined;
@@ -51,15 +58,15 @@ export async function refreshShared(ctx: Context): Promise<RefreshResult> {
  * Only a network failure is reported to the breaker; any other error is just counted and leaves
  * the gate as it is (B4).
  */
-async function batchCheck(ctx: Context, admission: Admission): Promise<RefreshResult> {
+async function batchCheck(ctx: Context, ticket: Ticket): Promise<RefreshResult> {
   const { breaker, trace } = ctx;
   const pending = [...ctx.targets.values()].filter((t) => t.remaining > 0).sort((a, b) => a.rank - b.rank);
   const wanted = breaker.gateHeld ? pending.slice(0, 1) : pending;
   if (wanted.length === 0) {
-    breaker.releaseGate();
+    breaker.releaseGate(ticket);
     return DEFERRED;
   }
-  trace.emit('refresh.start', { admission, targets: wanted.map((t) => t.id).join(',') });
+  trace.emit('refresh.start', { admission: ticket.admission, targets: wanted.map((t) => t.id).join(',') });
   const states = new Map<string, TargetState>(wanted.map((t) => [t.id, 'unknown']));
   let networkFailures = 0;
   let malformed = 0;
@@ -68,7 +75,7 @@ async function batchCheck(ctx: Context, admission: Admission): Promise<RefreshRe
     const reply = await slotRequest(
       ctx,
       wanted.map((t) => t.id),
-      { inherited: admission },
+      { inherited: ticket },
     );
     if (reply.ok) {
       for (const id of reply.alive) if (states.has(id)) states.set(id, 'alive');
@@ -82,7 +89,7 @@ async function batchCheck(ctx: Context, admission: Admission): Promise<RefreshRe
       malformed++;
     }
   }
-  if (networkFailures > 0 && !breaker.isOpen) breaker.recordFailure('check', firstNetworkError);
+  if (networkFailures > 0 && !breaker.isOpen) breaker.recordFailure('check', firstNetworkError, ticket);
   trace.emit('refresh.done', { networkFailures, malformed });
   return { cancelled: false, deferred: false, states, networkFailures, malformed };
 }

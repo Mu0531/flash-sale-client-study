@@ -1,5 +1,5 @@
 export { Breaker } from './breaker.ts';
-export type { Admission, BreakerDeps } from './breaker.ts';
+export type { Admission, Admitted, BreakerDeps, Ticket } from './breaker.ts';
 export { sleep } from './clock.ts';
 export type { Clock, TimerId } from './clock.ts';
 export { DEFAULT_CONFIG } from './config.ts';

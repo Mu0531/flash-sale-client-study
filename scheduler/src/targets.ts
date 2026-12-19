@@ -1,3 +1,4 @@
+import type { Admitted } from './breaker.ts';
 import type { Context, SubmitPath, Target } from './context.ts';
 import { recompute, submit } from './requests.ts';
 import type { SubmitReply } from './requests.ts';
@@ -24,11 +25,12 @@ async function submitOne(ctx: Context, target: Target): Promise<SubmitOutcome> {
   const ready = await recompute(ctx, target);
   if (!ready) return { target: target.id, ok: false, filled: 0, failed: false };
   if (target.singleInFlight || target.remaining === 0) return { target: target.id, ok: false, filled: 0, failed: false };
+  const admitted: Admitted = {};
   try {
-    const reply = await submit(ctx, target, 'batch');
+    const reply = await submit(ctx, target, 'batch', admitted);
     return { target: target.id, ok: reply.ok, filled: reply.ok ? reply.filled : 0, failed: false };
   } catch (error) {
-    ctx.breaker.recordFailure('submit', error);
+    ctx.breaker.recordFailure('submit', error, admitted.ticket);
     return { target: target.id, ok: false, filled: 0, failed: true };
   }
 }
@@ -73,11 +75,12 @@ export async function submitSingle(ctx: Context, id: string): Promise<void> {
   }
   if (target.remaining === 0) return;
   target.singleInFlight = true;
+  const admitted: Admitted = {};
   let reply: SubmitReply;
   try {
-    reply = await submit(ctx, target, 'single');
+    reply = await submit(ctx, target, 'single', admitted);
   } catch (error) {
-    ctx.breaker.recordFailure('single', error);
+    ctx.breaker.recordFailure('single', error, admitted.ticket);
     return;
   } finally {
     target.singleInFlight = false;
