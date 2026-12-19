@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_FIXES } from '../src/fixes.ts';
-import { forcedReleases, linesOf, requestSpans } from './support/invariants.ts';
+import { linesOf, requestSpans } from './support/invariants.ts';
 import { b2 } from './support/scenarios.ts';
+import { specsOf } from './support/specs.ts';
 
 const from = (t: number) => (line: string) => Number(line.split(' ')[0]) >= t;
 
@@ -26,10 +27,9 @@ describe('B2 original: the refresh takes gate then mutex, a recompute takes mute
 });
 
 describe('B2 fixed: every slot request takes the gate before the mutex', () => {
-  it('needs no forced release, and both finish within 500 ms of the end of the cooldown', async () => {
-    const s = await b2(ALL_FIXES);
-    expect(forcedReleases(s.trace)).toEqual([]);
-    expect(s.p.at).toBeLessThanOrEqual(1600);
-    expect(s.r.at).toBeLessThanOrEqual(1600);
-  });
+  for (const spec of specsOf('B2')) {
+    it(spec.name, async () => {
+      expect(await spec.check(ALL_FIXES)).toEqual([]);
+    });
+  }
 });

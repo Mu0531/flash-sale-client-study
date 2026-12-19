@@ -4,6 +4,7 @@ import type { Fix } from '../src/fixes.ts';
 import type { Setup } from './support/scenario.ts';
 import { forcedReleases, linesOf, maxProbesInFlight, requestSpans } from './support/invariants.ts';
 import { b3NonHolderFailure, b3RefreshInFlight, b3StaleSuccess } from './support/scenarios.ts';
+import { specsOf } from './support/specs.ts';
 
 const probes = (spans: ReturnType<typeof requestSpans>) =>
   spans.filter((r) => r.admission === 'probe').map((r) => [r.kind, r.targets, r.sentAt, r.doneAt]);
@@ -60,16 +61,12 @@ describe('B3 original: the gate has no owner', () => {
   });
 });
 
-describe('B3 fixed: at most one probe in flight', () => {
-  it('when a caller that does not hold the gate reports a non-network failure', async () => {
-    const s = await b3NonHolderFailure(ALL_FIXES);
-    expect(maxProbesInFlight(s.trace)).toBeLessThanOrEqual(1);
-  });
-
-  it('when a stale success is followed by a new network failure', async () => {
-    const s = await b3StaleSuccess(ALL_FIXES);
-    expect(maxProbesInFlight(s.trace)).toBeLessThanOrEqual(1);
-  });
+describe('B3 fixed: the gate has an owner', () => {
+  for (const spec of specsOf('B3')) {
+    it(spec.name, async () => {
+      expect(await spec.check(ALL_FIXES)).toEqual([]);
+    });
+  }
 });
 
 describe('B3 fixed, boundary: a refresh that gets the gate and finds another refresh in flight releases it before returning', () => {

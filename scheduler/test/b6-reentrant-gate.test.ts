@@ -4,6 +4,7 @@ import type { Fix } from '../src/fixes.ts';
 import type { Setup } from './support/scenario.ts';
 import { forcedReleases, linesOf } from './support/invariants.ts';
 import { b6AfterUnparseable, b6ClearedDuringSleep, b6LongGap, b6Settle, recovery } from './support/scenarios.ts';
+import { specsOf } from './support/specs.ts';
 
 const from = (t: number) => (line: string) => Number(line.split(' ')[0]) >= t;
 const allButB6 = ALL_FIXES.filter((f) => f !== 'B6');
@@ -96,17 +97,11 @@ describe('B6 with the other fixes, not B6: the one forced release left is a refr
 });
 
 describe('B6 fixed: a refresh never waits for a gate it holds', () => {
-  it('with a refresh spacing longer than the cooldown', async () => {
-    const s = await b6LongGap(ALL_FIXES);
-    expect(forcedReleases(s.trace)).toEqual([]);
-    expect(s.p.at).toBeLessThanOrEqual(1600);
-  });
-
-  it('with the default constants, when a refresh follows a gate-holding check that got an unparseable body', async () => {
-    const s = await b6AfterUnparseable(ALL_FIXES);
-    expect(forcedReleases(s.trace)).toEqual([]);
-    expect(s.b.at).toBeLessThanOrEqual(1600);
-  });
+  for (const spec of specsOf('B6')) {
+    it(spec.name, async () => {
+      expect(await spec.check(ALL_FIXES)).toEqual([]);
+    });
+  }
 
   it('changes nothing when no gate holder sleeps (default constants, same trace as the original)', async () => {
     const original = await recovery([]);

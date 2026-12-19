@@ -3,6 +3,7 @@ import { ALL_FIXES } from '../src/fixes.ts';
 import type { Setup } from './support/scenario.ts';
 import { acceptedSubmits } from './support/invariants.ts';
 import { b1 } from './support/scenarios.ts';
+import { specsOf } from './support/specs.ts';
 
 const bookedUnits = (s: Setup, id: string): number =>
   s.scheduler.bookings.filter((b) => b.target === id).reduce((sum, b) => sum + b.filled, 0);
@@ -34,11 +35,9 @@ describe('B1 original: the batch path clears its in-flight flag before it books 
 });
 
 describe('B1 fixed: never more accepted submissions than wanted units', () => {
-  it.each([50, 119, 120, 1000, 2999, 3000])('second retry path at %i ms', async (at) => {
-    const s = await b1(ALL_FIXES, at);
-    for (const id of ['T1', 'T2']) {
-      expect(acceptedSubmits(s.trace, id).length, `accepted submissions of ${id}`).toBeLessThanOrEqual(1);
-      expect(bookedUnits(s, id), `booked units of ${id}`).toBeLessThanOrEqual(1);
-    }
-  });
+  for (const spec of specsOf('B1')) {
+    it(spec.name, async () => {
+      expect(await spec.check(ALL_FIXES)).toEqual([]);
+    });
+  }
 });
