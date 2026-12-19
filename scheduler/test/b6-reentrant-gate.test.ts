@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_FIXES } from '../src/fixes.ts';
 import type { Fix } from '../src/fixes.ts';
+import type { Setup } from './support/scenario.ts';
 import { forcedReleases, linesOf } from './support/invariants.ts';
-import { b6AfterUnparseable, b6LongGap, b6Settle, recovery } from './support/scenarios.ts';
+import { b6AfterUnparseable, b6ClearedDuringSleep, b6LongGap, b6Settle, recovery } from './support/scenarios.ts';
 
 const from = (t: number) => (line: string) => Number(line.split(' ')[0]) >= t;
 const allButB6 = ALL_FIXES.filter((f) => f !== 'B6');
@@ -113,5 +114,54 @@ describe('B6 fixed: a refresh never waits for a gate it holds', () => {
     expect(forcedReleases(original.trace)).toEqual([]);
     expect(fixed.trace.lines()).toEqual(original.trace.lines());
     expect(original.script.unexpected).toEqual([]);
+  });
+});
+
+describe('B6 with B3: a refresh that sleeps holding the gate keeps its own hold', () => {
+  // With an owner (B3) only the holder's outcome ends a hold. A refresh that asks again (B6 not
+  // fixed) after a stale success cleared the count goes on as healthy and leaves its hold to the
+  // watchdog. The original gets away with it: the stale success itself frees the gate.
+  const lines = (s: Setup) =>
+    linesOf(s.trace, 'gate.', 'breaker.recovered', 'refresh.reask', 'refresh.start').filter(from(1100));
+
+  it('no fix: the stale success frees the gate, the refresh asks again and goes on as healthy', async () => {
+    const s = await b6ClearedDuringSleep([]);
+    expect(lines(s)).toEqual([
+      '1100 gate.acquire stage=refresh',
+      '1300 breaker.recovered stage=submit',
+      '1300 gate.release wasHeld=true woke=0',
+      '1500 refresh.start admission=healthy targets=T1,T2',
+    ]);
+    expect(forcedReleases(s.trace)).toEqual([]);
+    expect(s.script.unexpected).toEqual([]);
+  });
+
+  it('B3 without B6: the refresh asks again, goes on as healthy, and the watchdog ends the hold it dropped', async () => {
+    const s = await b6ClearedDuringSleep(['B3']);
+    expect(lines(s)).toEqual([
+      '1100 gate.acquire stage=refresh',
+      '1300 breaker.recovered stage=submit',
+      '1500 refresh.reask holdsGate=true',
+      '1500 refresh.start admission=healthy targets=T1',
+      '8100 gate.forcedRelease stage=refresh heldForMs=7000 waiting=0',
+      '8100 gate.release wasHeld=true woke=0',
+    ]);
+    expect(s.script.unexpected).toEqual([]);
+  });
+
+  it.each<[string, readonly Fix[]]>([
+    ['B3 and B6', ['B3', 'B6']],
+    ['all fixes', ALL_FIXES],
+  ])('%s: the refresh keeps its ticket, goes out as the probe and its own success releases the gate', async (_name, fixes) => {
+    const s = await b6ClearedDuringSleep(fixes);
+    expect(lines(s)).toEqual([
+      '1100 gate.acquire stage=refresh',
+      '1300 breaker.recovered stage=submit',
+      '1500 refresh.start admission=probe targets=T1',
+      '1550 gate.release wasHeld=true woke=0',
+    ]);
+    expect(forcedReleases(s.trace)).toEqual([]);
+    expect(s.p.at).toBe(1550);
+    expect(s.script.unexpected).toEqual([]);
   });
 });

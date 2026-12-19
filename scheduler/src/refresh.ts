@@ -10,7 +10,8 @@ const DEFERRED: RefreshResult = { cancelled: false, deferred: true, states: new 
 /**
  * Shared refresh: concurrent callers share the one in flight. A caller passes the gate first and
  * then may still sleep (state settling, minimum spacing) and loop back to the top, where it asks
- * for the gate again even if it already holds it (B6).
+ * for the gate again even if it already holds it, and then waits for itself (B6). With the B6
+ * fix a caller that holds the gate keeps it instead.
  *
  * A caller that got the gate and then finds another refresh in flight returns that one, still
  * holding the gate. The original gets away with it because any success releases the gate; once
@@ -25,13 +26,16 @@ export async function refreshShared(ctx: Context): Promise<RefreshResult> {
       if (fixes.has('B3') && breaker.holds(ticket)) breaker.releaseGate(ticket);
       return ctx.activeRefresh;
     }
-    if (breaker.holds(ticket)) trace.emit('refresh.reask', { holdsGate: true });
-    try {
-      ticket = await breaker.waitForAdmission('refresh');
-    } catch {
-      return CANCELLED;
+    // B6 fix: a caller that already holds the gate keeps it instead of asking for it again.
+    if (!(fixes.has('B6') && breaker.holds(ticket))) {
+      if (breaker.holds(ticket)) trace.emit('refresh.reask', { holdsGate: true });
+      try {
+        ticket = await breaker.waitForAdmission('refresh');
+      } catch {
+        return CANCELLED;
+      }
+      if (ctx.activeRefresh !== undefined) continue;
     }
-    if (ctx.activeRefresh !== undefined) continue;
     const settle = latestSettle(ctx) - clock.now();
     if (settle > 0) {
       trace.emit('refresh.sleep', { reason: 'settle', ms: settle, gateHeld: breaker.gateHeld });

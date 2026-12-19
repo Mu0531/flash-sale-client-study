@@ -86,7 +86,7 @@ export class Breaker {
   }
 
   /** True if `ticket` holds the gate now. */
-  holds(ticket: Ticket | undefined): boolean {
+  holds(ticket: Ticket | undefined): ticket is Ticket {
     return ticket !== undefined && ticket === this.#holder;
   }
 

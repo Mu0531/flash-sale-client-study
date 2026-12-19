@@ -243,6 +243,37 @@ export async function b6Settle(fixes: Iterable<Fix>): Promise<Setup & { p: Track
 }
 
 /**
+ * B6 together with B3: a stale success clears the count while a refresh sleeps holding the gate.
+ * Refresh spacing 1500 ms, as in b6LongGap. A refresh runs from 0 to 50; the second retry path
+ * sends T2 at 10 (fails at 100: cooldown until 1100) and T3 at 20 (succeeds at 1300). Refresh P
+ * starts at 200, takes the gate at 1100 and sleeps for the spacing until 1500.
+ */
+export async function b6ClearedDuringSleep(fixes: Iterable<Fix>): Promise<Setup & { p: Tracked<RefreshResult> }> {
+  const s = setup({
+    targets: [one('T1', 1), one('T2', 2), one('T3', 3)],
+    replies: {
+      'check:T1,T2,T3': [ok(50, alive('T1', 'T2', 'T3'))],
+      'submit:T2': [fail(90)],
+      'submit:T3': [ok(1280, filled(1))],
+      // T1 alone while the gate is held, T1 and T2 (T3 is filled) when it is not.
+      'check:T1': [ok(50, alive('T1'))],
+      'check:T1,T2': [ok(50, alive('T1'))],
+    },
+    config: { refreshMinGapMs: 1500 },
+    fixes,
+  });
+  track(s.clock, s.scheduler.refreshShared());
+  await s.clock.advanceTo(10);
+  track(s.clock, s.scheduler.submitSingle('T2'));
+  await s.clock.advanceTo(20);
+  track(s.clock, s.scheduler.submitSingle('T3'));
+  await s.clock.advanceTo(200);
+  const p = track(s.clock, s.scheduler.refreshShared());
+  await s.clock.runUntilIdle();
+  return { ...s, p };
+}
+
+/**
  * A recovery that never makes a gate holder sleep: failure at 100, probe refresh at 1100 succeeds;
  * then a batch fills 1 of T1's 2 units and a healthy refresh sleeps out the settle wait.
  */

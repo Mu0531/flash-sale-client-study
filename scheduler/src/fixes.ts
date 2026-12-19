@@ -6,8 +6,6 @@
  *   B3  the gate has an owner: only its holder, the watchdog or a hard open releases it
  *   B4  a gate-holding check that ends in a non-network error releases the gate
  *   B6  a refresh that already holds the gate does not wait for it again
- *
- * Wired: B1, B2, B3, B4. Not wired yet (accepted, no effect): B6.
  */
 
 export type Fix = 'B1' | 'B2' | 'B3' | 'B4' | 'B6';
