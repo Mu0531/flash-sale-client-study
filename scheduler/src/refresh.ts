@@ -25,6 +25,7 @@ export async function refreshShared(ctx: Context): Promise<RefreshResult> {
       if (fixes.has('B3') && breaker.holds(ticket)) breaker.releaseGate(ticket);
       return ctx.activeRefresh;
     }
+    if (breaker.holds(ticket)) trace.emit('refresh.reask', { holdsGate: true });
     try {
       ticket = await breaker.waitForAdmission('refresh');
     } catch {
@@ -56,10 +57,11 @@ export async function refreshShared(ctx: Context): Promise<RefreshResult> {
 /**
  * One check request for the pending targets (only the first one while the gate is held).
  * Only a network failure is reported to the breaker; any other error is just counted and leaves
- * the gate as it is (B4).
+ * the gate as it is (B4). With the B4 fix it is reported too, as every other caller does, so a
+ * gate holder releases the gate.
  */
 async function batchCheck(ctx: Context, ticket: Ticket): Promise<RefreshResult> {
-  const { breaker, trace } = ctx;
+  const { breaker, trace, fixes } = ctx;
   const pending = [...ctx.targets.values()].filter((t) => t.remaining > 0).sort((a, b) => a.rank - b.rank);
   const wanted = breaker.gateHeld ? pending.slice(0, 1) : pending;
   if (wanted.length === 0) {
@@ -87,6 +89,7 @@ async function batchCheck(ctx: Context, ticket: Ticket): Promise<RefreshResult> 
       firstNetworkError ??= error;
     } else {
       malformed++;
+      if (fixes.has('B4')) breaker.recordFailure('check', error, ticket);
     }
   }
   if (networkFailures > 0 && !breaker.isOpen) breaker.recordFailure('check', firstNetworkError, ticket);
