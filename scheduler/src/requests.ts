@@ -27,14 +27,16 @@ export interface SlotOptions {
 
 /**
  * A check request in the single slot. Original order: take the mutex, then (unless inherited)
- * pass the gate (B2: the refresh path does the opposite), then keep the minimum spacing.
- * The mutex is released whatever the outcome.
+ * pass the gate (B2: the refresh path does the opposite). With the B2 fix the gate comes first
+ * here too. Then keep the minimum spacing. The mutex is released whatever the outcome.
  */
 export async function slotRequest(ctx: Context, targets: readonly string[], options: SlotOptions = {}): Promise<CheckReply> {
-  const { clock, config, mutex, breaker } = ctx;
+  const { clock, config, mutex, breaker, fixes } = ctx;
+  let admission = options.inherited;
+  if (admission === undefined && fixes.has('B2')) admission = await breaker.waitForAdmission('check');
   await mutex.acquire(options.priority ?? 10);
   try {
-    const admission = options.inherited ?? (await breaker.waitForAdmission('check'));
+    admission ??= await breaker.waitForAdmission('check');
     const gap = options.bypassMinGap === true ? 0 : config.slotMinGapMs;
     const wait = ctx.lastSlotRequestAt + gap - clock.now();
     if (wait > 0) await sleep(clock, wait);
